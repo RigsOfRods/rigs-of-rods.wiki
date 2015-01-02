@@ -41,7 +41,7 @@ eselect wxwidgets set 1
 </source>
 
 == Compiling 3rd party libraries ==
-'''IMPORTANT''': Please install all software that is not available in your distributions' repo by hand. Please read [[Compiling 3rd party libraries]], this is necessary to fulfill the required dependencies.
+'''IMPORTANT''': Please install all software that is not available in your distributions' repo by hand. Please read [[Compiling 3rd party libraries (Linux)]], this is necessary to fulfill the required dependencies.
 
 '''Please note''' that OGRE shipped with some distributions doesn't have support for Cg enabled which is needed for Rigs of Rods (otherwise shaders will be missing, e.g. completely white cars).
 
@@ -67,6 +67,7 @@ cmake -DROR_USE_MYGUI="TRUE" \
 -DROR_USE_CAELUM="TRUE" \
 -DROR_USE_ANGELSCRIPT="TRUE" \
 -DCMAKE_BUILD_TYPE=RELEASE \
+.
 </source>
 
 === GUI  ===
@@ -103,7 +104,5 @@ rm -rf CmakeFiles/
 cmake-gui .
 
 make
-</source> 
-If you are done compiling you may want to continue to read [[Starting RoR under Linux]] 
+</source>
 
-[[Category:Development]] [[Category:CompileInstructions]]
