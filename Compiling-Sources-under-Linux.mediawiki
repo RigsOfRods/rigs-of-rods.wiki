@@ -1,0 +1,109 @@
+__NOTOC__
+RoR is known to compile and work under:
+* Ubuntu (8.10, 9.10, 10.04, 14.04) 32 and 64 bit
+* Gentoo 2010 32 and 64 bit
+* Debian Lenny 32 bit
+* Arch Linux
+(please extend this list)
+
+==== Precompiled Packages ====
+
+For packages for various Linux distributions see [http://www.rigsofrods.com/threads/113517-Collection-of-prepuilt-packages-for-various-Linux-distributions here].
+
+==== Installation scripts ====
+
+If you just want to install RoR without much hassle then have a look at these shell scripts, they summarize all needed steps:
+
+[http://www.rigsofrods.com/threads/114853-Install-scripts-for-latest-snapshot-for-Debian-Ubuntu-Mint Ubuntu/Debian/Mint]
+
+== Getting the required build dependencies (distribution specific) ==
+
+==== Ubuntu 12.04.5 and 14.04.1 ====
+
+'''IMPORTANT:''' You need to compile some components by hand, like ogre and mygui. Look below at "Compiling 3rd party libraries"
+
+<source lang="bash">
+sudo apt-get update
+sudo apt-get install subversion mercurial git automake cmake build-essential pkg-config doxygen \
+ libfreetype6-dev libfreeimage-dev libzzip-dev scons libcurl4-openssl-dev \
+ nvidia-cg-toolkit libgl1-mesa-dev libxrandr-dev libx11-dev libxt-dev libxaw7-dev \
+ libglu1-mesa-dev libxxf86vm-dev uuid-dev libuuid1 libgtk2.0-dev libboost-all-dev \
+ libopenal-dev libois-dev libssl-dev libwxgtk3.0-dev
+</source>
+
+==== Gentoo ====
+<source lang="bash">
+mkdir /etc/portage
+echo "media-libs/freeimage ~x86" >> /etc/portage/package.keywords
+echo "media-libs/freeimage" >> /etc/portage/package.unmask
+emerge -av cmake devil boost nvidia-cg-toolkit subversion wxGTK freeimage zziplib
+eselect wxwidgets set 1
+</source>
+
+== Compiling 3rd party libraries ==
+'''IMPORTANT''': Please install all software that is not available in your distributions' repo by hand. Please read [[Compiling 3rd party libraries]], this is necessary to fulfill the required dependencies.
+
+'''Please note''' that OGRE shipped with some distributions doesn't have support for Cg enabled which is needed for Rigs of Rods (otherwise shaders will be missing, e.g. completely white cars).
+
+== Getting Sources ==
+Download the source code:
+<source lang="bash">
+git clone https://github.com/RigsOfRods/rigs-of-rods.git
+cd rigs-of-rods
+</source>
+
+== Configuring Sources ==
+There are several different ways to configure RoR, either a Command Line Interface (aka CLI) or through a GUI interface. CLI the most straight forward if you are only interested in compiling standard RoR, this is the recommended method.
+
+=== CLI ===
+You can also use 'ccmake' or 'cmake -DROR_USE_<name>="TRUE"'
+
+For example using the command line cmake:
+<source>
+cmake -DROR_USE_MYGUI="TRUE" \
+-DROR_USE_OPENAL="TRUE" \
+-DROR_USE_SOCKETW="TRUE" \
+-DROR_USE_PAGED="TRUE" \
+-DROR_USE_CAELUM="TRUE" \
+-DROR_USE_ANGELSCRIPT="TRUE" \
+-DCMAKE_BUILD_TYPE=RELEASE \
+</source>
+
+=== GUI  ===
+
+The cmake GUI might not be provided on all in systems.<br> To start the cmake gui run: <source lang="bash">
+cmake-gui .
+</source> 
+
+*press "Configure" 
+*select "Unix Makefiles" and "Use default native compilers" (that are the default options) and press "Finish" 
+*press "Configure" again until all list entries are white 
+*look at the log window for information and errors (look for red lines with " &gt; " in front) 
+*enable the components you want to compile in: ROR_* 
+*press "Configure" again until the "Generate" button is click-able 
+*press "Generate" 
+*close cmake-gui
+
+== Building ==
+To start building simply run:
+<source lang="bash">
+make
+</source>
+'''Note''': For those not familiar with make you can add a -j'''x''' flag where '''x''' is the number of simultaneous build jobs you want (basic rule: one job per cpu core).
+
+== Updating existing sources  ==
+
+If you already got the sources and just want to update, follow the steps below: 
+<source lang="bash">
+cd rigs-of-rods
+git pull
+
+rm -f CMakeCache.txt
+rm -rf CmakeFiles/
+cmake-gui .
+
+make
+</source> 
+If you are done compiling you may want to continue to read [[Starting RoR under Linux]] 
+
+[[Category:Development]] [[Category:CompileInstructions]]
