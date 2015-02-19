@@ -1,1 +1,0 @@
-RoR should run on OS X but due to the lack of Mac coders there are no instructions.
