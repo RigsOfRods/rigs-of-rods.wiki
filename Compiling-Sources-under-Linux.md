@@ -1,10 +1,10 @@
 # Tip: Shell scripts for automatic building
 If you just want to install RoR without much hassle then have a look at these shell scripts, they bundle all necessary steps:
-[http://www.rigsofrods.com/threads/114853-Install-scripts-for-latest-snapshot-for-Debian-Ubuntu-Mint](Ubuntu/Debian/Mint)
+[Ubuntu/Debian/Mint](http://rigsofrods.com/threads/114853-Install-scripts-for-latest-snapshot-for-Debian-Ubuntu-Mint)
 
 ### Precompiled Packages
 
-For packages for various Linux distributions see [http://rigsofrods.com/threads/113517-Collection-of-prepuilt-packages-for-various-Linux-distributions](here).
+For packages for various Linux distributions see [here](http://rigsofrods.com/threads/113517-Collection-of-prepuilt-packages-for-various-Linux-distributions).
 
 # Getting the required build dependencies
 
