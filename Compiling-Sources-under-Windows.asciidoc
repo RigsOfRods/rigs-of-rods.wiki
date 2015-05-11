@@ -1,10 +1,12 @@
 :toc:
 :toc-placement!:
-toc::[]
 You can download and compile the Rigs of Rods sources completely with tools that are available for free.
+
+toc::[]
 
 == Required Software
 Download and install all required software first:
+
 * http://microsoft.com/express[Visual Studio C++ Express 2013]
 * http://microsoft.com/downloads/en/details.aspx?displaylang=en&FamilyID=3021d52b-514e-41d3-ad02-438a3ba730ba[DirectX SDK June 2010]
 * http://cmake.org/cmake/resources/software.html[CMake]
@@ -22,6 +24,7 @@ Since 0.39.2 it is possible to build Rigs of Rods under Windows with precompiled
 * unpack the file `master.zip` into that directory. It will create a new directory called "master"
 * rename unpacked "master" to "rigsofrods-source"
 * unpack `ror-dependencies-*.zip` into `C:\dev\rigsofrods-source` as directory "dependencies" so that it is beside the "bin" and "source" directories.
+
 image::http://www.rigsofrods.com/wiki/images/4/4c/WinSource3.png[Dependencies directory location]
 
 == Using CMake
@@ -29,16 +32,19 @@ image::http://www.rigsofrods.com/wiki/images/4/4c/WinSource3.png[Dependencies di
 * "Where is the source code": `C:\dev\rigsofrods-source\`
 * "Where to build the binaries":
 ** for a 32 bit build: `C:\dev\rigsofrods-source\build_x86`
-** for a 64 bit build: `C:\dev\rigsofrods-source\build_x64`  
+** for a 64 bit build: `C:\dev\rigsofrods-source\build_x64`
+
 image::http://www.rigsofrods.com/wiki/images/8/80/WinSource4.png[]
 
 * Click the "Configure" button.
 ** for a *32 bit* build choose *Visual Studio 2010* and "Use default native compilers" (first option).
-** for a *64 bit* build choose *Visual Studio 2010 Win64* and "Use default native compilers" (first option).  
+** for a *64 bit* build choose *Visual Studio 2010 Win64* and "Use default native compilers" (first option).
+
 image::http://www.rigsofrods.com/wiki/images/f/f1/SourceArch.png[]
 
 * Say "yes" if it asked if the directory should be created.
-* Click "Configure" twice until all entries are white  
+* Click "Configure" twice until all entries are white
+
 image::http://www.rigsofrods.com/wiki/images/7/75/WinSource7.png[]
 
 * Click "Generate" and close CMake
@@ -48,11 +54,13 @@ image::http://www.rigsofrods.com/wiki/images/7/75/WinSource7.png[]
 
 image::http://www.rigsofrods.com/wiki/images/7/70/WinSource8.png[]
 
-* In Visual Studio, do the following: from the menu: Build -> build Solution (this can take some time, around 15 minutes on an average dualcore/ i7-2600K : 9min)  
+* In Visual Studio, do the following: from the menu: Build -> build Solution (this can take some time, around 15 minutes on an average dualcore/ i7-2600K : 9min)
+
 image::http://www.rigsofrods.com/wiki/images/c/c7/WinSource10.png[]
 
 * The compilation is done when you can read something like the following in the bottom text output window:  
-`========== Build: * succeeded * ==========`  
+`========== Build: * succeeded * ==========`
+
 image::http://www.rigsofrods.com/wiki/images/4/4c/WinSource11.png[]
 
 Done! After building you will find RoR ready to use in the bin\Release directory.
