@@ -6,7 +6,6 @@ You can download and compile the Rigs of Rods sources completely with tools that
 == Required Software
 Download and install all required software first:
 * http://microsoft.com/express[Visual Studio C++ Express 2013]
-
 * http://microsoft.com/downloads/en/details.aspx?displaylang=en&FamilyID=3021d52b-514e-41d3-ad02-438a3ba730ba[DirectX SDK June 2010]
 * http://cmake.org/cmake/resources/software.html[CMake]
 
@@ -20,9 +19,9 @@ Since 0.39.2 it is possible to build Rigs of Rods under Windows with precompiled
 
 == Preparing the source code
 * Create an empty directory anywhere where you have enough free disk space (~3 GB) for example, we chose this now: `C:\dev\`
-* unpack the file *master.zip* into that directory. It will create a new directory called "master"
+* unpack the file `master.zip` into that directory. It will create a new directory called "master"
 * rename unpacked "master" to "rigsofrods-source"
-* unpack *ror-dependencies-*.zip* into `C:\dev\rigsofrods-source` as directory "dependencies" so that it is beside the "bin" and "source" directories.
+* unpack `ror-dependencies-*.zip` into `C:\dev\rigsofrods-source` as directory "dependencies" so that it is beside the "bin" and "source" directories.
 image::http://www.rigsofrods.com/wiki/images/4/4c/WinSource3.png[Dependencies directory location]
 
 == Using CMake
