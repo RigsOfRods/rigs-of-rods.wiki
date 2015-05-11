@@ -1,3 +1,4 @@
+= Compiling sources under Linux
 :toc:
 :toc-placement: preamble
 If you just want to install RoR without much hassle then have a look at these shell scripts, they bundle all necessary steps:
