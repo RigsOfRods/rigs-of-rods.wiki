@@ -79,9 +79,6 @@ cmake -DFREETYPE_INCLUDE_DIR=/usr/include/freetype2/ \
 make -j2
 sudo make install
 cd ..
-#not needed on 32bit OS
-sudo ln -s /usr/lib/x86_64-linux-gnu/OGRE-1.8.0/ /usr/local/lib/
-sudo mv /usr/local/lib/OGRE-1.8.0 /usr/local/lib/OGRE
 </source>
 ''' DON'T FORGET THE " ." after "...BOOL=OFF" '''
 
@@ -219,13 +216,10 @@ sudo apt-get install libwxgtk3.0-dev
 If you get errors running the make command on e.g. Debian and Ubuntu, you might need to change the makefile.
 Uncomment the lines marked below:
 <source lang="bash">
-wget http://modclub.rigsofrods.com/xavi/hydrax-0.5.2-ogre-17-patched.tar.bz2
-tar xvfj hydrax*
-cd hydrax-*
-## Fix for errors running the make command: remove the # on the lines below up to the end
-#cp makefile makefile.orig
-#sed 's|PREFIX =/usr|PREFIX =/usr/local|g' makefile.orig > makefile
-## end of fix
+git clone https://github.com/imperative/CommunityHydrax.git
+cd CommunityHydrax
+# make fails on some distributions. If that is the case, use this command instead:
+# make -j2 PREFIX=/usr/local
 make -j2
 sudo make install
 cd ..
