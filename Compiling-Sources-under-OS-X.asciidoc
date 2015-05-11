@@ -94,7 +94,7 @@ Build products::
 * Version: r031026 (2003-10-26)
 * Last checked: 2014-03-24
 * Source: http://www.digitalfanatics.org/cal/socketw/files/SocketW031026.tar.gz
-	
+
 Build steps::
 From RoR dependencies src/ directory
 [source, bash]
@@ -104,12 +104,12 @@ cd SocketW/src
 patch < ../../files/SocketW.diff
 make
 ----
-	
+
 Build products::
 
 * Headers: SocketW.h, sw_base.h, sw_config.h, sw_inet.h, sw_internal.h, sw_ssl.h, sw_unix.h
 * Static lib: libSocketW.a
-	
+
 ==== AngelScript
 * Description: Provides in-game scripting.
 
@@ -174,7 +174,7 @@ Sources file on mercurial (optional)::
 Build steps::
 . `mkdir Ogre/build && cd Ogre/build`
 . (incomplete)
-	
+
 Building Ogre with `RoRBuilder.py`
 
 Ogre is the trickiest library to get working. The codebase currently uses Ogre version 1.8.1 (2014-05). This is an explanation of how RoRBuilder.py does it.
@@ -182,7 +182,7 @@ Ogre is the trickiest library to get working. The codebase currently uses Ogre v
 ===== Step 1: Patch Ogre
 
 Patch description for Mavericks: https://github.com/osrf/homebrew-simulation/issues/2
-Patch itself (for Ogre 1.7.4): https://gist.github.com/hgaiser/7346167	
+Patch itself (for Ogre 1.7.4): https://gist.github.com/hgaiser/7346167
 
 * Build CppUnit: https://code.google.com/p/tonatiuh/wiki/InstallingCppUnitForMac
 * Doxygen
@@ -198,7 +198,7 @@ Change OgreOSXCocoaWindow.mm, line 235::
 * `NameValuePairList::const_iterator param_useNSView_pair(NULL);`
 to:
 * `NameValuePairList::const_iterator param_useNSView_pair;`
-	
+
 Change OgreOSXCocoaWindow.mm, line 121::
 * `NameValuePairList::const_iterator opt(NULL);`
 to:
@@ -219,7 +219,7 @@ to:
 * Description: GUI library for Ogre
 * Version: 3.2.0
 * Source: http://downloads.sourceforge.net/project/my-gui/MyGUI/MyGUI_3.2.0/MyGUI_3.2.0.zip
-	
+
 ===== Build steps
 [source, bash]
 ----
@@ -259,7 +259,7 @@ Packages not found so far:
 
 * OGRE
 * OGRE-Terrain
-* OGRE-Paging	
+* OGRE-Paging
 * OGRE-RTShaderSystem
 * OIS... finds version 1.3, presumably in system?
 
@@ -270,8 +270,8 @@ Build in sequential order:
 
 === WxWidgets
 * TODO
- 
- 
+
+
 === Ogre dependencies
   * Go here: http://www.ogre3d.org/download/source
   * Download Ogre 1.8.1 Source for Linux/OSX (88.6MB)
@@ -321,76 +321,76 @@ cp cocoa.diff ois-v1-3/
 cd ois-v1-3/
 patch -p0 < cocoa.diff
 ----
-  
+
 Copy over the new Xcode project; this is setup for OS X 10.9's compiler.
-  
+
 `xcodebuild -target OIS -target OISdylib -target OISstatic`
 
 MD5 hashes:
 ----
 Mac/XCode-2.2/OIS.xcodeproj/project.pbxproj
-  * unpatched v2.4	:		67cc905a253bd62b811fbe61a13757fd
-  * patched	v2.4	:		da1050e4f55abef93a341eefac470031
+  * unpatched v2.4		:	67cc905a253bd62b811fbe61a13757fd
+  * patched	v2.4		:	da1050e4f55abef93a341eefac470031
 includes/mac/MacMouse.h
-  * unpatched		:		ba394be60522be0396d496012a7106da
-  * patched			:		ba394be60522be0396d496012a7106da
+  * unpatched			:	ba394be60522be0396d496012a7106da
+  * patched			:	ba394be60522be0396d496012a7106da
 includes/mac/CocoaMouse.h
-  * unpatched		:	
-  * patched			:		9a9e52d0b7fd667383175ee30482be41
+  * unpatched			:
+  * patched			:	9a9e52d0b7fd667383175ee30482be41
 includes/mac/CocoaInputManager.h
-  * unpatched		:	
-  * patched			:		9c5dabefcd0aeb8d9c3311c7f10c15fb
+  * unpatched			:
+  * patched			:	9c5dabefcd0aeb8d9c3311c7f10c15fb
 includes/mac/MacHIDManager.h
-  * unpatched		:	
-  * patched			:		0e457b701a4588a8cf64d1621b5115ea
+  * unpatched			:
+  * patched			:	0e457b701a4588a8cf64d1621b5115ea
 includes/mac/MacKeyboard.h
-  * unpatched		:	
-  * patched			:		768fa8613a08378e27a2179609ba8591
+  * unpatched			:
+  * patched			:	768fa8613a08378e27a2179609ba8591
 includes/mac/MacHelpers.h
-  * unpatched		:	
-  * patched			:		afc98e9bebcbf474d9a0ad5788df32c1
+  * unpatched			:
+  * patched			:	afc98e9bebcbf474d9a0ad5788df32c1
 includes/mac/CocoaJoyStick.h
-  * unpatched		:	
-  * patched			:		458db382d99a281d530daed1706eb541
+  * unpatched			:
+  * patched			:	458db382d99a281d530daed1706eb541
 includes/mac/CocoaKeyboard.h
-  * unpatched		:	
-  * patched			:		6c17cee71a85f22442938a849ed786ee
+  * unpatched			:
+  * patched			:	6c17cee71a85f22442938a849ed786ee
 includes/mac/CocoaHelpers.h
-  * unpatched		:	
-  * patched			:		a8a5839d28332779c605164b7951f105
+  * unpatched			:
+  * patched			:	a8a5839d28332779c605164b7951f105
 demos/OISConsole.cpp
-  * unpatched		:	
-  * patched			:		5f43a6c8dc2eba201f94b4e9f0782a32
+  * unpatched			:
+  * patched			:	5f43a6c8dc2eba201f94b4e9f0782a32
 src/mac/MacHIDManager.cpp
-  * unpatched		:	
-  * patched			:		e28b6e083279db6752ff7e4e5ae48e29
+  * unpatched			:
+  * patched			:	e28b6e083279db6752ff7e4e5ae48e29
 src/mac/MacKeyboard.cpp
-  * unpatched		:	
-  * patched			:		ee0e37c2c86751a5f7e932c7bf86790e
+  * unpatched			:
+  * patched			:	ee0e37c2c86751a5f7e932c7bf86790e
 src/mac/MacHelpers.cpp
-  * unpatched		:	
-  * patched			:		dd7e4f453366a5c9dfdac3d8fff02a62
+  * unpatched			:
+  * patched			:	dd7e4f453366a5c9dfdac3d8fff02a62
 src/mac/CocoaMouse.mm
-  * unpatched		:	
-  * patched			:		afd3b71a1649d4ca3935564eaea214c0
+  * unpatched			:
+  * patched			:	afd3b71a1649d4ca3935564eaea214c0
 src/mac/CocoaInputManager.mm
-  * unpatched		:	
-  * patched			:		1ad299cc3fc93d54c7adfd485ebf9706
+  * unpatched			:
+  * patched			:	1ad299cc3fc93d54c7adfd485ebf9706
 src/mac/MacMouse.cpp
-  * unpatched		:	
-  * patched			:		e36622c5e8dc65233cd3ae239b0e49f6
+  * unpatched			:
+  * patched			:	e36622c5e8dc65233cd3ae239b0e49f6
 src/mac/MacInputManager.cpp
-  * unpatched		:	
-  * patched			:		f5ec147d80e3d8860e237fb820d98aba
+  * unpatched			:
+  * patched			:	f5ec147d80e3d8860e237fb820d98aba
 src/mac/CocoaJoyStick.mm
-  * unpatched		:	
-  * patched			:		a9284c05588f978e66326f5c38ad5b11
+  * unpatched			:
+  * patched			:	a9284c05588f978e66326f5c38ad5b11
 src/mac/CocoaKeyboard.mm
-  * unpatched		:	
-  * patched			:		f1db13e65a6705a07c12a868664ca43c
+  * unpatched			:
+  * patched			:	f1db13e65a6705a07c12a868664ca43c
 src/OISInputManager.cpp
-  * unpatched		:	
-  * patched			:		78d78b751aa14873e8659696b9728fac
+  * unpatched			:
+  * patched			:	78d78b751aa14873e8659696b9728fac
 ----
 
 === AngelScript
@@ -455,7 +455,7 @@ Re-imaged nightly, weekly, etc. depending on needs.
 rorbuild automated build workflow:
 
   * ssh in, login via GUI, and scp the files 30 seconds later (hackish, but works) and then trigger them to launch with ssh ("open") command.
-  
+
   * Modified master OS X home profile, with Xcode and Python "all set up."
 
   * Upon login, auto-create cached home directory from modified master profile directory template.
@@ -464,7 +464,7 @@ rorbuild automated build workflow:
 
   * Python "check-in" script to feed resulting build to Jenkins (running on a VPS)
 
-  * Cleanup code to log out. Home directory is wiped after account logs out. 
+  * Cleanup code to log out. Home directory is wiped after account logs out.
 
 This runs whenever we push the latest build to the machine.
 
