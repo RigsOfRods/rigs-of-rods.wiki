@@ -1,12 +1,9 @@
-:toc:
-:toc-placement!:
-
 If you just want to install RoR without much hassle then have a look at these shell scripts, they bundle all necessary steps:
 http://rigsofrods.com/threads/114853-Install-scripts-for-latest-snapshot-for-Debian-Ubuntu-Mint[Ubuntu/Debian/Mint]
 
 Ready made packages for various Linux distributions are available http://rigsofrods.com/threads/113517-Collection-of-prepuilt-packages-for-various-Linux-distributions[here].
 
-toc::[]
+[[_TOC_]]
 
 == Getting the required build dependencies
 
