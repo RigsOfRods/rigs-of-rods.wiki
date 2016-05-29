@@ -51,7 +51,7 @@ You have to compile a number of additional dependencies first to be able to comp
 
 <source lang="bash">
 cd ~/rigs-of-rods/source
-wget —c -O ogredeps.zip https://bitbucket.org/cabalistic/ogredeps/get/tip.zip
+wget -c -O ogredeps.zip https://bitbucket.org/cabalistic/ogredeps/get/tip.zip
 unzip -o ogredeps.zip
 cd cabalistic-ogredeps-*
 # remove OSX_DEPLOYMENT_TARGET so we can build with libc++ (requires 10.7+)
