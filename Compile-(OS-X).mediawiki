@@ -13,16 +13,16 @@ Status: Most dependencies are set up correctly.
 Rigs of Rods is a complex beast. It has a 3D engine, physics simulator, water and sky plug-ins, input device system, networking, localization plug-in module... and so on.
 
 Rigs of Rods is built in 4 steps:
-  * Download source code for RoR and supporting libraries (dependencies)
-  * Compile libraries
-  * Using CMake, create a Makefile for RoR
-  * Use make to build the RoR app
-  
+* Download source code of RoR and its dependencies
+* Compile dependencies
+* Generate a Makefile with CMake for RoR
+* Use make to build RoR
+
 = Prerequites =
 
 To compile RoR you will have to work with the Terminal (Finder -> Go To -> Utilities -> Terminal).
 
-You need XCode Command Line Tools
+You need the XCode Command Line Tools
 
 <source lang="bash">
 xcode-select --install
@@ -43,7 +43,7 @@ brew install boost --c++11
 
 = Additional dependencies not found in brew repositories =
 
-You have to compile a number of additional dependencies first to be able to compile RoR. Except for OGRE none of these are required to build RoR but highly recommended (or else you will lack GUI, vegetation, proper sky, multiplayer and scripting).
+You have to compile a number of additional dependencies first to be able to compile RoR. Except for OGRE and MyGUI none of these are required to build RoR but highly recommended (or else you will lack vegetation, dynamic sky, multiplayer and scripting).
 
 == OGRE ==
 
