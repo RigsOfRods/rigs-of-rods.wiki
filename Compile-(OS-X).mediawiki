@@ -93,7 +93,7 @@ export PKG_CONFIG_PATH="~/rigs-of-rods/install/lib/pkgconfig"
 
 <source lang="bash">
 cd "~/rigs-of-rods/source"
-git clone https://github.com/MyGUI/mygui.git
+git clone --depth 1 https://github.com/MyGUI/mygui.git
 cd mygui
 
 cmake -DCMAKE_INSTALL_PREFIX="~/rigs-of-rods/install" \
@@ -113,8 +113,8 @@ make install
 
 <source lang="bash">
 cd "~/rigs-of-rods/source"
-git clone --depth=1 https://github.com/Hiradur/ogre-paged.git
-cd ogre-paged
+git clone --depth 1 https://github.com/RigsOfRods/ogre-pagedgeometry
+cd ogre-pagedgeometry
 git pull
 cmake -DCMAKE_INSTALL_PREFIX="~/rigs-of-rods/install" \
 -DCMAKE_CXX_FLAGS="-stdlib=libc++ -std=c++11" \
@@ -129,9 +129,9 @@ make install
 
 <source lang="bash">
 cd "~/rigs-of-rods/source"
-wget -c -O caelum.zip http://caelum.googlecode.com/archive/3b0f1afccf5cb75c65d812d0361cce61b0e82e52.zip
-unzip -o caelum.zip
-cd caelum-*
+git clone --depth 1 https://github.com/RigsOfRods/ogre-caelum
+cd ogre-caelum
+git pull
 cmake -DCMAKE_INSTALL_PREFIX="~/rigs-of-rods/install" \
 -DCMAKE_CXX_FLAGS="-stdlib=libc++ -std=c++11" \
 -DCaelum_BUILD_SAMPLES:BOOL=OFF .
@@ -142,11 +142,11 @@ ln -sf "~/rigs-of-rods/install/lib/libCaelum.so" "~/rigs-of-rods/install/lib/OGR
 </source>
 
 
-== MySocketW ==
+== SocketW ==
 
 <source lang="bash">
 cd "~/rigs-of-rods/source"
-git clone --depth=1 https://github.com/Hiradur/mysocketw.git
+git clone --depth 1 https://github.com/RigsOfRods/socketw
 cd mysocketw
 git pull
 sed -i '/^PREFIX *=/d' Makefile.conf
