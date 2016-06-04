@@ -58,7 +58,6 @@ sed -i .orig 's/set(CMAKE_OSX_DEPLOYMENT_TARGET 10.6)//g' CMakeLists.txt
 cmake \
 -DCMAKE_CXX_FLAGS="-stdlib=libc++ -std=c++11" \
 -DCMAKE_INSTALL_PREFIX="~/rigs-of-rods/install" \
--DOGREDEPS_BUILD_CG:BOOL=TRUE \
 .
 make -j2
 make install
