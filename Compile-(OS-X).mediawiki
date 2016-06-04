@@ -38,7 +38,6 @@ Once brew is installed install these packages:
 
 <source lang="bash">
 brew install wget pkgconfig cmake wxwidgets openal-soft mercurial
-brew install boost --c++11
 </source>
 
 = Additional dependencies not found in brew repositories =
