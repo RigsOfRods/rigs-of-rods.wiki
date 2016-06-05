@@ -46,10 +46,19 @@ You have to compile a number of additional dependencies first to be able to comp
 
 == OGRE ==
 
+From now on the environment variables "ROR_INSTALL_DIR" and "ROR_SOURCE_DIR" have always to be set.
+Use the following commands every time you open a new terminal session or save them to your .bashrc so they are saved permanently.
+
+<source lang="bash">
+export ROR_SOURCE_DIR="$HOME/rigs-of-rods/source"
+export ROR_INSTALL_DIR="$HOME/rigs-of-rods/install"
+</source>
+
+
 === OGRE dependencies ===
 
 <source lang="bash">
-cd ~/rigs-of-rods/source
+cd "$ROR_SOURCE_DIR"
 wget -c -O ogredeps.zip https://bitbucket.org/cabalistic/ogredeps/get/tip.zip
 unzip -o ogredeps.zip
 cd cabalistic-ogredeps-*
@@ -57,7 +66,7 @@ cd cabalistic-ogredeps-*
 sed -i .orig 's/set(CMAKE_OSX_DEPLOYMENT_TARGET 10.6)//g' CMakeLists.txt
 cmake \
 -DCMAKE_CXX_FLAGS="-stdlib=libc++ -std=c++11" \
--DCMAKE_INSTALL_PREFIX="~/rigs-of-rods/install" \
+-DCMAKE_INSTALL_PREFIX="ROR_INSTALL_DIR" \
 .
 make -j2
 make install
@@ -66,11 +75,11 @@ make install
 === OGRE itself ===
 
 <source lang="bash">
-cd ~/rigs-of-rods/source
+cd "$ROR_SOURCE_DIR"
 hg clone https://bitbucket.org/sinbad/ogre -b v1-9
 cd ogre
 
-cmake -DCMAKE_INSTALL_PREFIX="~/rigs-of-rods/install" \
+cmake -DCMAKE_INSTALL_PREFIX="ROR_INSTALL_DIR" \
 -DCMAKE_CXX_FLAGS="-stdlib=libc++ -std=c++11" \
 -DCMAKE_BUILD_TYPE=RelWithDebInfo \
 -DOGRE_BUILD_RENDERSYSTEM_GL3PLUS=ON \
@@ -90,11 +99,11 @@ export PKG_CONFIG_PATH="$HOME/rigs-of-rods/install/lib/pkgconfig"
 == MyGUI ==
 
 <source lang="bash">
-cd "~/rigs-of-rods/source"
+cd "$ROR_SOURCE_DIR"
 git clone --depth 1 https://github.com/MyGUI/mygui.git
 cd mygui
 
-cmake -DCMAKE_INSTALL_PREFIX="~/rigs-of-rods/install" \
+cmake -DCMAKE_INSTALL_PREFIX="$ROR_INSTALL_DIR" \
 -DCMAKE_CXX_FLAGS="-stdlib=libc++ -std=c++11" \
 -DCMAKE_BUILD_TYPE:STRING=Release \
 -DMYGUI_RENDERSYSTEM:STRING=3 \
@@ -111,11 +120,11 @@ make install
 == OGRE Paged Geometry ==
 
 <source lang="bash">
-cd "~/rigs-of-rods/source"
+cd "$ROR_SOURCE_DIR"
 git clone --depth 1 https://github.com/RigsOfRods/ogre-pagedgeometry
 cd ogre-pagedgeometry
 git pull
-cmake -DCMAKE_INSTALL_PREFIX="~/rigs-of-rods/install" \
+cmake -DCMAKE_INSTALL_PREFIX="$ROR_INSTALL_DIR" \
 -DCMAKE_CXX_FLAGS="-stdlib=libc++ -std=c++11" \
 -DCMAKE_BUILD_TYPE:STRING=Release \
 -DPAGEDGEOMETRY_BUILD_SAMPLES:BOOL=OFF .
@@ -127,37 +136,37 @@ make install
 == Caelum ==
 
 <source lang="bash">
-cd "~/rigs-of-rods/source"
+cd "$ROR_SOURCE_DIR"
 git clone --depth 1 https://github.com/RigsOfRods/ogre-caelum
 cd ogre-caelum
 git pull
-cmake -DCMAKE_INSTALL_PREFIX="~/rigs-of-rods/install" \
+cmake -DCMAKE_INSTALL_PREFIX="$ROR_INSTALL_DIR" \
 -DCMAKE_CXX_FLAGS="-stdlib=libc++ -std=c++11" \
 -DCaelum_BUILD_SAMPLES:BOOL=OFF .
 make -j2
 make install
 # important step, so the plugin can load:
-ln -sf "~/rigs-of-rods/install/lib/libCaelum.so" "~/rigs-of-rods/install/lib/OGRE/"
+ln -sf "$ROR_INSTALL_DIR/lib/libCaelum.so" "~/rigs-of-rods/install/lib/OGRE/"
 </source>
 
 
 == SocketW ==
 
 <source lang="bash">
-cd "~/rigs-of-rods/source"
+cd "$ROR_SOURCE_DIR"
 git clone --depth 1 https://github.com/RigsOfRods/socketw
 cd mysocketw
 git pull
 sed -i '/^PREFIX *=/d' Makefile.conf
 make CFLAGS="-stdlib=libc++ -std=c++11" CXXFLAGS="-stdlib=libc++ -std=c++11" -j2 dylib
-PREFIX="~/rigs-of-rods/install" make installosx
+PREFIX="$ROR_INSTALL_DIR" make installosx
 </source>
 
 
 == AngelScript ==
 
 <source lang="bash">
-cd "~/rigs-of-rods/source"
+cd "$ROR_SOURCE_DIR"
 mkdir angelscript
 cd angelscript
 wget -c http://www.angelcode.com/angelscript/sdk/files/angelscript_2.22.1.zip
@@ -168,13 +177,14 @@ sed -i '/^LOCAL *=/d' makefile
 rm -f ../../lib/*
 make CFLAGS="-stdlib=libc++ -std=c++11" CXXFLAGS="-stdlib=libc++ -std=c++11" -j2
 rm -f ../../lib/*
-LOCAL="~/rigs-of-rods/install" make -s install
+LOCAL="$ROR_INSTALL_DIR" make -s install
 </source>
 
 
 = Rigs of Rods =
 
 <source lang="bash">
+cd "$ROR_SOURCE_DIR"
 git clone https://github.com/RigsOfRods/rigs-of-rods.git
 cd rigs-of-rods
 git pull
@@ -188,8 +198,8 @@ cmake \
 .
 make -j2
 sed -i .orig '/^PluginFolder=/d' bin/plugins.cfg
-echo "PluginFolder=~/rigs-of-rods/install/lib/OGRE" >>bin/plugins.cfg
-cp -R bin "~/rigs-of-rods/install"
+echo "PluginFolder=$ROR_INSTALL_DIR/lib/OGRE" >>bin/plugins.cfg
+cp -R bin "$ROR_INSTALL_DIR/"
 </source>
 
 If your build was successful you will find the binaries to start the game in ~/rigs-of-rods/install/bin
