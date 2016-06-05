@@ -83,7 +83,7 @@ make install
 '''IMPORTANT:''' After this step the environment variable "PKG_CONFIG_PATH" has always to be set, otherwise CMake will not be able to find OGRE. Do this now and every time you open a new Terminal:
 
 <source lang="bash">
-export PKG_CONFIG_PATH="~/rigs-of-rods/install/lib/pkgconfig"
+export PKG_CONFIG_PATH="$HOME/rigs-of-rods/install/lib/pkgconfig"
 </source>
 
 
