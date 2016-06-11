@@ -22,7 +22,7 @@ core requirements:
 *C/C++ compiler with support for C++11 (e.g. gcc >= 4.8)
 
 *boost: >= 1.50
-*cmake: >= 2.8
+*cmake: >= 3.0
 *curl
 *libssl
 *libgtk 2.0
