@@ -35,11 +35,11 @@ core requirements:
 optional but recommended:
 *AngelScript: 2.22.1 (if building without Angelscript you have to modify resources/particles/water.particle and remove "affector FireExtinguisher {effectiveness 	1}" )
 *Caelum: version 0.6.1 (for Ogre 1.8) or >= 0.6.2 (Ogre 1.9) - sky plugin, provides dynamic sky with day/night, weather and clouds
-*mysocketw: latest from git
+*socketw: >= 1.0.0
 *nvidia-cg-toolkit - required for Cg shader effects which some mods use. Works with every GPU regardless of vendor. Not libre software. Requires Ogre to be compiled by hand.
 *paged geometry: >=1.1.0 (Ogre 1.8), >= 1.2.0 (Ogre 1.9)
-  
-  
+
+
 == Installing required packages usually found in repositories ==
 
 ==== Ubuntu, Debian, Linux Mint and derivatives ====
@@ -92,9 +92,9 @@ cd ~/ror-deps
 
 Ogre version 1.9.x is required to build RoR. It's provided by many software repositories. Compiling by hand is only necessary if:
 * you want to see Cg shader effects (needs nvidia-cg-toolkit to be installed) - otherwise black/yellow placeholders will be shown
-* you want to make use of the new OpenGL 3+ render subsystem
 * your distribution doesn't have Ogre 1.9 in its repositories
-  
+* note: The experimental GL3+ rendering subsystem doesn't work with RoR and thus is not a reason to build from source
+
 ==== Ogredeps ====
 
 Ogre has some dependencies on its own which can be downloaded and built in one package. The package contains:
@@ -115,7 +115,8 @@ cd ..
 </source>
 
 
-To build ROR, you will later need to create a file with such content into /usr/share/pkgconfig/OIS.pc if none has been created:
+To build RoR, you will later need to create a file with such content into /usr/share/pkgconfig/OIS.pc if none has been created:
+
 <source>
 prefix=/usr/local
 exec_prefix=${prefix}
@@ -176,7 +177,7 @@ Paged Geometry is a plugin for OGRE taking care of vegetation. Without Paged Geo
 Modern versions of Fedora include this plugin in their repositories. If the ''dnf install'' command above succeeded, then you may not need these instructions to build from source.
 
 <source lang="bash">
-git clone https://github.com/RigsOfRods/ogre-paged
+git clone https://github.com/RigsOfRods/ogre-pagedgeometry
 cd ogre-paged
 cmake \
 -DCMAKE_BUILD_TYPE:STRING=RelWithDebInfo \
@@ -225,22 +226,22 @@ sudo rm /usr/local/lib/libCaelum.a
 sudo rm -rf /usr/local/include/Caelum
 </source>
 
-=== MySocketW (network play - no more optional even if you dont plan to do network) ===
+=== SocketW (network play - no more optional even if you don't plan to do network) ===
 
 MySocketW handles OS socket abstraction and is required for network play/multiplayer.
 
 NOTE: You have to install the OpenSSL development package before you compile (libssl is not required if you are using Debian/Ubuntu and derivatives and ran the apt-get install command above)
-NOTE: There is a SocketW package in usual repositories but ROR seems top need the one pointed here (from Hiradur) 
+NOTE: There is a SocketW package in usual repositories but RoR seems to need the one from git.
 
 <source lang="bash">
-git clone https://github.com/Hiradur/mysocketw.git
+git clone https://github.com/RigsOfRods/socketw.git
 cd mysocketw
 make -j2 shared
 sudo make install
 cd ..
 </source>
 
-since there is no uninstall script run this to remove SocketW
+Since there is no uninstall script run this to uninstall SocketW.
 
 <source lang="bash">
 sudo rm /usr/local/lib/libSocketW*
@@ -293,7 +294,7 @@ Note: if you built some dependencies from sources, then check that the install c
 <source lang="bash">
 cmake .
 </source>
-  
+
 === GUI  ===
 
 The cmake GUI may not be provided on all systems or has to be installed in addition to cmake.<br> To start the GUI for cmake run:
@@ -346,5 +347,3 @@ The use of ''find'' will give warnings about the directories no longer existing&
 * Xubuntu 14.04.1 64 bit -- [[User:Hiradur]] 22nd Oct, 2015
 * Fedora 23 64-bit with Radeon R9 390 graphics card -- [[User:Jeremybennett]] 9th Jan, 2016
 * Fedora CentOS7 64-bit gcc4.8 - [[User:skaiware]] 24th Jan, 2016
-
-[[Category:Development]] [[Category:CompileInstructions]]
