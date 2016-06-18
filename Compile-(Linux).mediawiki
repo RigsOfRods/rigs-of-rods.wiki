@@ -2,9 +2,9 @@
 
 = Tip: Shell scripts for automatic building =
 
-If you just want to install RoR without much hassle then have a look at these shell scripts, they bundle all necessary steps:
+If you just want to build and install RoR without much hassle then have a look at these shell scripts, they bundle all necessary steps:
 
-[http://www.rigsofrods.com/threads/114853-Install-scripts-for-latest-snapshot-for-Debian-Ubuntu-Mint Ubuntu/Debian/Mint]
+[https://github.com/RigsOfRods/ror-linux-buildscripts Ubuntu/Debian/Mint]
 
 
 = Introduction  =
