@@ -226,9 +226,9 @@ sudo rm /usr/local/lib/libCaelum.a
 sudo rm -rf /usr/local/include/Caelum
 </source>
 
-=== SocketW (network play - no more optional even if you don't plan to do network) ===
+=== SocketW (network play - optional) ===
 
-MySocketW handles OS socket abstraction and is required for network play/multiplayer.
+MySocketW provides OS socket abstraction and is required for network play/multiplayer.
 
 NOTE: You have to install the OpenSSL development package before you compile (libssl is not required if you are using Debian/Ubuntu and derivatives and ran the apt-get install command above)
 NOTE: There is a SocketW package in usual repositories but RoR seems to need the one from git.
