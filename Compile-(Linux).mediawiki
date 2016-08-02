@@ -324,7 +324,7 @@ make -j 12
 </source>
 
 
-That's it! You finally built Rigs of Rods. Now you should read [[Starting RoR under Linux]]
+That's it! You finally built Rigs of Rods. If you never ran Rigs of Rods before you need to run RoRConfig at least once before RoR. RoRConfig sets up the directory for configuration and other files.
 
 == Updating existing sources  ==
 
