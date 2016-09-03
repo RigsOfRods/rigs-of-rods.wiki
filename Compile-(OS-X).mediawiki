@@ -85,7 +85,7 @@ make install
 '''IMPORTANT:''' After this step the environment variable "PKG_CONFIG_PATH" has always to be set, otherwise CMake will not be able to find OGRE. Do this now and every time you open a new Terminal (setting it as $HOME is important, it didn't like the ~ shortcut last time I tried to do it):
 
 <source lang="bash">
-export PKG_CONFIG_PATH="$HOME/rigs-of-rods/install/lib/pkgconfig"
+export PKG_CONFIG_PATH=$HOME/rigs-of-rods/install/lib/pkgconfig
 </source>
 
 
@@ -104,6 +104,7 @@ make install
 
 == OGRE Paged Geometry ==
 
+For the time being didn't try to build with, so mileage may vary
 <source lang="bash">
 cd "$ROR_SOURCE_DIR"
 git clone --depth 1 https://github.com/RigsOfRods/ogre-pagedgeometry
@@ -120,6 +121,7 @@ make install
 
 == Caelum ==
 
+For the time being didn't try to build with, so mileage may vary
 <source lang="bash">
 cd "$ROR_SOURCE_DIR"
 git clone --depth 1 https://github.com/RigsOfRods/ogre-caelum
@@ -137,6 +139,7 @@ ln -sf "$ROR_INSTALL_DIR/lib/libCaelum.so" "~/rigs-of-rods/install/lib/OGRE/"
 
 == SocketW ==
 
+For the time being didn't try to build with, so mileage may vary
 <source lang="bash">
 cd "$ROR_SOURCE_DIR"
 git clone --depth 1 https://github.com/RigsOfRods/socketw
@@ -150,6 +153,7 @@ PREFIX="$ROR_INSTALL_DIR" make installosx
 
 == AngelScript ==
 
+For the time being didn't try to build with, so mileage may vary
 <source lang="bash">
 cd "$ROR_SOURCE_DIR"
 mkdir angelscript
@@ -173,11 +177,10 @@ cd "$ROR_SOURCE_DIR"
 git clone https://github.com/RigsOfRods/rigs-of-rods.git
 cd rigs-of-rods
 git pull
-Now for the big cheese (RoR):
 cmake -DCMAKE_INSTALL_PREFIX=~/rigs-of-rods/install/ -DROR_BUILD_CONFIGURATOR=OFF -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_CXX_FLAGS="-pipe -march=native -stdlib=libc++ -std=c++11"
 make -j2
 sed -i .orig '/^PluginFolder=/d' bin/plugins.cfg
-echo "PluginFolder=$ROR_INSTALL_DIR/lib/OGRE" >>bin/plugins.cfg
+echo "PluginFolder=$ROR_INSTALL_DIR/lib/OGRE" >> bin/plugins.cfg
 cp -R bin "$ROR_INSTALL_DIR/"
 </source>
 
