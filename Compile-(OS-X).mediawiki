@@ -20,25 +20,31 @@ Rigs of Rods is built in 4 steps:
 
 = Prerequites =
 
-To compile RoR you will have to work with the Terminal (Finder -> Go To -> Utilities -> Terminal).
+To compile RoR you will have to work with the Terminal (Applications -> Utilities -> Terminal).
 
-You need the XCode Command Line Tools
+You need the Xcode Command Line Tools
 
 <source lang="bash">
 xcode-select --install
 </source>
 
-You need the package manager brew to install some dependencies. See http://brew.sh for info. You should install without sudo to minimize risk of damaging your system.
+You need the Homebrew package manager to install some dependencies. See http://brew.sh for info. You should install without sudo to minimize risk of damaging your system; Homebrew handles permissions by itself already.
 
 <source lang="bash">
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 </source>
 
-Once brew is installed install these packages:
+Once Homebrew is installed install these packages:
 
 <source lang="bash">
 brew install wget pkgconfig cmake wxwidgets mercurial
 </source>
+
+= Manual patch for minor code edits =
+
+Here's a patch fixing most compile errors: https://gist.github.com/chilledfrogs/a98f9457f81163f0e90c86f72d1dc60a
+
+Manual linking fixes coming soon...
 
 = Additional dependencies not found in brew repositories =
 
@@ -172,6 +178,7 @@ LOCAL="$ROR_INSTALL_DIR" make -s install
 
 = Rigs of Rods =
 
+In $ROR_SOURCE_DIR/source/rigs-of-rods/source/main/CMakeLists.txt comment out (#) the line with USE_MUMBLE, since librt doesn't exist on Mac OS X; I will look for a solution since Mumble *with positional audio* is freely available for Mac OS X...
 <source lang="bash">
 cd "$ROR_SOURCE_DIR"
 git clone https://github.com/RigsOfRods/rigs-of-rods.git
@@ -184,4 +191,4 @@ echo "PluginFolder=$ROR_INSTALL_DIR/lib/OGRE" >> bin/plugins.cfg
 cp -R bin "$ROR_INSTALL_DIR/"
 </source>
 
-If your build was successful you will find the binaries to start the game in ~/rigs-of-rods/install/bin
+If your build was successful you will find the binaries to start the game in ~/rigs-of-rods/install/bin/
