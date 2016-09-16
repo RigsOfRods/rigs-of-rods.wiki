@@ -4,20 +4,30 @@ This wikipage is a draft for a http://docs.rigsofrods.org page.
 
 <table>
 <tr>
-<th>Name</th><th>Type</th><th>Default</th><th>Conf. file</th><th>Meaning</th>
+<th>Name</th><th>Type</th><th>Default</th><th>Conf. file</th><th>Description</th>
 </tr>
+<tr><th colspan="5">Application</th></tr>
 <tr>
 <td>app_state_active</td><td>AppState</td><td>BOOTSTRAP</td><td>~</td><td>Active game state</td>
 </tr>
 <tr>
 <td>app_state_pending</td><td>AppState</td><td>NONE</td><td>~</td><td>Pending change of game state. Any value besides NONE causes immediate game state switch.</td>
 </tr>
+<tr><th colspan="5">Simulation</th></tr>
 <tr><td>sim_terrain_active</td><td>string</td><td>(empty)</td><td>~</td><td>Current active terrain. Informative.</td></tr>
 <tr><td>sim_terrain_pending</td><td>string</td><td>(empty)</td><td>Preselected Map</td><td>Next simulation map to be entered. Doesn't trigger immediate change.</td></tr>
 <tr><td>sim_state_active</td><td>SimState</td><td>NONE</td><td>~</td><td>Current simulation state. Informative.</td></tr>
 <tr><td>sim_state_pending</td><td>SimState</td><td>NONE</td><td>~</td><td>Pending sim. state change. Triggers immediate change.</td></tr>
-<tr><td>NAME</td><td>TYPE</td><td>DEFAULT</td><td>CONFIGFILE</td><td>MEANING</td></tr>
-<tr><td>NAME</td><td>TYPE</td><td>DEFAULT</td><td>CONFIGFILE</td><td>MEANING</td></tr>
+<tr><th colspan="5">Multiplayer</th></tr>
+<tr><td>mp_state_active</td><td>MpState</td><td>DISABLED</td><td>~</td><td>Active multiplayer state.</td></tr>
+<tr><td>mp_state_pending</td><td>MpState</td><td>NONE</td><td>Network enable</td><td>Pending multiplayer state. Triggers immediate change.</td></tr>
+<tr><td>mp_server_host</td><td>string</td><td>(empty)</td><td>Server name</td><td>Multiplayer server to join.</td></tr>
+<tr><td>mp_server_port</td><td>int</td><td>0</td><td>Server port</td><td>Multiplayer server port.</td></tr>
+<tr><td>mp_server_password</td><td>string</td><td>(empty)</td><td>Server password</td><td>Multiplayer server password.</td></tr>
+<tr><td>mp_player_name</td><td>string</td><td>Anonymous</td><td>Nickname</td><td>Multiplayer nickname.</td></tr>
+
+
+
 </table>
 
 <!--
@@ -26,13 +36,7 @@ This wikipage is a draft for a http://docs.rigsofrods.org page.
 
 
 
-// Multiplayer
-static MpState          g_mp_state_active;       ///< Current state
-static MpState          g_mp_state_pending;      ///< Requested state change
-static std::string      g_mp_server_host;        // Replaces old SSETTING("Server name")     See 'Settings.h'
-static int              g_mp_server_port;        // Replaces old ISETTING("Server port")     See 'Settings.h'
-static std::string      g_mp_server_password;    // Replaces old SSETTING("Server password") See 'Settings.h'
-static std::string      g_mp_player_name;        // Replaces old SSETTING("Nickname")        See 'Settings.h'
+
 
 // Diagnostic
 static bool             g_diag_trace_globals;
