@@ -2,6 +2,8 @@ Since v0.4.7, RoR is internally driven by a set of global variables. These have 
 
 This wikipage is a draft for a http://docs.rigsofrods.org page.
 
+For meanings of AppState, MpState and SimState, see https://github.com/only-a-ptr/rigs-of-rods/blob/master/source/main/Application.h#L35-L61
+
 <table>
 <tr>
 <th>Name</th><th>Type</th><th>Default</th><th>Conf. file</th><th>Description</th>
