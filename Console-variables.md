@@ -54,6 +54,7 @@ This wikipage is a draft for a http://docs.rigsofrods.org page.
 
 <tr><th colspan="5">Diagnostic</th></tr>
 <tr><td>diag_trace_globals</td><td>bool</td><td>true</td><td>~</td><td>Log variable updates to RoR.log?</td></tr>
+<tr><td>diag_debug_envmap</td><td>bool</td><td>false</td><td>EnvMapDebug</td><td>Debug environment map?</td></tr>
 
 </table>
 
