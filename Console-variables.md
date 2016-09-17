@@ -39,7 +39,18 @@ This wikipage is a draft for a http://docs.rigsofrods.org page.
 <tr><td>sys_config_dir</td><td>string</td><td>$sys_user_dir/config</td><td>~</td><td>Configuration files location.</td></tr>
 <tr><td>sys_cache_dir</td><td>string</td><td>$sys_user_dir/cache</td><td>~</td><td>Mod cache read/write dir.</td></tr>
 <tr><td>sys_logs_dir</td><td>string</td><td>$sys_user_dir/logs</td><td>~</td><td>Logs directory.</td></tr>
-<tr><td>sys_resources_dir</td><td>string</td><td>$sys_process_dir/resources</td><td>~</td><td>Builtin game resources.</td></tr>
+<tr><td>sys_resources_dir</td><td>string</td><td>$sys_process_dir /resources</td><td>~</td><td>Builtin game resources.
+<tr><td>sys_screenshots_dir</td><td>string</td><td>$sys_user_dir /screenshots</td><td>~</td><td>Screenshots output directory.</td></tr>
+<tr><td>sys_screenshots_format</td><td>string</td><td>jpg</td><td>Screenshot Format</td><td>Screenshot fileformat.</td></tr>
+
+
+<tr><th colspan="5">Gfx</th></tr>
+<tr><td>gfx_sight_range</td><td>float</td><td>5000</td><td>SightRange</td><td>Sight range of 3D scene.</td></tr>
+<tr><td>gfx_mirrors_mode</td><td>int</td><td>0</td><td>Mirrors</td><td>Enable mirrors? 0=no, 1=yes</td></tr>
+<tr><td>gfx_fov_external</td><td>float</td><td>60</td><td>FOV External</td><td>Field of view.</td></tr>
+<tr><td>gfx_fov_internal</td><td>float</td><td>70</td><td>FOV Internal</td><td>Field of view.</td></tr>
+<tr><td>gfx_envmap_mode</td><td>int</td><td>2</td><td>* Envmap<br>* EnvmapUpdateRate</td><td>Realtime vehicle reflection (environment map). 0=disabled; 1-6: update interleaving (1=update each frame, 2=update every 2n frame...)</td></tr>
+
 
 <tr><th colspan="5">Diagnostic</th></tr>
 <tr><td>diag_trace_globals</td><td>bool</td><td>true</td><td>~</td><td>Log variable updates to RoR.log?</td></tr>
