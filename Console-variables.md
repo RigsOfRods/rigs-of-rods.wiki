@@ -99,19 +99,6 @@ dirsep=\      ---------------- ELIMINATE!!!!
 
 ------------ TODO ----------------
 
--- INPUT
-Input Grab=All     ;; input_grab_mode
-ArcadeControls=Yes ;; input_use_arcade
-
--- APP
-Language=Czech       ;; app_language
-Language Short=cs_CZ ;; app_locale
-Multi-threading=Yes  ;; app_multithread
-
--- SYS
-Profiler output dir= ;; sys_profiler_dir
-~~TODO~~             ;; sys_screenshot_dir
-Screenshot Format    ;; sys_screenshot_format
 
 -- GFX
 STR   Sky effects         ;; gfx_sky_effects
@@ -129,6 +116,7 @@ GUID=1ada7909-b929-4240-b7b5-39cd082755f8 ;; mp_guid
 Sound Volume              ;; audio_master_volume
 Creak Sound=No            ;; audio_enable_creak
 AudioDevice= °STR°        ;; audio_device_name
+MainMenuMusic             ;; audio_menu_music
 
 -- SIM
 "Replay mode"        ;; sim_replay_enabled
@@ -170,5 +158,20 @@ RigImporter_PrintMessagesToLog=No           ;; diag_rig_log_messages
 Debug Collisions=No ;; diag_collisions
 Debug Truck Mass=No ;; diag_truck_mass
 EnvMapDebug=No      ;; diag_envmap
+
+
+-- INPUT
+Input Grab=All     ;; input_grab_mode
+ArcadeControls=Yes ;; input_use_arcade
+
+-- APP
+Language=Czech       ;; app_language
+Language Short=cs_CZ ;; app_locale
+Multi-threading=Yes  ;; app_multithread
+
+-- SYS
+Profiler output dir= ;; sys_profiler_dir
+~~TODO~~             ;; sys_screenshot_dir
+Screenshot Format    ;; sys_screenshot_format
 
 ```
