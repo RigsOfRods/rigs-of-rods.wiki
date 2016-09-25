@@ -137,13 +137,7 @@ AudioDevice= °STR°        ;; audio_device_name
 Position Storage=No  ;; sim_position_storage
 Preselected Truck    ;; sim_next_vehicle
 
--- DIAG
-RigImporter_Debug_TraverseAndLogAllNodes=No ;; diag_rig_log_node_import
-RigImporter_PrintNodeStatsToLog=No          ;; diag_rig_log_node_stats
-RigImporter_PrintMessagesToLog=No           ;; diag_rig_log_messages
-Debug Collisions=No ;; diag_collisions
-Debug Truck Mass=No ;; diag_truck_mass
-EnvMapDebug=No      ;; diag_envmap
+
 
 -------------- DONE ---------------
 
@@ -168,5 +162,13 @@ STR   Vegetation=         ;; gfx_vegetation_mode
 STR   Shadow technique=   ;; gfx_shadow_mode
 FLOAT SightRange=5000     ;; gfx_sight_range
 BOOL  Skidmarks           ;; gfx_skidmarks_mode
+
+-- DIAG
+RigImporter_Debug_TraverseAndLogAllNodes=No ;; diag_rig_log_node_import
+RigImporter_PrintNodeStatsToLog=No          ;; diag_rig_log_node_stats
+RigImporter_PrintMessagesToLog=No           ;; diag_rig_log_messages
+Debug Collisions=No ;; diag_collisions
+Debug Truck Mass=No ;; diag_truck_mass
+EnvMapDebug=No      ;; diag_envmap
 
 ```
