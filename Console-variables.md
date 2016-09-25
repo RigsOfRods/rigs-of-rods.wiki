@@ -97,45 +97,53 @@ NoCrashRpt=No
 Trigger Debug=No
 dirsep=\      ---------------- ELIMINATE!!!!
 
--- CVAR ---
+------------ TODO ----------------
 
+-- INPUT
+Input Grab=All     ;; input_grab_mode
 ArcadeControls=Yes ;; input_use_arcade
-AudioDevice=OpenAL Soft on Speakers (2- High Definition Audio Device) ;; audio_device_name
-Creak Sound=No ;; audio_enable_creak
-Debug Collisions=No ;; diag_collisions
-Debug Truck Mass=No ;; diag_truck_mass
-EnvMapDebug=No ;; diag_envmap
 
-GUID=1ada7909-b929-4240-b7b5-39cd082755f8 ;; mp_guid
-
-Input Grab=All ;; input_grab_mode
-Language=Czech ;; app_language
+-- APP
+Language=Czech       ;; app_language
 Language Short=cs_CZ ;; app_locale
 Multi-threading=Yes  ;; app_multithread
 
-
+-- SYS
 Profiler output dir= ;; sys_profiler_dir
 ~~TODO~~             ;; sys_screenshot_dir
 Screenshot Format    ;; sys_screenshot_format
 
+-- GFX
 STR   Sky effects         ;; gfx_sky_effects
 STR   Water effects=      ;; gfx_water_mode
 FLOAT FOV External=60     ;; gfx_fov_external
 FLOAT FOV Internal=75     ;; gfx_fov_internal
 FLOAT FPS-Limiter=200     ;; gfx_fps_limit
 VideoCameraDebug=No       ;; diag_videocameras
-User Token                ;; mp_user_token
-Sound Volume              ;; audio_master_volume
 
+-- MP
+User Token                ;; mp_user_token
+GUID=1ada7909-b929-4240-b7b5-39cd082755f8 ;; mp_guid
+
+-- AUDIO
+Sound Volume              ;; audio_master_volume
+Creak Sound=No            ;; audio_enable_creak
+AudioDevice= °STR°        ;; audio_device_name
+
+-- SIM
 "Replay mode"        ;; sim_replay_enabled
 "Replay length"      ;; sim_replay_length
 "Replay Steps per second" ;; sim_replay_stepping
 Position Storage=No  ;; sim_position_storage
 Preselected Truck    ;; sim_next_vehicle
 
+-- DIAG
 RigImporter_Debug_TraverseAndLogAllNodes=No ;; diag_rig_log_node_import
 RigImporter_PrintNodeStatsToLog=No          ;; diag_rig_log_node_stats
 RigImporter_PrintMessagesToLog=No           ;; diag_rig_log_messages
+Debug Collisions=No ;; diag_collisions
+Debug Truck Mass=No ;; diag_truck_mass
+EnvMapDebug=No      ;; diag_envmap
 
 -------------- DONE ---------------
 
