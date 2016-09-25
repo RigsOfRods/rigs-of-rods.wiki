@@ -65,3 +65,100 @@ More to come!
 <!--
 <tr><td>NAME</td><td>TYPE</td><td>DEFAULT</td><td>CONFIGFILE</td><td>MEANING</td></tr>
 -->
+
+# Raw status notes
+```
+ROR.CFG - STATUS
+================
+
+-- ?? --
+Configurator Size=500, 600
+GearboxMode=Automatic shift
+Lights=All vehicles, main lights
+Mirrors=Yes
+
+-- DEAD ---
+Shadow optimizations=Yes
+Advanced Logging=No
+Allow NVPerfHUD=No
+Beam Break Debug=No
+Beam Deform Debug=No
+Colour Depth
+DOF=No
+DOFDebug=No
+DevMode=No       ----------- REMOVE
+DisableCollisions              
+DisableSelfCollisions=No
+Enable Ingame Console=No
+Enforce Log Path=
+Floating-point mode=Fastest
+Motion blur=No
+NoCrashRpt=No
+Trigger Debug=No
+dirsep=\      ---------------- ELIMINATE!!!!
+
+-- CVAR ---
+
+ArcadeControls=Yes ;; input_use_arcade
+AudioDevice=OpenAL Soft on Speakers (2- High Definition Audio Device) ;; audio_device_name
+Creak Sound=No ;; audio_enable_creak
+Debug Collisions=No ;; diag_collisions
+Debug Truck Mass=No ;; diag_truck_mass
+EnvMapDebug=No ;; diag_envmap
+
+GUID=1ada7909-b929-4240-b7b5-39cd082755f8 ;; mp_guid
+
+Input Grab=All ;; input_grab_mode
+Language=Czech ;; app_language
+Language Short=cs_CZ ;; app_locale
+Multi-threading=Yes  ;; app_multithread
+
+
+Profiler output dir= ;; sys_profiler_dir
+~~TODO~~             ;; sys_screenshot_dir
+Screenshot Format    ;; sys_screenshot_format
+
+STR   Sky effects         ;; gfx_sky_effects
+STR   Water effects=      ;; gfx_water_mode
+FLOAT FOV External=60     ;; gfx_fov_external
+FLOAT FOV Internal=75     ;; gfx_fov_internal
+FLOAT FPS-Limiter=200     ;; gfx_fps_limit
+VideoCameraDebug=No       ;; diag_videocameras
+User Token                ;; mp_user_token
+Sound Volume              ;; audio_master_volume
+
+"Replay mode"        ;; sim_replay_enabled
+"Replay length"      ;; sim_replay_length
+"Replay Steps per second" ;; sim_replay_stepping
+Position Storage=No  ;; sim_position_storage
+Preselected Truck    ;; sim_next_vehicle
+
+RigImporter_Debug_TraverseAndLogAllNodes=No ;; diag_rig_log_node_import
+RigImporter_PrintNodeStatsToLog=No          ;; diag_rig_log_node_stats
+RigImporter_PrintMessagesToLog=No           ;; diag_rig_log_messages
+
+-------------- DONE ---------------
+
+Force Feedback=Yes          ;; input_forcefback_enable
+Force Feedback Camera=0                        _camera
+Force Feedback Centering=50                    _centering
+Force Feedback Gain=100                        _gain
+Force Feedback Stress=100                      _stress
+
+
+BOOL  Waves=No            ;; gfx_water_waves
+BOOL  disableOverViewMap  ;; gfx_minimap_mode
+BOOL  Particles=Yes       ;; gfx_particles_mode
+BOOL  Glow=No             ;; gfx_enable_glow
+BOOL  HDR=No              ;; gfx_enable_hdr
+BOOL  HeatHaze=No         ;; gfx_enable_heathaze
+BOOL  Envmap=Yes          ;; gfx_envmap_mode
+STR   External Camera Mode;; gfx_extcam_mode
+BOOL  Sunburn=No          ;; gfx_enable_sunburn
+STR   Texture Filtering=  ;; gfx_texture_filter
+STR   Vegetation=         ;; gfx_vegetation_mode
+STR   Shadow technique=   ;; gfx_shadow_mode
+FLOAT SightRange=5000     ;; gfx_sight_range
+BOOL  Skidmarks           ;; gfx_skidmarks_mode
+
+```
