@@ -36,13 +36,13 @@ For meanings of AppState, MpState and SimState, see https://github.com/only-a-pt
 
 
 <tr><th colspan="5">System</th></tr>
-<tr><td>sys_process_dir</td><td>string</td><td>(process path)</td><td>~</td><td>Directory where RoR is currently running.</td></tr>
-<tr><td>sys_user_dir</td><td>string</td><td>(OS-dependent)</td><td>~</td><td>User directory. Windows: MyDocuments/Rigs of Rods [version]; Linux: ~/.rigsofrods; OSX: ~/.RigsOfRods</td></tr>
-<tr><td>sys_config_dir</td><td>string</td><td>$sys_user_dir/config</td><td>~</td><td>Configuration files location.</td></tr>
-<tr><td>sys_cache_dir</td><td>string</td><td>$sys_user_dir/cache</td><td>~</td><td>Mod cache read/write dir.</td></tr>
-<tr><td>sys_logs_dir</td><td>string</td><td>$sys_user_dir/logs</td><td>~</td><td>Logs directory.</td></tr>
-<tr><td>sys_resources_dir</td><td>string</td><td>$sys_process_dir /resources</td><td>~</td><td>Builtin game resources.
-<tr><td>sys_screenshots_dir</td><td>string</td><td>$sys_user_dir /screenshots</td><td>~</td><td>Screenshots output directory.</td></tr>
+<tr><td>sys_process_dir</td><td>string</td><td>(detect)</td><td>~</td><td>Directory where RoR is currently running.</td></tr>
+<tr><td>sys_user_dir</td><td>string</td><td>(detect)</td><td>~</td><td>User directory. Windows: MyDocuments/Rigs of Rods [version]; Linux: ~/.rigsofrods; OSX: ~/.RigsOfRods</td></tr>
+<tr><td>sys_config_dir</td><td>string</td><td>$user/config</td><td>~</td><td>Configuration files location.</td></tr>
+<tr><td>sys_cache_dir</td><td>string</td><td>$user/cache</td><td>~</td><td>Mod cache read/write dir.</td></tr>
+<tr><td>sys_logs_dir</td><td>string</td><td>$user/logs</td><td>~</td><td>Logs directory.</td></tr>
+<tr><td>sys_resources_dir</td><td>string</td><td>$workdir /resources</td><td>~</td><td>Builtin game resources.
+<tr><td>sys_screenshots_dir</td><td>string</td><td>$user /screenshots</td><td>~</td><td>Screenshots output directory.</td></tr>
 <tr><td>sys_screenshots_format</td><td>string</td><td>jpg</td><td>Screenshot Format</td><td>Screenshot fileformat.</td></tr>
 
 
@@ -51,7 +51,7 @@ For meanings of AppState, MpState and SimState, see https://github.com/only-a-pt
 <tr><td>gfx_mirrors_mode</td><td>int</td><td>0</td><td>Mirrors</td><td>Enable mirrors? 0=no, 1=yes</td></tr>
 <tr><td>gfx_fov_external</td><td>float</td><td>60</td><td>FOV External</td><td>Field of view.</td></tr>
 <tr><td>gfx_fov_internal</td><td>float</td><td>70</td><td>FOV Internal</td><td>Field of view.</td></tr>
-<tr><td>gfx_envmap_mode</td><td>int</td><td>2</td><td>* Envmap<br>* EnvmapUpdateRate</td><td>Realtime vehicle reflection (environment map). 0=disabled; 1-6: update interleaving (1=update each frame, 2=update every 2n frame...)</td></tr>
+<tr><td>gfx_envmap_mode</td><td>int</td><td>2</td><td>Envmap + EnvmapUpdateRate</td><td>Realtime vehicle reflection (environment map). 0=disabled; 1-6: update interleaving (1=update each frame, 2=update every 2n frame...)</td></tr>
 
 
 <tr><th colspan="5">Diagnostic</th></tr>
@@ -118,6 +118,8 @@ GUID=1ada7909-b929-4240-b7b5-39cd082755f8 ;; mp_guid
 "Replay Steps per second" ;; sim_replay_stepping
 Position Storage=No  ;; sim_position_storage
 Preselected Truck    ;; sim_next_vehicle
+Preselected TruckConfig
+Enter Preselected Truck
 
 
 
