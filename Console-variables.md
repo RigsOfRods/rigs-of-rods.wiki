@@ -112,26 +112,9 @@ VideoCameraDebug=No       ;; diag_videocameras
 User Token                ;; mp_user_token
 GUID=1ada7909-b929-4240-b7b5-39cd082755f8 ;; mp_guid
 
--- SIM
-"Replay mode"        ;; sim_replay_enabled
-"Replay length"      ;; sim_replay_length
-"Replay Steps per second" ;; sim_replay_stepping
-Position Storage=No  ;; sim_position_storage
-Preselected Truck    ;; sim_next_vehicle
-Preselected TruckConfig
-Enter Preselected Truck
-
-
-
 -------------- DONE ---------------
 
-Force Feedback=Yes          ;; input_forcefback_enable
-Force Feedback Camera=0                        _camera
-Force Feedback Centering=50                    _centering
-Force Feedback Gain=100                        _gain
-Force Feedback Stress=100                      _stress
-
-
+--- GFX
 BOOL  Waves=No            ;; gfx_water_waves
 BOOL  disableOverViewMap  ;; gfx_minimap_mode
 BOOL  Particles=Yes       ;; gfx_particles_mode
@@ -159,6 +142,11 @@ EnvMapDebug=No      ;; diag_envmap
 -- INPUT
 Input Grab=All     ;; input_grab_mode
 ArcadeControls=Yes ;; input_use_arcade
+Force Feedback=Yes          ;; input_forcefback_enable
+Force Feedback Camera=0                        _camera
+Force Feedback Centering=50                    _centering
+Force Feedback Gain=100                        _gain
+Force Feedback Stress=100                      _stress
 
 -- APP
 Language=Czech       ;; app_language
