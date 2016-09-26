@@ -112,12 +112,6 @@ VideoCameraDebug=No       ;; diag_videocameras
 User Token                ;; mp_user_token
 GUID=1ada7909-b929-4240-b7b5-39cd082755f8 ;; mp_guid
 
--- AUDIO
-Sound Volume              ;; audio_master_volume
-Creak Sound=No            ;; audio_enable_creak
-AudioDevice= °STR°        ;; audio_device_name
-MainMenuMusic             ;; audio_menu_music
-
 -- SIM
 "Replay mode"        ;; sim_replay_enabled
 "Replay length"      ;; sim_replay_length
@@ -173,5 +167,11 @@ Multi-threading=Yes  ;; app_multithread
 Profiler output dir= ;; sys_profiler_dir
 ~~TODO~~             ;; sys_screenshot_dir
 Screenshot Format    ;; sys_screenshot_format
+
+-- AUDIO
+Sound Volume              ;; audio_master_volume
+Creak Sound=No            ;; audio_enable_creak
+AudioDevice= °STR°        ;; audio_device_name
+MainMenuMusic             ;; audio_menu_music
 
 ```
