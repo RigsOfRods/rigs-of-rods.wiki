@@ -77,6 +77,7 @@ Roles:
 <tr><td>gfx_shadow_mode        <td>int (boot)        <td>(PSSM)       <td>Shadow technique          <td>
 <tr><td>gfx_sight_range        <td>float (live)      <td>5000.0       <td>SightRange                <td>
 <tr><td>gfx_skidmarks_mode     <td>int (next)        <td>1            <td>Skidmarks                 <td>
+<tr><td>gfx_flares_mode        <td>int (next)        <td>3            <td>Lights                    <td>Flares and lights. Takes effect on vehicle (re)spawn.
 
 
 <tr><th colspan="5">Input</th>
