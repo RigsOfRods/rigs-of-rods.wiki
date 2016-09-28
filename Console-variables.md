@@ -23,6 +23,7 @@ Roles:
 <tr><td>app_language           <td>string (boot)     <td>English      <td>Language           <td>
 <tr><td>app_locale             <td>string (boot)     <td>en_EN        <td>Language Short     <td>
 <tr><td>app_multithread        <td>bool (next)       <td>true         <td>Multi-threading    <td>
+<tr><td>sys_screenshot_format  <td>string (next)     <td>jpg          <td>Screenshot Format  <td>Fileformat
 
 
 <tr><th colspan="5">Simulation</th>
@@ -53,8 +54,8 @@ Roles:
 <tr><td>sys_logs_dir           <td>string (live)     <td>$user/logs            <td>~                   <td>Logs directory.
 <tr><td>sys_profiler_dir       <td>string (live)     <td>$user /profiler       <td>Profiler output dir <td>Logs directory.
 <tr><td>sys_resources_dir      <td>string (boot)     <td>$workdir /resources   <td>~                   <td>Builtin game resources
-<tr><td>sys_screenshots_dir    <td>string (live)     <td>$user /screenshots    <td>~                   <td>Screenshots output directory
-<tr><td>sys_screenshots_format <td>string (next)     <td>jpg                   <td>Screenshot Format   <td>Screenshot fileformat
+<tr><td>sys_screenshot_dir     <td>string (live)     <td>$user /screenshots    <td>~                   <td>Screenshots output directory
+
 
 
 <tr><th colspan="5">Gfx</th>
@@ -80,15 +81,20 @@ Roles:
 <tr><td>gfx_flares_mode        <td>int (next)        <td>3            <td>Lights                    <td>Flares and lights. Takes effect on vehicle (re)spawn.
 
 
-<tr><th colspan="5">Input</th>
+<tr><th colspan="5">Input/Output</th>
 
-<tr><td>input_grab_mode        <td>int (boot)        <td>1            <td>Input Grab                <td>Input grabbing mode
-<tr><td>input_use_arcade       <td>bool (next)       <td>false        <td>ArcadeControls            <td>
-<tr><td>input_ff_enabled       <td>bool (next)       <td>false        <td>Force Feedback            <td>Force feedback enabled?
-<tr><td>input_ff_camera        <td>float (live)      <td>             <td>Force Feedback Camera     <td>Force feedback camera gain
-<tr><td>input_ff_centering     <td>float (live)      <td>0.5          <td>Force Feedback Centering  <td>Force feedback center gain
-<tr><td>input_ff_gain          <td>float (live)      <td>1.0          <td>Force Feedback Gain       <td>Force feedback master gain
-<tr><td>input_ff_stress        <td>float (live)      <td>1.0          <td>Force Feedback Stress     <td>Force feedback stress gain   
+<tr><td>io_input_grab_mode       <td>int (boot)        <td>1            <td>Input Grab                <td>Input grabbing mode
+<tr><td>io_arcade_controls       <td>bool (next)       <td>false        <td>ArcadeControls            <td>
+<tr><td>io_ff_enabled            <td>bool (next)       <td>false        <td>Force Feedback            <td>Force feedback enabled?
+<tr><td>io_ff_camera_gain        <td>float (live)      <td>             <td>Force Feedback Camera     <td>Force feedback camera gain
+<tr><td>io_ff_center_gain        <td>float (live)      <td>0.5          <td>Force Feedback Centering  <td>Force feedback center gain
+<tr><td>io_ff_master_gain        <td>float (live)      <td>1.0          <td>Force Feedback Gain       <td>Force feedback master gain
+<tr><td>io_ff_stress_gain        <td>float (live)      <td>1.0          <td>Force Feedback Stress     <td>Force feedback stress gain  
+<tr><td>io_outgauge_mode         <td>int (boot)        <td>0            <td>OutGauge Mode             <td>1=enabled
+<tr><td>io_outgauge_ip           <td>string (boot)     <td>192.168.1.100<td>OutGauge IP               <td>
+<tr><td>io_outgauge_port         <td>int (boot)        <td>1337         <td>OutGauge Port             <td>
+<tr><td>io_outgauge_delay        <td>float (boot)      <td>10.0         <td>OutGauge Delay            <td>
+<tr><td>io_outgauge_id           <td>int (boot)        <td>0            <td>OutGauge ID               <td> 
 
 
 <tr><th colspan="5">Audio</th>
@@ -165,9 +171,5 @@ User Token                ;; mp_user_token
 GUID=1ada7909-b929-4240-b7b5-39cd082755f8 ;; mp_guid
 
 -------------- DONE ---------------
-
-
-
-
 
 ```
