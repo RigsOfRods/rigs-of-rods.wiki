@@ -1,9 +1,9 @@
-Composing nice and clean commits is just as important as writing nice and clean code; it helps your co-developers to easily see what you changed and what are you tried to archieve with the change.
+Composing nice and clean commits is just as important as writing nice and clean code; it helps your co-developers to easily see what you changed and what are you tried to achieve with the change.
 
 === Rule #1: Commit only affected files together ===
 When you commit 2 or more files at once, you're basically saying: "my change affected all these files; if one was missing, the commit would break the build". Which also means: if you changed the same thing in multiple files and those changes do not affect each other, you should commit the files one by one. Examples:
-* If you move a forward declaration from some header to ForwardDeclarations.h, you should commit both files at once. Everyone will plainly see what happened and commiting only one file would break the build.
-* If you do a header-guard cleanup in several files, you should commit them one by one (but nobody would probably complain if you commited them at once).
+* If you move a forward declaration from some header to ForwardDeclarations.h, you should commit both files at once. Everyone will plainly see what happened and committing only one file would break the build.
+* If you do a header guard cleanup in several files, you should commit them one by one (but nobody would probably complain if you committed them at once).
 * if you do both aforementioned changes at the same time (it's often tempting to do cleanups on-the-way), take care not to commit it all at once. The 'forward declaration' change should be separated from the rest.
 
 === Rule #2: Change one thing at a time ===
@@ -14,23 +14,18 @@ Sticking to this rule requires you to think ahead a bit: If you've already made 
 === Rule #3: Write meaningful commit messages ===
 Commit message is the first thing your co-devs will look at, and it should give them a complete idea what the commit does (but just an idea, you don't need to re-tell what the code already says).
 
-Aditionally, here's a list of prefixes which should be in every commit message. HINT: If your change doesn't match either of these, then you probably changed too much at once :)
+Additionally, here's a list of prefixes which should be on every commit message. HINT: If your change doesn't match either of these, then you probably changed too much at once :)
 
-* "Add" when you added things
-* "Backport" when you backported things
-* "Cleanup" when you did a cleanup
-* "Codechange" when you did a change to the code only, which doesn't effect gameplay in any way (so no bugfix!)
-* "Change" when you made a change (use it as little as possible, unclear entry)
-* "Doc", "Documentation" when the changes are only regarding documentation
-* "Feature" when you added a feature
-* "Fix" when you fixed something
-* "Merge" when you merged a branch to the trunk
-* "Prepare" when it's something that prepares a bigger change
-* "Regression" when it came from regression tests
-* "Release" when a release is... released
-* "Remove" when you remove a branch/file
-* "Revert" when you dare to revert something
-* "Sync" when you are syncing a branch
-* "Update" for language commits only
+- :construction: `:construction:` Work in progress (WIP).
+- :bug: `:bug:` Bugfix.
+- 🎮 `:video_game:` An adjustment/change of gameplay.
+- 🔧 `:wrench:` Internal change (codechange) which doesn't affect user experience.
+- ✨ `:sparkles:` New feature.
+- 📚 `:books:` Change of documentation only.
+- 📐 `:triangular_ruler:` Code cleanup (codechange only)
+- 🎌 `:crossed_flags:` Language only commit
+- ✅ `:white_check_mark:` Merge of pull-request (PR)
+- 🔙 `:back:` Revert commit
+- 🎉 `:tada:` Release!
 
 Happy coding!
