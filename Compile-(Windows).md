@@ -32,7 +32,9 @@ Using CMake
 
 -   Start cmake from the Windows start menu: START-&gt;Programs-&gt;CMake-&gt;cmake-gui
 -   *Where is the source code*: ```C:\dev\rigsofrods-source\```
--   *Where to build the binaries*: ```C:\dev\rigsofrods-source\build\```
+-   *Where to build the binaries*:
+    -   for a 32 bit build: ```C:\dev\rigsofrods-source\build_x86```
+    -   for a 64 bit build: ```C:\dev\rigsofrods-source\build_x64```
 
 <img src="https://archives.rigsofrods.org/wiki/images/8/80/WinSource4.png" title="WinSource4.png" alt="WinSource4.png" width="500" />
 
@@ -52,7 +54,7 @@ Using CMake
 Compiling the source code
 -------------------------
 
--   Navigate in Windows explorer to the folder ```C:\dev\rigsofrods-source\build\_x86``` (or build\_x64 for 64 bit) and open the file RoR.sln. Visual Studio should open. (if you are asked, open with Visual Studio for C++)
+-   Navigate in Windows explorer to the folder ```C:\dev\rigsofrods-source\build_x86``` (or build_x64 for 64 bit) and open the file RoR.sln. Visual Studio should open. (if you are asked, open with Visual Studio for C++)
 <img src="https://archives.rigsofrods.org/wiki/images/7/70/WinSource8.png" title="WinSource8.png" alt="WinSource8.png" width="500" />
 
 -   In Visual Studio, do the following: from the menu: Build -&gt; build Solution (this can take some time, around 15 minutes on an average dualcore/ i7-2600K : 9min)
