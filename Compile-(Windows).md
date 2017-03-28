@@ -24,7 +24,7 @@ Preparing the source code
 -   unpack the file *master.zip* into that directory. It will create a new directory called ```master```
 -   rename unpacked ```master``` to ```rigsofrods-source```
 -   unpack dependencies.7z into ```C:\dev\rigsofrods-source``` as directory ```dependencies``` so that it is beside the ```bin``` and ```source``` directories.
--   
+
 <img src="https://archives.rigsofrods.org/wiki/images/4/4c/WinSource3.png" title="WinSource4.png" alt="WinSource4.png" width="500" />
 
 Using CMake
