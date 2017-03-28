@@ -77,5 +77,5 @@ Troubleshooting
 -   It may happen that RoR wont start in the bin directory. Simply put the new executable into main release folder and try launch from there. If it doesn't, you simply missed something.
 -   If you receive an error such as "fatal error C1083: Cannot open include file: 'stdint.h': No such file or directory " Your dependencies folder may be 'read only'. To fix, right click the dependencies folder, un-tick read only, and apply to all files and sub-directories.
 -   If you try to run the compiled RoR Configurator it will tell you that you are missing some .dll files. You then know that you chose the wrong compilation options when compiling wxidgets. We normally link statically against the libs.
--   These compile steps and hints are valid ```only``` under Visual C++ 2010 and Windows, although they may be similar for other configurations.
+-   These compile steps and hints are valid **only** with Visual Studio and Windows, although they may be similar for other configurations.
 
