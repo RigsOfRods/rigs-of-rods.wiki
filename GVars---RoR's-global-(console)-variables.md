@@ -112,6 +112,7 @@ Roles:
 <tr><td>diag_collisions           <td>bool (boot)    <td>false        <td>Debug Collisions   <td>
 <tr><td>diag_truck_mass           <td>bool (live)    <td>false        <td>Debug Truck Mass   <td>
 <tr><td>diag_envmap               <td>bool (next)    <td>false        <td>EnvMapDebug        <td>
+<tr><td>diag_videocameras         <td>bool (next)    <td>false        <td>VideoCameraDebug   <td>
 <tr><td>diag_rig_log_node_import  <td>bool (next)    <td>false        <td>RigImporter ._Debug ._TraverseAndLog .AllNodes <td>
 <tr><td>diag_rig_log_node_stats   <td>bool (next)    <td>false        <td>RigImporter ._PrintNodeStatsToLog           <td>
 <tr><td>diag_rig_log_messages     <td>bool (next)    <td>false        <td>RigImporter ._PrintMessagesToLog            <td>
@@ -164,7 +165,7 @@ STR   Water effects=      ;; gfx_water_mode
 FLOAT FOV External=60     ;; gfx_fov_external
 FLOAT FOV Internal=75     ;; gfx_fov_internal
 FLOAT FPS-Limiter=200     ;; gfx_fps_limit
-VideoCameraDebug=No       ;; diag_videocameras
+
 
 -- MP
 User Token                ;; mp_user_token
