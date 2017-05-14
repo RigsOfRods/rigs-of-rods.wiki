@@ -69,6 +69,7 @@ Roles:
 <tr><td>gfx_minimap_mode       <td>int (boot)        <td>1            <td>disableOverViewMap        <td>
 <tr><td>gfx_particles_mode     <td>int (next)        <td>1            <td>Particles                 <td>Use particles?
 <tr><td>gfx_enable_glow        <td>bool (boot)       <td>false        <td>Glow                      <td>Use 'Glow' effect?
+<tr><td>gfx_enable_videocams   <td>bool (next)       <td>true         <td>gfx_enable_videocams      <td>Enable VidCams bz default?
 <tr><td>gfx_enable_hdr         <td>bool (boot)       <td>false        <td>HDR                       <td>Use High-Dynamic-Range (HDR)?
 <tr><td>gfx_enable_heathaze    <td>bool (boot)       <td>false        <td>HeatHaze                  <td>Use heat haze effect?
 <tr><td>gfx_extcam_mode        <td>int (live)        <td>1            <td>External Camera Mode      <td>
