@@ -18,7 +18,7 @@ Rigs of Rods is built in 4 steps:
 * Generate a Makefile with CMake for RoR
 * Use make to build RoR
 
-= Prerequites =
+= Prerequisites =
 
 To compile RoR you will have to work with the Terminal (Applications -> Utilities -> Terminal).
 
@@ -64,11 +64,13 @@ export ROR_INSTALL_DIR="$HOME/rigs-of-rods/install"
 === OGRE dependencies ===
 
 <source lang="bash">
-cd "$ROR_SOURCE_DIR"
+cd $ROR_SOURCE_DIR
 wget -c -O ogredeps.zip https://bitbucket.org/cabalistic/ogredeps/get/tip.zip
 unzip -o ogredeps.zip
 cd cabalistic-ogredeps-*
-# remove OSX_DEPLOYMENT_TARGET so we can build with libc++ (requires 10.7+)
+</source>
+Remove OSX_DEPLOYMENT_TARGET so we can build with libc++ (requires 10.7+)
+<source lang="bash">
 sed -i .orig 's/set(CMAKE_OSX_DEPLOYMENT_TARGET 10.6)//g' CMakeLists.txt
 cmake -DCMAKE_CXX_FLAGS="-stdlib=libc++" -DCMAKE_INSTALL_PREFIX=$ROR_INSTALL_DIR
 make -j2
@@ -98,7 +100,7 @@ export PKG_CONFIG_PATH=$HOME/rigs-of-rods/install/lib/pkgconfig
 == MyGUI ==
 
 <source lang="bash">
-cd "$ROR_SOURCE_DIR"
+cd $ROR_SOURCE_DIR
 git clone --depth 1 https://github.com/MyGUI/mygui.git
 cd mygui
 
@@ -112,7 +114,7 @@ make install
 
 For the time being didn't try to build with, so mileage may vary
 <source lang="bash">
-cd "$ROR_SOURCE_DIR"
+cd $ROR_SOURCE_DIR
 git clone --depth 1 https://github.com/RigsOfRods/ogre-pagedgeometry
 cd ogre-pagedgeometry
 git pull
@@ -129,7 +131,7 @@ make install
 
 For the time being didn't try to build with, so mileage may vary
 <source lang="bash">
-cd "$ROR_SOURCE_DIR"
+cd $ROR_SOURCE_DIR
 git clone --depth 1 https://github.com/RigsOfRods/ogre-caelum
 cd ogre-caelum
 git pull
@@ -147,7 +149,7 @@ ln -sf "$ROR_INSTALL_DIR/lib/libCaelum.so" "~/rigs-of-rods/install/lib/OGRE/"
 
 For the time being didn't try to build with, so mileage may vary
 <source lang="bash">
-cd "$ROR_SOURCE_DIR"
+cd $ROR_SOURCE_DIR
 git clone --depth 1 https://github.com/RigsOfRods/socketw
 cd mysocketw
 git pull
@@ -161,7 +163,7 @@ PREFIX="$ROR_INSTALL_DIR" make installosx
 
 For the time being didn't try to build with, so mileage may vary
 <source lang="bash">
-cd "$ROR_SOURCE_DIR"
+cd $ROR_SOURCE_DIR
 mkdir angelscript
 cd angelscript
 wget -c http://www.angelcode.com/angelscript/sdk/files/angelscript_2.22.1.zip
@@ -178,9 +180,10 @@ LOCAL="$ROR_INSTALL_DIR" make -s install
 
 = Rigs of Rods =
 
-In $ROR_SOURCE_DIR/source/rigs-of-rods/source/main/CMakeLists.txt comment out (#) the line with USE_MUMBLE, since librt doesn't exist on Mac OS X; I will look for a solution since Mumble *with positional audio* is freely available for Mac OS X...
+In $ROR_SOURCE_DIR/source/rigs-of-rods/source/main/CMakeLists.txt comment out (#) the line with USE_MUMBLE, since librt doesn't exist on Mac OS X; I will look for a solution since Mumble *with positional audio* is freely available for Mac OS X... Also keep in mind that the configurator currently can't be built, so you will have to manually edit your config file.
+
 <source lang="bash">
-cd "$ROR_SOURCE_DIR"
+cd $ROR_SOURCE_DIR
 git clone https://github.com/RigsOfRods/rigs-of-rods.git
 cd rigs-of-rods
 git pull
