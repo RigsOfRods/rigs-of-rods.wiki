@@ -181,6 +181,7 @@ make -j2
 cp -R bin "$ROR_INSTALL_DIR/"
 </source>
 Note: custom link.txt (should be in rigs-of-rods/source/main/CMakeFiles/RoR.dir/) containing (probably) all necessary modifications (mainly libraries to frameworks, and a few missing libraries...) but in quite a messy format, so just compare with the original (you *will* get linking errors, trust me) and try to add those that are missing from the original is right here: https://gist.github.com/chilledfrogs/a823a637a4318330b28cbf65a91b8509
+
 Another note: for the time being Settings.cpp (in rigs-of-rods/source/main/utils/) seems to have bad variable names for finding the current working directory, so replace line 216 with:
 <source lang="C++">
 if (_NSGetExecutablePath(buf, &length) == -1) // Returns absolute path to binary
