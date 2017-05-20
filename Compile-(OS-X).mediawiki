@@ -34,10 +34,11 @@ You need the Homebrew package manager to install some dependencies. See http://b
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 </source>
 
-Once Homebrew is installed install these packages:
+Once Homebrew is installed tap into osrf/simulation, then install these packages:
 
 <source lang="bash">
-brew install wget pkgconfig cmake wxwidgets mercurial
+brew tap osrf/simulation
+brew install wget pkgconfig cmake wxwidgets mercurial ogre1.9 gettext (rapidjson – not too sure if it's needed to be honest)
 </source>
 
 = Manual patch for minor code edits =
@@ -61,7 +62,7 @@ export ROR_INSTALL_DIR="$HOME/rigs-of-rods/install"
 </source>
 
 
-=== OGRE dependencies ===
+=== OGRE dependencies (actually just OIS) ===
 
 <source lang="bash">
 cd $ROR_SOURCE_DIR
@@ -72,29 +73,10 @@ cd cabalistic-ogredeps-*
 Remove OSX_DEPLOYMENT_TARGET so we can build with libc++ (requires 10.7+)
 <source lang="bash">
 sed -i .orig 's/set(CMAKE_OSX_DEPLOYMENT_TARGET 10.6)//g' CMakeLists.txt
-cmake -DCMAKE_CXX_FLAGS="-stdlib=libc++" -DCMAKE_INSTALL_PREFIX=$ROR_INSTALL_DIR
+cmake -DCMAKE_CXX_FLAGS="-stdlib=libc++" -DCMAKE_INSTALL_PREFIX=$ROR_INSTALL_DIR -DOGREDEPS_BUILD_FREEIMAGE=false -DOGREDEPS_BUILD_FREETYPE=false -DOGREDEPS_BUILD_ZLIB=false -DOGREDEPS_BUILD_ZZIPLIB=false -DOGREDEPS_BUILD_RAPIDJSON=false -DCMAKE_OSX_ARCHITECTURES="x86_64;i686"
 make -j2
 make install
 </source>
-
-=== OGRE itself ===
-
-<source lang="bash">
-cd $ROR_SOURCE_DIR
-hg clone https://bitbucket.org/sinbad/ogre -b v1-9
-cd ogre
-cmake -DCMAKE_INSTALL_PREFIX=~/rigs-of-rods/install/ -DCMAKE_CXX_FLAGS="-stdlib=libc++" -DCMAKE_BUILD_TYPE=RelWithDebInfo -DOGRE_BUILD_RENDERSYSTEM_GL3PLUS=OFF -DOGRE_BUILD_SAMPLES:BOOL=OFF -DOGRE_USE_BOOST=OFF
-make -j2
-make install
-</source>
-
-
-'''IMPORTANT:''' After this step the environment variable "PKG_CONFIG_PATH" has always to be set, otherwise CMake will not be able to find OGRE. Do this now and every time you open a new Terminal (setting it as $HOME is important, it didn't like the ~ shortcut last time I tried to do it):
-
-<source lang="bash">
-export PKG_CONFIG_PATH=$HOME/rigs-of-rods/install/lib/pkgconfig
-</source>
-
 
 == MyGUI ==
 
@@ -178,6 +160,13 @@ LOCAL="$ROR_INSTALL_DIR" make -s install
 </source>
 
 
+'''IMPORTANT:''' After this step the environment variable "PKG_CONFIG_PATH" has always to be set, otherwise CMake will not be able to find OIS and MyGUI while building RoR. Do this now and every time you open a new Terminal (setting it as $HOME is important, it didn't like the ~ shortcut last time I tried to do it):
+
+<source lang="bash">
+export PKG_CONFIG_PATH=$HOME/rigs-of-rods/install/lib/pkgconfig:$PKG_CONFIG_PATH
+</source>
+
+
 = Rigs of Rods =
 
 In $ROR_SOURCE_DIR/source/rigs-of-rods/source/main/CMakeLists.txt comment out (#) the line with USE_MUMBLE, since librt doesn't exist on Mac OS X; I will look for a solution since Mumble *with positional audio* is freely available for Mac OS X... Also keep in mind that the configurator currently can't be built, so you will have to manually edit your config file.
@@ -189,9 +178,12 @@ cd rigs-of-rods
 git pull
 cmake -DCMAKE_INSTALL_PREFIX=~/rigs-of-rods/install/ -DROR_BUILD_CONFIGURATOR=OFF -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_CXX_FLAGS="-pipe -march=native -stdlib=libc++ -std=c++11"
 make -j2
-sed -i .orig '/^PluginFolder=/d' bin/plugins.cfg
-echo "PluginFolder=$ROR_INSTALL_DIR/lib/OGRE" >> bin/plugins.cfg
 cp -R bin "$ROR_INSTALL_DIR/"
+</source>
+Note: custom link.txt (should be in rigs-of-rods/source/main/CMakeFiles/RoR.dir/) containing (probably) all necessary modifications (mainly libraries to frameworks, and a few missing libraries...) but in quite a messy format, so just compare with the original (you *will* get linking errors, trust me) and try to add those that are missing from the original is right here: https://gist.github.com/chilledfrogs/a823a637a4318330b28cbf65a91b8509
+Another note: for the time being Settings.cpp (in rigs-of-rods/source/main/utils/) seems to have bad variable names for finding the current working directory, so replace line 216 with:
+<source lang="C++">
+if (_NSGetExecutablePath(buf, &length) == -1) // Returns absolute path to binary
 </source>
 
 If your build was successful you will find the binaries to start the game in ~/rigs-of-rods/install/bin/
