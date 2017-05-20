@@ -83,7 +83,6 @@ make install
 cd $ROR_SOURCE_DIR
 hg clone https://bitbucket.org/sinbad/ogre -b v1-9
 cd ogre
-
 cmake -DCMAKE_INSTALL_PREFIX=~/rigs-of-rods/install/ -DCMAKE_CXX_FLAGS="-stdlib=libc++" -DCMAKE_BUILD_TYPE=RelWithDebInfo -DOGRE_BUILD_RENDERSYSTEM_GL3PLUS=OFF -DOGRE_BUILD_SAMPLES:BOOL=OFF -DOGRE_USE_BOOST=OFF
 make -j2
 make install
@@ -103,7 +102,6 @@ export PKG_CONFIG_PATH=$HOME/rigs-of-rods/install/lib/pkgconfig
 cd $ROR_SOURCE_DIR
 git clone --depth 1 https://github.com/MyGUI/mygui.git
 cd mygui
-
 cmake -DCMAKE_INSTALL_PREFIX=~/rigs-of-rods/install/ -DCMAKE_CXX_FLAGS="-stdlib=libc++" -DCMAKE_BUILD_TYPE:STRING=Release -DMYGUI_BUILD_DEMOS:BOOL=OFF -DMYGUI_BUILD_DOCS:BOOL=OFF -DMYGUI_BUILD_TEST_APP:BOOL=OFF -DMYGUI_BUILD_TOOLS:BOOL=OFF -DMYGUI_BUILD_PLUGINS:BOOL=OFF -DMYGUI_RENDERSYSTEM=3
 make -j2
 make install
@@ -135,12 +133,12 @@ cd $ROR_SOURCE_DIR
 git clone --depth 1 https://github.com/RigsOfRods/ogre-caelum
 cd ogre-caelum
 git pull
-cmake -DCMAKE_INSTALL_PREFIX="$ROR_INSTALL_DIR" \
--DCMAKE_CXX_FLAGS="-stdlib=libc++ -std=c++11" \
--DCaelum_BUILD_SAMPLES:BOOL=OFF .
+cmake -DCMAKE_INSTALL_PREFIX=$ROR_INSTALL_DIR -DCMAKE_CXX_FLAGS="-stdlib=libc++ -std=c++11" -DCaelum_BUILD_SAMPLES:BOOL=OFF
 make -j2
 make install
-# important step, so the plugin can load:
+</source>
+Important step, so the plugin can load:
+<source lang="bash">
 ln -sf "$ROR_INSTALL_DIR/lib/libCaelum.so" "~/rigs-of-rods/install/lib/OGRE/"
 </source>
 
@@ -170,7 +168,9 @@ wget -c http://www.angelcode.com/angelscript/sdk/files/angelscript_2.22.1.zip
 unzip -o angelscript_*.zip
 cd sdk/angelscript/projects/gnuc macosx
 sed -i '/^LOCAL *=/d' makefile
-# make fails when making the symbolic link, this removes the existing versions
+</source>
+make fails when making the symbolic link, this removes the existing versions
+<source lang="bash">
 rm -f ../../lib/*
 make CFLAGS="-stdlib=libc++ -std=c++11" CXXFLAGS="-stdlib=libc++ -std=c++11" -j2
 rm -f ../../lib/*
