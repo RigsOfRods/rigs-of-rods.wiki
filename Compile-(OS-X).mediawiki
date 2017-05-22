@@ -43,15 +43,13 @@ brew install wget pkgconfig cmake wxwidgets mercurial ogre1.9 gettext (rapidjson
 
 = Manual patch for minor code edits =
 
-Here's a patch fixing most compile errors: https://gist.github.com/chilledfrogs/a98f9457f81163f0e90c86f72d1dc60a
+'''Note: I'm working on a new one, this one is currently quite obsolete!''' Here's a patch fixing most compile errors: https://gist.github.com/chilledfrogs/a98f9457f81163f0e90c86f72d1dc60a
 
 Manual linking fixes coming soon...
 
 = Additional dependencies not found in brew repositories =
 
-You have to compile a number of additional dependencies first to be able to compile RoR. Except for OGRE and MyGUI none of these are required to build RoR but highly recommended (or else you will lack vegetation, dynamic sky, multiplayer and scripting).
-
-== OGRE ==
+You have to compile a number of additional dependencies first to be able to compile RoR. Except for OGRE and MyGUI none of these are required to build RoR but highly recommended (or else you will lack vegetation, dynamic sky, multiplayer and scripting), yet I so far only tried to compile with the bare necessities...
 
 From now on the environment variables "ROR_INSTALL_DIR" and "ROR_SOURCE_DIR" have always to be set.
 Use the following commands every time you open a new terminal session or save them to your .bashrc so they are saved permanently.
@@ -82,9 +80,9 @@ make install
 
 <source lang="bash">
 cd $ROR_SOURCE_DIR
-git clone --depth 1 https://github.com/MyGUI/mygui.git
+git clone https://github.com/MyGUI/mygui.git
 cd mygui
-cmake -DCMAKE_INSTALL_PREFIX=~/rigs-of-rods/install/ -DCMAKE_CXX_FLAGS="-stdlib=libc++" -DCMAKE_BUILD_TYPE:STRING=Release -DMYGUI_BUILD_DEMOS:BOOL=OFF -DMYGUI_BUILD_DOCS:BOOL=OFF -DMYGUI_BUILD_TEST_APP:BOOL=OFF -DMYGUI_BUILD_TOOLS:BOOL=OFF -DMYGUI_BUILD_PLUGINS:BOOL=OFF -DMYGUI_RENDERSYSTEM=3
+cmake -DCMAKE_INSTALL_PREFIX=$ROR_INSTALL_DIR -DCMAKE_CXX_FLAGS="-stdlib=libc++" -DCMAKE_BUILD_TYPE:STRING=Release -DMYGUI_BUILD_DEMOS:BOOL=OFF -DMYGUI_BUILD_DOCS:BOOL=OFF -DMYGUI_BUILD_TEST_APP:BOOL=OFF -DMYGUI_BUILD_TOOLS:BOOL=OFF -DMYGUI_BUILD_PLUGINS:BOOL=OFF
 make -j2
 make install
 </source>
@@ -98,10 +96,7 @@ cd $ROR_SOURCE_DIR
 git clone --depth 1 https://github.com/RigsOfRods/ogre-pagedgeometry
 cd ogre-pagedgeometry
 git pull
-cmake -DCMAKE_INSTALL_PREFIX="$ROR_INSTALL_DIR" \
--DCMAKE_CXX_FLAGS="-stdlib=libc++ -std=c++11" \
--DCMAKE_BUILD_TYPE:STRING=Release \
--DPAGEDGEOMETRY_BUILD_SAMPLES:BOOL=OFF .
+cmake -DCMAKE_INSTALL_PREFIX=$ROR_INSTALL_DIR -DCMAKE_CXX_FLAGS="-stdlib=libc++ -std=c++11" -DCMAKE_BUILD_TYPE:STRING=Release -DPAGEDGEOMETRY_BUILD_SAMPLES:BOOL=OFF
 make -j2
 make install
 </source>
@@ -112,7 +107,7 @@ make install
 For the time being didn't try to build with, so mileage may vary
 <source lang="bash">
 cd $ROR_SOURCE_DIR
-git clone --depth 1 https://github.com/RigsOfRods/ogre-caelum
+git clone https://github.com/RigsOfRods/ogre-caelum
 cd ogre-caelum
 git pull
 cmake -DCMAKE_INSTALL_PREFIX=$ROR_INSTALL_DIR -DCMAKE_CXX_FLAGS="-stdlib=libc++ -std=c++11" -DCaelum_BUILD_SAMPLES:BOOL=OFF
@@ -121,7 +116,7 @@ make install
 </source>
 Important step, so the plugin can load:
 <source lang="bash">
-ln -sf "$ROR_INSTALL_DIR/lib/libCaelum.so" "~/rigs-of-rods/install/lib/OGRE/"
+ln -sf "$ROR_INSTALL_DIR/lib/libCaelum.so" "$ROR_INSTALL_DIR/lib/OGRE/"
 </source>
 
 
@@ -130,7 +125,7 @@ ln -sf "$ROR_INSTALL_DIR/lib/libCaelum.so" "~/rigs-of-rods/install/lib/OGRE/"
 For the time being didn't try to build with, so mileage may vary
 <source lang="bash">
 cd $ROR_SOURCE_DIR
-git clone --depth 1 https://github.com/RigsOfRods/socketw
+git clone https://github.com/RigsOfRods/socketw
 cd mysocketw
 git pull
 sed -i '/^PREFIX *=/d' Makefile.conf
