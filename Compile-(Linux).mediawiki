@@ -33,7 +33,7 @@ core requirements:
 *wxWidgets >= 2.6
 
 optional but recommended:
-*AngelScript: 2.22.1 (if building without Angelscript you have to modify resources/particles/water.particle and remove "affector FireExtinguisher {effectiveness 	1}" )
+*AngelScript: 2.31.2 (if building without Angelscript you have to modify resources/particles/water.particle and remove "affector FireExtinguisher {effectiveness 	1}" )
 *Caelum: version 0.6.1 (for Ogre 1.8) or >= 0.6.2 (Ogre 1.9) - sky plugin, provides dynamic sky with day/night, weather and clouds
 *socketw: >= 1.0.0
 *nvidia-cg-toolkit - required for Cg shader effects which some mods use. Works with every GPU regardless of vendor. Not libre software. Requires Ogre to be compiled by hand.
@@ -256,14 +256,14 @@ AngelScript is required for scripting support. Scripting allows the use of the b
 <source lang="bash">
 mkdir angelscript
 cd angelscript
-wget http://www.angelcode.com/angelscript/sdk/files/angelscript_2.22.1.zip
+wget http://www.angelcode.com/angelscript/sdk/files/angelscript_2.31.2.zip
 unzip angelscript_*.zip
 cd sdk/angelscript/projects/gnuc
-SHARED=1 VERSION=2.22.1 make
+SHARED=1 VERSION=2.31.2 make
 
 # sudo make install fails when making the symbolic link, this removes the existing versions
 rm -f ../../lib/*
-sudo SHARED=1 VERSION=2.22.1 make install
+sudo SHARED=1 VERSION=2.31.2 make install
 
 #cleanup files made by root
 rm -f ../../lib/*
