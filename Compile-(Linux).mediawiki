@@ -6,6 +6,7 @@ If you just want to build and install RoR without much hassle then have a look a
 
 [https://github.com/RigsOfRods/ror-linux-buildscripts Ubuntu/Debian/Mint]
 
+[https://github.com/vbextreme/RigsOfRodsFedora Fedora 26]
 
 = Introduction  =
 
