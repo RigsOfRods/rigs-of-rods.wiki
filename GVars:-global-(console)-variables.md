@@ -18,7 +18,6 @@ Roles:
 * **trig.** - Trigger; change has immediate effect
 * **next**  - Affects next user action
 * **boot**  - Only effective after game restart
-* **info**  - Changing has no effect (but may de-stabilize the game).
 
 <table>
 
