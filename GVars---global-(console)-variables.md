@@ -10,7 +10,7 @@ For meanings of AppState, MpState and SimState, see https://github.com/only-a-pt
 Info on GVars:
 * Active state - current effective value
 * Pending state - if different from Active, signals a request for change at a certain moment - see 'roles' below.
-* Name - the console name (lower_case), for example 'sys_screenshot_format'
+* Name - the console name (lower_case), for example 'app_screenshot_format'
 * Config name - the legacy name printed to RoR.cfg by RoRConfig utility, for example 'Screenshot Format'. Not all GVars are present in config file.
 
 Roles:
@@ -31,7 +31,7 @@ Roles:
 <tr><td>app_language<br>(Language)                        <td>string (boot)            <td>Language, default: English
 <tr><td>app_locale<br>(Language Short)                    <td>string (boot)            <td>Locale, default: en_EN
 <tr><td>app_multithread<br>(Multi-threading)              <td>bool (next)              <td>Enable multithreading? Default: true
-<tr><td>sys_screenshot_format<br>(Screenshot Format)      <td>string (next)            <td>Fileformat; default: jpg
+<tr><td>app_screenshot_format<br>(Screenshot Format)      <td>string (next)            <td>Fileformat; default: jpg
 
 <tr><th colspan="3">Simulation</th>
 
