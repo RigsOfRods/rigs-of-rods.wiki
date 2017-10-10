@@ -125,6 +125,7 @@ Roles:
 <tr><td>diag_rig_log_node_import <br>(RigImporter_Debug ._TraverseAndLogAllNodes)     <td>bool (next)    <td>Default: false
 <tr><td>diag_rig_log_node_stats  <br>(RigImporter_PrintNodeStatsToLog)                <td>bool (next)    <td>Default: false
 <tr><td>diag_rig_log_messages    <br>(RigImporter_PrintMessagesToLog)                 <td>bool (next)    <td>Default: false
+<tr><td>diag_extra_resource_dir  <br>(resourceIncludePath)                            <td>string (next)  <td>Extra media directory, evaluated each time an actor is spawned. Command line option: "-includepath". Empty by default.
 
 </table>
 
