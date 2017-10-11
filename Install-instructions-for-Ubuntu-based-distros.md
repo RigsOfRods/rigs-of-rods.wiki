@@ -1,5 +1,3 @@
-### Install instructions for Ubuntu based distros 
-
 Add the dependencies repository to your system
 ```
 sudo curl -s https://packagecloud.io/install/repositories/AnotherFoxGuy/rigs-of-rods/script.deb.sh | bash
