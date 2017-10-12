@@ -93,6 +93,7 @@ Roles:
   <tr><td>gfx_fps_limit        <br>(FPS-Limiter)            <td>int              <td>Default: 0
   <tr><td>gfx_speedo_digital        <br>(DigitalSpeedo)     <td>bool (next)              <td>Controls on-screen dashboard looks. Default: false
   <tr><td>gfx_speedo_imperial                               <td>bool (next)              <td>Controls on-screen dashboard looks. Default: 0
+  <tr><td>gfx_motion_blur <br>(Motion blur)                 <td>bool (next)              <td>Motion blur effect, default: disabled
 
 <tr><th colspan="3">Input/Output</th>
 
