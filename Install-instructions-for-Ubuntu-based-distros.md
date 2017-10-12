@@ -4,7 +4,7 @@ sudo curl -s https://packagecloud.io/install/repositories/AnotherFoxGuy/rigs-of-
 ```
 Install the required packages 
 ```
-sudo apt-get install -y cmake pkg-config socketw-dev angelscript-dev libogre-1.9-dev libmygui-dev libmygui.ogreplatform0debian1v5 libopenal-dev libcurl4-openssl-dev libgtk2.0-dev libois-dev libssl-dev libwxgtk3.0-dev
+sudo apt install cmake pkg-config socketw-dev angelscript-dev libogre-1.9-dev libmygui-dev libmygui.ogreplatform0debian1v5 libopenal-dev libcurl4-openssl-dev libgtk2.0-dev libois-dev libssl-dev libwxgtk3.0-dev
 ```
 Install the remaining dependencies that aren't in the official repos
 ```
