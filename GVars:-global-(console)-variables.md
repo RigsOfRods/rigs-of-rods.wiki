@@ -132,7 +132,8 @@ Roles:
 More to come!
 
 Retired RoR.cfg entries:
-* Mirrors - ineffective since https://github.com/RigsOfRods/rigs-of-rods/pull/1271 which unified old 'special prop mirrors' with VideoCameras
+* Mirrors - unused since old 'special prop mirrors' were [unified](https://github.com/RigsOfRods/rigs-of-rods/pull/1271) with VideoCameras
+* Advanced Logging - Dead since v0.4.5
 
 # Raw status notes
 ```
