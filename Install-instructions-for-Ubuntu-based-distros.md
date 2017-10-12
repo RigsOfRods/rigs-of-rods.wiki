@@ -1,6 +1,6 @@
 Add the dependencies repository to your system
 ```
-sudo curl -s https://packagecloud.io/install/repositories/AnotherFoxGuy/rigs-of-rods/script.deb.sh | sudo bash
+curl -s https://packagecloud.io/install/repositories/AnotherFoxGuy/rigs-of-rods-dependencies/script.deb.sh | sudo bash
 ```
 Install the required packages 
 ```
