@@ -91,6 +91,8 @@ Roles:
   <tr><td>gfx_fov_external     <br>(FOV External)           <td>float (live)            <td>Field of view. Default: 60.f
   <tr><td>gfx_fov_internal     <br>(FOV Internal)           <td>float  (live)           <td>Field of view. Default: 75.f
   <tr><td>gfx_fps_limit        <br>(FPS-Limiter)            <td>int              <td>Default: 0
+  <tr><td>gfx_speedo_digital        <br>(DigitalSpeedo)     <td>bool (next)              <td>Controls on-screen dashboard looks. Default: false
+  <tr><td>gfx_speedo_imperial                               <td>bool (next)              <td>Controls on-screen dashboard looks. Default: 0
 
 <tr><th colspan="3">Input/Output</th>
 
@@ -134,6 +136,7 @@ More to come!
 Retired RoR.cfg entries:
 * "Mirrors" - unused since old 'special prop mirrors' were [unified](https://github.com/RigsOfRods/rigs-of-rods/pull/1271) with VideoCameras
 * "Advanced Logging" (Enables fancy HTML logs for loaded terrains, objects and trucks) - Dead since v0.4.5
+* "SpeedUnit" (values: Metric/Imperial, sets appearence of on-screen dashboard) - will be converted to `<bool> gfx_speedo_imperial`
 
 # Raw status notes
 ```
