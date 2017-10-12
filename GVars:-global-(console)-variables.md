@@ -132,8 +132,8 @@ Roles:
 More to come!
 
 Retired RoR.cfg entries:
-* Mirrors - unused since old 'special prop mirrors' were [unified](https://github.com/RigsOfRods/rigs-of-rods/pull/1271) with VideoCameras
-* Advanced Logging - Dead since v0.4.5
+* "Mirrors" - unused since old 'special prop mirrors' were [unified](https://github.com/RigsOfRods/rigs-of-rods/pull/1271) with VideoCameras
+* "Advanced Logging" (Enables fancy HTML logs for loaded terrains, objects and trucks) - Dead since v0.4.5
 
 # Raw status notes
 ```
