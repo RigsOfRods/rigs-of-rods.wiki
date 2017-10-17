@@ -1,1 +1,0 @@
-See https://cloudsmith.io/package/ns/rigs-of-rods/repos/rigs-of-rods/packages/detail/rigsofrods-0480-x86_64deb/ for install instructions 
