@@ -41,7 +41,7 @@ Using CMake
     -   Use ``````Visual Studio 15 2017`````` and ```Use default native compilers``` (first option).
         
 
-<img src="https://archives.rigsofrods.org/wiki/images/f/f1/SourceArch.png" title="SourceArch.png" alt="SourceArch.png" width="500" />
+<!-- <img src="https://archives.rigsofrods.org/wiki/images/f/f1/SourceArch.png" title="SourceArch.png" alt="SourceArch.png" width="500" /> -->
 
 -   Say ```yes``` if it asked if the directory should be created.
 -   Click ```Configure``` twice until all entries are white
