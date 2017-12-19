@@ -158,7 +158,6 @@ Allow NVPerfHUD=No
 Beam Break Debug=No
 Beam Deform Debug=No
 Colour Depth
-DOF=No
 DOFDebug=No
 DevMode=No       ----------- REMOVE
 DisableCollisions              
