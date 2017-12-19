@@ -81,7 +81,8 @@ Roles:
   <tr><td>gfx_minimap_disabled <br>(disableOverViewMap)     <td>bool             <td>Default: false
   <tr><td>gfx_particles_mode   <br>(Particles)              <td>int   (next)           <td>Use particles?  Default: 0
   <tr><td>gfx_enable_glow      <br>(Glow)                   <td>bool  (boot)           <td>Use 'Glow' effect? Default: false                   
-  <tr><td>gfx_enable_hdr       <br>(HDR)                    <td>bool  (boot)           <td>Use High-Dynamic-Range (HDR)? Default: false                   
+  <tr><td>gfx_enable_hdr       <br>(HDR)                    <td>bool  (boot)           <td>Use High-Dynamic-Range (HDR)? Default: false     
+  <tr><td>gfx_enable_dof       <br>(DOF)                    <td>bool  (boot)           <td>Use Depth-of-Field (DOF)? Default: false                
   <tr><td>gfx_enable_heathaze  <br>(HeatHaze)               <td>bool  (boot)           <td>Use heat haze effect? Default: false                   
   <tr><td>gfx_enable_videocams <br>(gfx_enable_videocams)   <td>bool             <td>Enable VidCams by default? Default: false                   
   <tr><td>gfx_envmap_enabled   <br>(Envmap)                 <td>bool             <td>Realtime vehicle reflection (environment map). Default: false                   
