@@ -179,7 +179,7 @@ Modern versions of Fedora include this plugin in their repositories. If the ''dn
 
 <source lang="bash">
 git clone https://github.com/RigsOfRods/ogre-pagedgeometry
-cd ogre-paged
+cd ogre-pagedgeometry
 cmake \
 -DCMAKE_BUILD_TYPE:STRING=RelWithDebInfo \
 -DPAGEDGEOMETRY_BUILD_SAMPLES:BOOL=OFF \
