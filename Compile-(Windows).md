@@ -6,6 +6,7 @@ Required Software
 Download and install all required software first:
 
 -   [Visual Studio 2017](https://www.visualstudio.com/downloads/)
+- 	[Git](https://git-scm.com)
 -   [Python 3](https://www.python.org/downloads/)
 -   [CMake](https://cmake.org/download/)
 -   Latest RoR dependencies: http://prdownloads.sourceforge.net/rigs-of-rods/CI-build/dependencies.zip (Download the zip, we will unpack it later on). (Note: 64 bit prepackaged dependencies are not available at the moment)
