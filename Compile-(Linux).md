@@ -140,7 +140,8 @@ Cflags: -I${includedir} -I${includedir}/OIS
 Ogre 3D is the rendering engine of Rigs of Rods.
 
 ``` bash
-hg clone https://bitbucket.org/sinbad/ogre -b v1-9
+wget https://github.com/OGRECave/ogre/archive/v1-9.zip -O ogre.zip
+unzip ogre.zip
 cd ogre
 cmake \
 -DFREETYPE_INCLUDE_DIR=/usr/include/freetype2/ \
