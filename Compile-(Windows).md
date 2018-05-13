@@ -75,4 +75,5 @@ Troubleshooting
 -   If you receive an error such as "fatal error C1083: Cannot open include file: 'stdint.h': No such file or directory " Your dependencies folder may be 'read only'. To fix, right click the dependencies folder, un-tick read only, and apply to all files and sub-directories.
 -   If you try to run the compiled RoR Configurator it will tell you that you are missing some .dll files. You then know that you chose the wrong compilation options when compiling wxidgets. We normally link statically against the libs.
 -   These compile steps and hints are valid **only** with Visual Studio and Windows, although they may be similar for other configurations.
+-   If you're using 'ror-dependencies' package (https://github.com/RigsOfRods/ror-dependencies), then manually set CMAKE_PREFIX_PATH to their installation location.
 
