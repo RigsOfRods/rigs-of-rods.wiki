@@ -20,7 +20,7 @@ Rigs of Rods is very complex and is built on top of many components to provide i
 
 Core requirements:
 * C/C++ compiler with support for C++11 (e.g. gcc >= 4.8)
-* boost: >= 1.50
+* rapidjson: >= 1.1.0
 * cmake: >= 3.0
 * curl
 * libssl
@@ -45,13 +45,13 @@ Optional but recommended:
 
 
 ``` bash
-sudo apt-get update
+curl -sLf 'https://dl.cloudsmith.io/public/rigs-of-rods/rigs-of-rods/cfg/install/bash.deb.sh' | sudo bash
 sudo apt-get -q install build-essential git cmake pkg-config libboost-all-dev mercurial \
 libfreetype6-dev libfreeimage-dev libzzip-dev libois-dev \
 libgl1-mesa-dev libglu1-mesa-dev libopenal-dev  \
 libx11-dev libxt-dev libxaw7-dev libxrandr-dev \
 libssl-dev libcurl4-openssl-dev libgtk2.0-dev libwxgtk3.0-dev \
-nvidia-cg-toolkit
+nvidia-cg-toolkit rapidjson-dev
 ```
 ### Fedora and derivatives
 
