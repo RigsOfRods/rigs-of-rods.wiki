@@ -335,7 +335,7 @@ If the build completed without any errors, you have to build the zip_and_copy_re
 make zip_and_copy_resources
 ```
 
-That*s it! You finally built Rigs of Rods. If you never ran Rigs of Rods before you need to run RoRConfig at least once before RoR. RoRConfig sets up the directory for configuration and other files.
+Thats it! You finally built Rigs of Rods. If you never ran Rigs of Rods before you need to run RoRConfig at least once before RoR. RoRConfig sets up the directory for configuration and other files.
 
 # Updating existing sources  
 
