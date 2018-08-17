@@ -1,5 +1,3 @@
-# ***Note: The Linux build is poorly maintained. Be aware***
-
 # Tip: Shell scripts for automatic building
 
 If you just want to build and install RoR without much hassle then have a look at these shell scripts, they bundle all necessary steps:
