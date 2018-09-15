@@ -29,6 +29,7 @@ Installing the dependencies
 -----------
 -   Create a folder called ```build``` inside the ```rigsofrods-source``` folder
 -   Open a PowerShell window in the build folder (Shift + right click --> Open PowerShell window here)
+-   Setup Conan with ```conan user```
 -   Add the ror-dependencies and bincrafters-public remote to conan with 
 
 		conan remote add ror-dependencies https://api.bintray.com/conan/anotherfoxguy/ror-dependencies
