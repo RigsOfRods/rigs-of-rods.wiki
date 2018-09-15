@@ -76,13 +76,15 @@ cd rigs-of-rods
 # Installing the dependencies
 RoR uses Conan for managing dependencies, which you can download here: https://conan.io/downloads.html
 
-First you have to add the ror-dependencies and bincrafters-public remote to Conan:
+First, setup Conan with ```conan user```
+
+After that, you have to add the ror-dependencies and bincrafters-public remote to Conan:
 ``` bash
 conan remote add ror-dependencies https://api.bintray.com/conan/anotherfoxguy/ror-dependencies
 conan remote add bincrafters-public-conan https://api.bintray.com/conan/bincrafters/public-conan
 ```
 
-After that, you can install the dependencies with Conan
+Finally, you can install the dependencies with Conan
 ``` bash
 conan install --build=missing .
 ```
