@@ -122,9 +122,10 @@ git pull
 rm -f CMakeCache.txt
 find . -name CmakeFiles -exec rm -rf {} \;
 conan install --build=missing  -u .
-cmake .
+cmake -GNinja .
 
-make
+ninja
+ninja zip_and_copy_resources
 ```
 The use of **find** will give warnings about the directories no longer existing&mdash;that*s a side effect of using **find** to remove directories and can be ignored.
 
