@@ -1,10 +1,30 @@
+Discuss here: https://github.com/RigsOfRods/rigs-of-rods/issues/839
+
+### Guidelines
+
+- Variable style: `some_variable`.
+- Function style`SomeFunction()` ([CamelCase](http://en.wikipedia.org/wiki/CamelCase) without underscores). Functions starting with 'Set/Get/Has/Was/Is' are getters/setters - keep them simple.
+- `class` or `struct` style: CamelCase. `typedef struct` is forbidden (meaningless in C++).
+- `enum` style name is CamelCase, enum members are UPPERCASE_WITH_UNDERSCORES. `typedef enum` is forbidden (meaningless in C++).
+- `using` directives are forbidden in headers and generally discouraged. Use explict namespace qualifiers.
+- `inline` is forbidden except for global functions defined in header files (for sanity - member functions in headers are implicitly inline).
+- C++ standard RTTI is forbidden. Use a custom one like [LLVM style RTTI](http://llvm.org/docs/HowToSetUpLLVMStyleRTTI.html)
+- Singleton pattern is forbidden. We're not making a library. Use plain objects in static memory.
+- Memory management rule#1: If you know the object/data size, use static or stack memory. Don't allocate dynamically without a good reason.
+- Memory management rule#2: If rule#1 cannot apply, employ the RAII pattern: use a `std::unique_ptr` to manage the memory. Only use `std::shared_ptr` if there is actual shared ownership!
+- Do not 'throw'. Use exception handling only to deal with their use in libraries.
+- Do not use boost. It looks lame in game projects. Use `std` (it's largely boost-ed now, anyway...).
+- When calling class methods, always use explicit `this->`, to distinguish methods from global functions.
+- Only do bare minimum of work in constructors and destructors. For complex inits, use factory functions.
+- Exception specifications (i.e. 'throws()') are forbidden. Read http://www.gotw.ca/publications/mill22.htm
+- Use 4 spaces for both [indentation and alignment](http://dmitryfrank.com/articles/indent_with_tabs_align_with_spaces). Tabs are forbidden.
+- For pointers, only `nullptr` is allowed as empty value - never use `0` or `NULL`
+- Always use `{}` with `if()` and loops, to avoid bugs [like this](https://bitbucket.org/sinbad/ogre/commits/6666700934952de2caa869008cd27bdf9127428b?at=default).
+- Name `bool` variables using short yes/no question, for example `m_is_initialized` instead of `m_initialized`.
+- [Properties](https://en.wikipedia.org/wiki/Property_%28programming%29) are obfuscated getter/setter functions, don't [mimick them in C++](http://www.ogre3d.org/forums/viewtopic.php?f=5&t=69370).
+- use [Doxygen](http://doxygen.org/) tags `///` and `//!<` to document the sources.
 
 ### The template
-
-
-**Indentation:** 4 spaces. Tabs are forbidden.
-
-NOTE: The codebase uses mostly tabs at the moment ... cleanup in progress.
 
 **Header:**
 
@@ -234,153 +254,3 @@ int CodingStyleDemoClass::AddNumbers(int a, int b)
 
 } // namespace CodingTemplate                        //STYLE: End of namespace.
 ```
-
-
-### Functions 
-
-* Function names use [CamelCase](http://en.wikipedia.org/wiki/CamelCase) without underscores. 
-* Opening curly bracket **{** for a function starts on the next line. 
-* Methods (member functions) should be referenced by explicit "this-&gt;" to distinguish them from global functions.
-* Methods have some naming conventions:
-    * GetSomething() -- Getter function, probably inline. Only fetches member value or does simple arithmetic. Doesn't perform complex computations.
-    * Is/Was/HasSomething()  -- Getter function returning bool. Only fetches member value or does simple arithmetic. Doesn't perform complex computations.
-    * SetSomething()  -- Setter function. Only assigns value to member variable or does simple arithmetic. Doesn't perform complex computations.
-
-```
-void ThisIsAFunction()
-{
-}
-```
-
-### Variables 
-
-* Variable names are all lowercase, and use "_" as separator. 
-* Global variables must not be used<br> 
-* Member variables should be prefixed "m_" and not be referenced using "this-&gt;".
-* Boolean variable names should be yes/no questions, i.e. "is_skeletonview_active" or "was_position_changed".
-* Pointers and references should have their reference symbol next to the type name (modern style!). 
-* Variables that are declared below one another should have their type, name or reference operator, and assignment operator aligned by spaces.<br> 
-* Declare variables upon first usage. <br> 
-* Always initialize variables with a default value.&nbsp;Do not use uninitialized variables. 
-* Declare iterators in their loop.
-
-```
-int     number         = 10;
-Vehicle *u_first_wagon = v->next;
-int     value          = v->value;
-
-uint32 _global_variable = 3750;
-
-protected:
-    char protected_array[10];
-
-for (int i = 0;;);
-```
-
-* Give the variables expedient names, this increases the readability of the code
-
-```
-bool is_maglev_train = true;
-if (!is_maglev_train) DoSomething();
-```
-
-### Enumerations 
-
-* Enumerations represent a set of legal values for a variable.
-* Enum name is CamelCase, enum members are UPPERCASE_WITH_UNDERSCORES
-* Enum values may only be integral numbers. For bit-masks, use constants
-* If the enum has *_INVALID field, it's value must be 0xFFFFFFFF
-* Other "invalid" values have consecutively lower values than *_INVALID
-* Variables storing enum value should not be declared as plain int. Use enum name.
-* Comments of members should start with "///&lt;" to enable doxygen documentation.
-* Do not typedef enums. Writing "typedef enum {A, B, C} MyEnum" is forbidden. It's a C-language trick which has no meaning in C++ and confuses IDE tools.
-
-```
-enum DiagDirection
-{
-	DIAGDIR_NE       = 0, ///< North east
-	DIAGDIR_SE       = 1, ///< South east
-	DIAGDIR_SW       = 2, ///< South west
-	DIAGDIR_NW       = 3, ///< North west
-	INVALID_DIAGDIR  = 0xFFFFFFFF,
-	BROKEN_DIAGDIR   = 0xFFFFFFFE,
-};
-
-DiagDirection enterdir = DIAGDIR_NE;
-```
-
-### Static constants
-* All constant values. 
-* Bit-masks (unsigned int)
-```
-static const int MAXIMUM_STATIONS = 42;
-static const unsigned int BITFLAG_NOT_ACTIVE = BITMASK(2); // Macro defined in BitMask.h
-```
-
-### Classes and structs
-
-* Classes names use CamelCase. 
-* Classes should have "public", "protected", and "private" sections. 
-* Order of elements in class is: types (incl. member structs/classes), constructors/destructors, methods, static methods, members. 
-* Deviations from above order are allowed when the code dictates it (e.g. a static const is needed for a typedef)  
-* The method implementation should indicate if it is virtual or similar by using a comment.
-* Do not typedef structs. Writing "typedef struct {A, B, C} MyStruct" is forbidden. It's a C-language trick which has no meaning in C++ and confuses IDE tools.
-
-```
-class ThisIsAClass
-{
-public:
-    typedef Titem_   *ItemPtr;
-    
-    ThisIsAClass();
-    ~ThisIsAClass();
-    
-    virtual void Method();
-   
-private:
-    static const int MS_MAX_SIZE = 500;
-    int              m_size;
-    ItemPtr          *m_items;  
-};
-
-/*virtual*/ void Class::Method()
-{
-    m_size *= 2;
-}
-```
-
-### Other important rules 
-
-* Put a space before and after binary operators: a + b, a == b, a &amp; b, a &lt;&lt;= b, etc.. Exceptions are ".", "-&gt;" and "[]" (no spaces)
-* Put brackets where it improves readability: *(b++) instead of *b++.  
-* Use const where possible. 
- 
-* Don't treat non-flags as flags: use "<tt>if (char_pointer&nbsp;!= NULL &amp;&amp; *char_pointer&nbsp;!= '\0')</tt>", not "<tt>if (char_pointer &amp;&amp; *char_pointer)</tt>".<br> 
-* No trailing whitespace. The svn server will not allow tabs or space on the end of lines. 
-* Only use tabs to indent from the start of the line. 
-* Use /* */ for single line comments. 
-* Use // at the end of a command line to indicate comments.
-
-## Optimization
-In RoR codebase, it's OK to optimize. That's a guideline!
-
-### The #1 optimization technique
-... is simplicity, as in "straightforward code". Seriously. Straightforward code 
-usually doesn't leave any space for optimization, and if it does, it's obvious what can be improved.
-
-### Inline functions
-
-There are 2 ways to use inline functions:
-
-* **Explicit (with 'inline' keyword):** Always supported, require some extra care from the programmer. They must be prefixed with 'inline' keyword and function body must be in header file. The compiler may decide not to inline them.
- 
-* **Fully automated:** Compilier decides which functions to inline, and when. Supported by modern compilers as part of [inter-procedural optimization](http://en.wikipedia.org/wiki/Interprocedural_optimization) feature. This feature is disabled by default (because it slows down building a lot) and needs explicit compiler flags to be enabled (\GL and \LTCG in MSVC, --flto in GCC and Clang)
-
-In RoR, the former approach (explicit inline functions) is preffered to help developers - the 
-"ReleaseWithDebugInfo" target can build a lot faster with "inter-procedural optimizations" disabled.
-
-## Documentation
-
-We use [Doxygen](http://doxygen.org/) to automatically generate documentation from the source code. It scans the source files for ''recognizable'' comments. 
-
-The doxygen user manual can be found there: http://www.doxygen.nl/manual.html
