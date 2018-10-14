@@ -1,10 +1,6 @@
-# Tip: Shell scripts for automatic building
+# Tip: AppImages 
 
-If you just want to build and install RoR without much hassle then have a look at these shell scripts, they bundle all necessary steps:
-
-[Ubuntu/Debian/Mint](https://github.com/RigsOfRods/ror-linux-buildscripts)
-
-[Fedora 26](https://github.com/vbextreme/RigsOfRodsFedora)
+If you just want to run RoR without any hassle then have a look at the AppImages: https://forum.rigsofrods.org/development-discussion/1339-rigs-rods-ci-builds-windows-linux.html
 
 # Introduction
 
