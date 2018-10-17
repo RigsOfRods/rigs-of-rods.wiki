@@ -26,6 +26,5 @@ Additionally, here's a list of prefixes which should be on every commit message.
 * 🎌 `:crossed_flags:` Language only commit
 * ✅ `:white_check_mark:` Merge of pull-request (PR)
 * 🔙 `:back:` Revert commit
-* 🎉 ```:tada:``` Release!
 
 Happy coding!
