@@ -1,6 +1,6 @@
-# Tip: AppImages 
+# Tip: Development build
 
-If you just want to run RoR without any hassle then have a look at the AppImages: https://forum.rigsofrods.org/development-discussion/1339-rigs-rods-ci-builds-windows-linux.html
+If you just want to run RoR without any hassle then have a look at the development builds: https://forum.rigsofrods.org/development-discussion/1342-ror-development-builds-windows-linux.html
 
 # Introduction
 
@@ -65,7 +65,7 @@ The Nvidia CG toolkit is obsolete and now no longer in the Fedora repositories. 
 Download the source code:
 ``` bash
 cd ~/
-git clone https://github.com/RigsOfRods/rigs-of-rods.git
+git clone --recursive https://github.com/RigsOfRods/rigs-of-rods.git
 cd rigs-of-rods
 ```
 
