@@ -3,5 +3,5 @@ This Wiki holds the most important topics concerning the Rigs of Rods codebase s
 Documentation for other topics can be found here:  
 http://docs.rigsofrods.org/
 
-The Source Code Documentation can be found here:
+The Source Code Documentation can be found here:  
 https://rigs-of-rods-source-docs.netlify.com
