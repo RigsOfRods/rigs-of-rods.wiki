@@ -71,10 +71,7 @@ cd rigs-of-rods
 
 # Installing the dependencies
 
-If you use Ubunutu 16.04 remove conan
-```sudo apt-get remove conan```
-
-and download latest version which you can download here: https://conan.io/downloads.html
+RoR uses Conan for managing dependencies, which you can download here: https://conan.io/downloads.html
 
 First, setup Conan with ```conan user```
 
@@ -93,13 +90,6 @@ NOTE: If Conan is unable to find pre-built dependencies for your system, it will
 # Configuring your build
 
 Before you can compile the code you have to configure your build by running cmake. cmake automatically detects what platform you are using, finds the dependencies, sets up the flags for the compiler accordingly etc..
-
-If you use ubuntu 16.04 remove old cmake and install latest version from https://cmake.org/download/
-after extracting 
-
-```sudo mv cmake-3.13.0-rc3-Linux-x86_64 /opt/```
-
-```sudo ln -s /opt/cmake-3.13.0-rc3-Linux-x86_64/bin/* /usr/local/bin```
 
 ``` bash
 cmake -GNinja .
@@ -135,30 +125,3 @@ ninja
 ninja zip_and_copy_resources
 ```
 The use of **find** will give warnings about the directories no longer existing&mdash;that*s a side effect of using **find** to remove directories and can be ignored.
-
-
-# If you want to make official release here is a quick quide
-
-`git clone https://github.com/RigsOfRods/ror-dependencies.git`
-
- after that 
-
-`git checkout upgrade-to-ogre-1.11`
-
-and after that 
-
-`cmake -DCMAKE_BUILD_TYPE=Release ./`
-
-`make -j8` where j32 is number of cores that you have +1
-
-and then 
-
-git clone https://github.com/RigsOfRods/rigs-of-rods.git
-
-cd 
-
-`cmake -DCMAKE_PREFIX_PATH=~/ror-dependencies/Dependencies_Linux/ -DCMAKE_BUILD_TYPE=Release ./`
-
-`make -j32`
-
-`make zip_and_copy_resources`
