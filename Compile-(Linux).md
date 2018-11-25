@@ -37,13 +37,15 @@ Optional but recommended:
 
 
 ``` bash
-sudo apt-get -q install build-essential git cmake ninja-build pkg-config \
+sudo apt-get -q install build-essential git ninja-build pkg-config \
 libfreetype6-dev libfreeimage-dev libzzip-dev libois-dev \
 libgl1-mesa-dev libglu1-mesa-dev libopenal-dev  \
 libx11-dev libxt-dev libxaw7-dev libxrandr-dev \
 libssl-dev libcurl4-openssl-dev libgtk2.0-dev libwxgtk3.0-dev \
 nvidia-cg-toolkit
 ```
+**Note:** The cmake version installed with apt is most likely out of date, you have to manually install it from the official site: https://cmake.org/download/
+
 ### Fedora and derivatives
 
 **dnf** became the default tool for installing software in Fedora 23. Try substituting **yum** in earlier releases. If you don*t want to be prompted to confirm package installation, then add the ***-y*** flag immediately after **dnf**
