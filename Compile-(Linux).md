@@ -1,6 +1,6 @@
 # Tip: Development build
 
-If you just want to run RoR without any hassle then have a look at the development builds: https://forum.rigsofrods.org/development-discussion/1342-ror-development-builds-windows-linux.html
+If you just want to run RoR without any hassle then have a look at the development builds: https://forum.rigsofrods.org/threads/ror-development-builds-for-0-4-8-for-windows-and-linux.696/
 
 # Introduction
 
