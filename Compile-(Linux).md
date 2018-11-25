@@ -16,12 +16,12 @@ Rigs of Rods is very complex and is built on top of many components to provide i
 Core requirements:
 * C/C++ compiler with support for C++11 (e.g. gcc >= 4.8)
 * rapidjson: >= 1.1.0
-* cmake: >= 3.0
+* cmake: >= 3.10
 * curl
 * libssl
 * libgtk 2.0
 * mygui: >= 3.2.2
-* ogre: 1.8.x or 1.9.x
+* ogre: 1.11.x
 * OIS: 1.3
 * openal-soft (any version should work, crashes with 1.15.x)
 * wxWidgets >= 2.6
