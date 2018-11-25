@@ -149,7 +149,7 @@ and after that
 
 `cmake -DCMAKE_BUILD_TYPE=Release ./`
 
-`make -j32` where j32 is number of cores that you have +1
+`make -j8` where j32 is number of cores that you have +1
 
 and then 
 
