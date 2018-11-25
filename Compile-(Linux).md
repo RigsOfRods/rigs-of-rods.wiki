@@ -138,11 +138,13 @@ The use of **find** will give warnings about the directories no longer existing&
 
 
 # If you want to make official release here is a quick quide
+
 `git clone https://github.com/RigsOfRods/ror-dependencies.git`
 
  after that
 
 `git checkout upgrade-to-ogre-1.11`
+
 and after that 
 
 `cmake -DCMAKE_BUILD_TYPE=Release ./`
