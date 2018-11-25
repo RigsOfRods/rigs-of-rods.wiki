@@ -116,10 +116,8 @@ If you already got the sources and just want to update, follow the steps below:
 cd rigs-of-rods
 git pull
 
-rm -f CMakeCache.txt
-find . -name CmakeFiles -exec rm -rf {} \;
-conan install --build=missing  -u .
-cmake -GNinja .
+conan install --build=missing -u .
+cmake .
 
 ninja
 ninja zip_and_copy_resources
