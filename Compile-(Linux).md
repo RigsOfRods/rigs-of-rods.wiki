@@ -148,6 +148,7 @@ The use of **find** will give warnings about the directories no longer existing&
 and after that 
 
 `cmake -DCMAKE_BUILD_TYPE=Release ./`
+
 `make -j32` where j32 is number of cores that you have +1
 
 and then [rigs-of-roads](https://github.com/RigsOfRods/rigs-of-rods):
