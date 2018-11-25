@@ -124,4 +124,5 @@ cmake -GNinja .
 ninja
 ninja zip_and_copy_resources
 ```
-The use of **find** will give warnings about the directories no longer existing&mdash;that*s a side effect of using **find** to remove directories and can be ignored.
+
+If you get a `CMake Error: Failed to rebase`, delete the `_deps` folder and re-run cmake
