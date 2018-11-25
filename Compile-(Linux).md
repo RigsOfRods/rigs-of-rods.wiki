@@ -136,3 +136,17 @@ ninja zip_and_copy_resources
 ```
 The use of **find** will give warnings about the directories no longer existing&mdash;that*s a side effect of using **find** to remove directories and can be ignored.
 
+
+# If you want to make official release here is a quick quide
+`git clone https://github.com/RigsOfRods/ror-dependencies.git` after that
+`git checkout upgrade-to-ogre-1.11`
+and after that 
+
+`cmake -DCMAKE_BUILD_TYPE=Release ./`
+`make -j32` where j32 is number of cores that you have +1
+
+and then [rigs-of-roads](https://github.com/RigsOfRods/rigs-of-rods):
+
+`cmake -DCMAKE_PREFIX_PATH=~/ror-dependencies/Dependencies_Linux/ -DCMAKE_BUILD_TYPE=Release ./`
+`make -j32`
+`make zip_and_copy_resources`
