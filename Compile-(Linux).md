@@ -118,7 +118,7 @@ If you already got the sources and just want to update, follow the steps below:
 cd rigs-of-rods
 git pull
 
-conan install --build=missing -u .
+conan install --build=missing -u -s compiler.libcxx=libstdc++11 .
 cmake .
 
 ninja
