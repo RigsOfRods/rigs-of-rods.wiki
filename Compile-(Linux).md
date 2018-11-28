@@ -85,7 +85,7 @@ conan remote add bincrafters-public-conan https://api.bintray.com/conan/bincraft
 
 Finally, you can install the dependencies with Conan
 ``` bash
-conan install --build=missing .
+conan install --build=missing -u -s compiler.libcxx=libstdc++11 .
 ```
 NOTE: If Conan is unable to find pre-built dependencies for your system, it will automatically start building them.
 
