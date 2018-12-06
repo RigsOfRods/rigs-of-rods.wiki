@@ -1,7 +1,5 @@
 First we need to get dependencies compiled
 
-`git clone https://github.com/RigsOfRods/ror-dependencies.git`
-
 `cd ror-dependencies`
 
 `git checkout upgrade-to-ogre-1.11`
