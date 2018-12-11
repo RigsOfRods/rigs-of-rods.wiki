@@ -36,12 +36,13 @@ Roles:
 
 <tr><td>sim_terrain_name<br>(Preselected Map)             <td>string (next)            <td>Terrain to use next
 <tr><td>sim_state                                         <td>SimState (trig.)         <td>Simulation state trigger; default: NONE
-<tr><td>sim_replay_enabled   <br>(Replay mode)              <td>bool (next)             <td>Default: false             
-<tr><td>sim_replay_length    <br>(Replay length)            <td>int (next)              <td>Default: 200                
-<tr><td>sim_replay_stepping  <br>(Replay Steps per second)  <td>int (next)              <td>Default: 1000               
-<tr><td>sim_position_storage <br>(Position Storage)         <td>bool (next)             <td>Default: false              
-<tr><td>sim_gearbox_mode     <br>(GearboxMode)              <td>SimGearboxMode          <td>Default: AUTO
-
+<tr><td>sim_replay_enabled     <br>(Replay mode)              <td>bool (next)             <td>Default: false             
+<tr><td>sim_replay_length      <br>(Replay length)            <td>int (next)              <td>Default: 200                
+<tr><td>sim_replay_stepping    <br>(Replay Steps per second)  <td>int (next)              <td>Default: 1000               
+<tr><td>sim_position_storage   <br>(Position Storage)         <td>bool (next)             <td>Default: false              
+<tr><td>sim_gearbox_mode       <br>(GearboxMode)              <td>SimGearboxMode          <td>Default: AUTO
+<tr><td>sim_no_collisions      <br>(DisableCollisions)        <td>bool (next)             <td>Default: false              
+<tr><td>sim_no_self_collisions <br>(DisableSelfCollisions)    <td>bool (next)             <td>Default: false              
 
 <tr><th colspan="3">Multiplayer</th>
 
@@ -49,7 +50,8 @@ Roles:
 <tr><td>mp_server_host     <br>(Server name    )         <td>string (next)              <td>MP server to join
 <tr><td>mp_server_port     <br>(Server port    )         <td>int (next)                 <td>MP server port
 <tr><td>mp_server_password <br>(Server password)         <td>string (next)              <td>MP server password
-<tr><td>mp_player_name     <br>(Nickname       )         <td>string (live)              <td>MP player nickname; default: Player/td>
+<tr><td>mp_player_name     <br>(Nickname       )         <td>string (live)              <td>MP player nickname; Default: Player
+<tr><td>mp_player_token_hash<br>(User Token Hash)       <td>string (live)              <td>MP player token
 <tr><td>mp_portal_url      <br>(MP portal URL)           <td>string (live)              <td>Default: http://multiplayer.rigsofrods.org
 
 
@@ -76,14 +78,9 @@ Roles:
  <tr><td>gfx_texture_filter   <br>(Texture Filtering)       <td>GfxTexFilter  (boot)  <td>Default: GfxTexFilter::TRILINEAR 
  <tr><td>gfx_vegetation_mode  <br>(Vegetation)              <td>GfxVegetation   <td>Default: GfxVegetation::NONE     
  <tr><td>gfx_water_mode       <br>(Water effects)           <td>GfxWaterMode    <td>Default: GfxWaterMode::BASIC     
-  <tr><td>gfx_enable_sunburn   <br>(Sunburn)                <td>bool  (boot)           <td>Use 'sunburn' effect? Default: false
   <tr><td>gfx_water_waves      <br>(Waves)                  <td>bool (boot)            <td>Enable Hydrax? Default: false
   <tr><td>gfx_minimap_disabled <br>(disableOverViewMap)     <td>bool             <td>Default: false
-  <tr><td>gfx_particles_mode   <br>(Particles)              <td>int   (next)           <td>Use particles?  Default: 0
-  <tr><td>gfx_enable_glow      <br>(Glow)                   <td>bool  (boot)           <td>Use 'Glow' effect? Default: false                   
-  <tr><td>gfx_enable_hdr       <br>(HDR)                    <td>bool  (boot)           <td>Use High-Dynamic-Range (HDR)? Default: false     
-  <tr><td>gfx_enable_dof       <br>(DOF)                    <td>bool  (boot)           <td>Use Depth-of-Field (DOF)? Default: false                
-  <tr><td>gfx_enable_heathaze  <br>(HeatHaze)               <td>bool  (boot)           <td>Use heat haze effect? Default: false                   
+  <tr><td>gfx_particles_mode   <br>(Particles)              <td>int   (next)           <td>Use particles?  Default: 0                
   <tr><td>gfx_enable_videocams <br>(gfx_enable_videocams)   <td>bool             <td>Enable VidCams by default? Default: false                   
   <tr><td>gfx_envmap_enabled   <br>(Envmap)                 <td>bool             <td>Realtime vehicle reflection (environment map). Default: false                   
   <tr><td>gfx_envmap_rate      <br>(EnvmapUpdateRate)       <td>int               <td>Realtime vehicle reflection (environment map). 1-6: update interleaving (1=update each frame, 2=update every 2n frame...) . Default: 2
@@ -94,7 +91,7 @@ Roles:
   <tr><td>gfx_fps_limit        <br>(FPS-Limiter)            <td>int              <td>Default: 0
   <tr><td>gfx_speedo_digital        <br>(DigitalSpeedo)     <td>bool (next)              <td>Controls on-screen dashboard looks. Default: false
   <tr><td>gfx_speedo_imperial                               <td>bool (next)              <td>Controls on-screen dashboard looks. Default: 0
-  <tr><td>gfx_motion_blur <br>(Motion blur)                 <td>bool (next)              <td>Motion blur effect, default: disabled
+  <tr><td>gfx_reduce_shadows <br>(Shadow optimizations)                 <td>bool (next)              <td>Disables shadows in 1st person mode, Default: true
 
 <tr><th colspan="3">Input/Output</th>
 
@@ -134,57 +131,5 @@ Roles:
 </table>
 
 More to come!
-
-Retired RoR.cfg entries:
-* "Mirrors" - unused since old 'special prop mirrors' were [unified](https://github.com/RigsOfRods/rigs-of-rods/pull/1271) with VideoCameras
-* "Advanced Logging" (Enables fancy HTML logs for loaded terrains, objects and trucks) - Dead since v0.4.5
-* "SpeedUnit" (values: Metric/Imperial, sets appearence of on-screen dashboard) - will be converted to `<bool> gfx_speedo_imperial`
-
-# Raw status notes
-```
-ROR.CFG - STATUS
-================
-
--- ?? --
-Configurator Size=500, 600
-GearboxMode=Automatic shift
-Lights=All vehicles, main lights
-Mirrors=Yes
-
--- DEAD ---
-Shadow optimizations=Yes
-Advanced Logging=No
-Allow NVPerfHUD=No
-Beam Break Debug=No
-Beam Deform Debug=No
-Colour Depth
-DOFDebug=No
-DevMode=No       ----------- REMOVE
-DisableCollisions              
-DisableSelfCollisions=No
-Enable Ingame Console=No
-Enforce Log Path=
-Floating-point mode=Fastest
-Motion blur=No
-NoCrashRpt=No
-Trigger Debug=No
-dirsep=\      ---------------- ELIMINATE!!!!
-
------------- TODO ----------------
-
-
--- GFX
-STR   Sky effects         ;; gfx_sky_effects
-STR   Water effects=      ;; gfx_water_mode
-FLOAT FOV External=60     ;; gfx_fov_external
-FLOAT FOV Internal=75     ;; gfx_fov_internal
-FLOAT FPS-Limiter=200     ;; gfx_fps_limit
-
-
--- MP
-User Token                ;; mp_user_token
-GUID=1ada7909-b929-4240-b7b5-39cd082755f8 ;; mp_guid
-
--------------- DONE ---------------
 
 ```
