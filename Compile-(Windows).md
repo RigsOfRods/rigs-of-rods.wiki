@@ -5,14 +5,14 @@ Required Software
 
 Download and install all required software first:
 
--   [Visual Studio 2017 Community and in the "Workloads" tab enable "Desktop development with C++"
-](https://www.visualstudio.com/downloads/)
+-   [Visual Studio 2017 Community
+](https://www.visualstudio.com/downloads/) (In the "Workloads" tab enable "Desktop development with C++)
 - 	[Git](https://git-scm.com)
 -   [CMake](https://cmake.org/download/)
 -   [Conan](https://conan.io/downloads.html)
--   Latest RoR sources: https://github.com/RigsOfRods/rigs-of-rods/archive/master.zip (alternatively you can clone them with git from https://github.com/RigsOfRods/rigs-of-rods.git)
+-   Latest RoR sources: https://github.com/RigsOfRods/rigs-of-rods/archive/master.zip (alternatively you can clone them with git from https://github.com/RigsOfRods/rigs-of-rods.git )
 
-(restart your computer after installing all the above tools)
+(Restart your computer after installing all the above tools)
 
 Setting up the environment
 --------------------------
@@ -56,7 +56,7 @@ Using CMake
 Compiling the source code
 -------------------------
 
--   Navigate in Windows Explorer to the folder ```C:\dev\rigsofrods-source\build``` and open the file RoR.sln. Visual Studio should open. (if you are asked, open with Visual Studio for C++)
+-   Navigate in Windows Explorer to the folder ```C:\dev\rigsofrods-source\build``` and open the file RoR.sln. Visual Studio should open. (if you are asked, open with Visual Studio for C++ or Visual Studio 2017)
 
 -   In Visual Studio, do the following: from the menu: Build -&gt; build Solution.
 
