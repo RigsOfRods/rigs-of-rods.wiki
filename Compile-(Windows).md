@@ -5,7 +5,8 @@ Required Software
 
 Download and install all required software first:
 
--   [Visual Studio 2017 Community](https://www.visualstudio.com/downloads/)
+-   [Visual Studio 2017 Community and in the "Workloads" tab enable "Desktop development with C++"
+](https://www.visualstudio.com/downloads/)
 - 	[Git](https://git-scm.com)
 -   [CMake](https://cmake.org/download/)
 -   [Conan](https://conan.io/downloads.html)
