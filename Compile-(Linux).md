@@ -61,6 +61,7 @@ openssl-devel libcurl-devel gtk2-devel wxGTK3-devel
 ```
 
 The Nvidia CG toolkit is obsolete and now no longer in the Fedora repositories.  However, you can download an RPM for RedHat Linux, which should also be OK with Fedora from the [Nvidia CG Toolkit webpage](https://developer.nvidia.com/cg-toolkit-download).
+OR use this repo for automatic build in fedora https://github.com/vbextreme/RigsOfRodsFedora
 
 # Building Rigs of Rods
 
