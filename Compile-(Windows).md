@@ -63,7 +63,9 @@ Compiling the source code
 -   The compilation is done when you can read something like the following in the bottom text output window:  
   ```========== Build: succeeded ==========```
 
-Done! After building you will find RoR ready to use in the bin\Release directory. You can navigate with the Windows Explorer to ```C:\dev\rigsofrods-source\bin\Release\``` and use it the same way as game directory if it was installed there.
+- 	If the build completed without any errors, you have to build the `zip_and_copy_resources` target manually in order to copy the resources required for running RoR. (This only has to be done once)
+
+Done! After building you will find RoR ready to use in the bin directory. You can navigate with the Windows Explorer to ```C:\dev\rigsofrods-source\bin\``` and use it the same way as game directory if it was installed there.
 Note: the only difference is that the resources will reside one directory higher, but RoR should figure that out itself.
 
 Troubleshooting
