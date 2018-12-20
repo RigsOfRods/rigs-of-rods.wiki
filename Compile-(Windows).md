@@ -6,7 +6,7 @@ Required Software
 Download and install all required software first:
 
 -   [Visual Studio 2017 Community
-](https://www.visualstudio.com/downloads/) (In the "Workloads" tab enable "Desktop development with C++)
+](https://www.visualstudio.com/downloads/) (In the "Workloads" tab enable **Desktop development with C++**)
 - 	[Git](https://git-scm.com)
 -   [CMake](https://cmake.org/download/)
 -   [Conan](https://conan.io/downloads.html)
@@ -58,7 +58,7 @@ Compiling the source code
 
 -   Navigate in Windows Explorer to the folder ```C:\dev\rigsofrods-source\build``` and open the file RoR.sln. Visual Studio should open. (if you are asked, open with Visual Studio for C++ or Visual Studio 2017)
 
--   In Visual Studio, do the following: Set build-type to Release and then from the menu: Build -&gt; build Solution.
+-   In Visual Studio, do the following: Set build-type to **Release** and then from the menu: Build -&gt; build Solution.
 
 -   The compilation is done when you can read something like the following in the bottom text output window:  
   ```========== Build: succeeded ==========```
