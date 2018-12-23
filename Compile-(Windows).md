@@ -10,7 +10,7 @@ Download and install all required software first:
 - 	[Git](https://git-scm.com)
 -   [CMake](https://cmake.org/download/)
 -   [Conan](https://conan.io/downloads.html)
--   Latest RoR sources: https://github.com/RigsOfRods/rigs-of-rods/archive/master.zip (alternatively you can clone them with git from https://github.com/RigsOfRods/rigs-of-rods.git )
+-   Latest RoR sources: Clone them with git: `git clone --recursive https://github.com/RigsOfRods/rigs-of-rods.git C:\dev\rigsofrods-source` )
 
 (Restart your computer after installing all the above tools)
 
@@ -18,13 +18,6 @@ Setting up the environment
 --------------------------
 
 Since 0.39.2 it is possible to build Rigs of Rods under Windows with precompiled dependencies for 32 bit and 64 bit. Depending on what you compile, some steps might slightly differ. Also, you can only build x64 (64-bit version) on a real 64-bit platform. However, you can still build x86 (32 bit) on a 64-bit platform due to backwards compatibility.
-
-Preparing the source code
--------------------------
-
--   Create an empty directory anywhere where you have enough free disk space (~3 GB) for example, we chose this now: ``` C:\dev\```
--   Unpack the file *master.zip* into that directory. It will create a new directory called ```master```
--   Rename unpacked ```master``` to ```rigsofrods-source```
 
 Installing the dependencies 
 -----------
