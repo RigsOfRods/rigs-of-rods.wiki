@@ -4,8 +4,6 @@ First we need to get dependencies compiled
 
 `cd ror-dependencies`
 
-`git checkout upgrade-to-ogre-1.11`
-
 `cmake -DCMAKE_BUILD_TYPE=RelWithDebInfo ./`
 
 or
