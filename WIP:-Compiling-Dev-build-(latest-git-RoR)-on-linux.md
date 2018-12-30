@@ -8,7 +8,7 @@ _Note that most maps and vehicles, including the test map that RoR is bundled wi
 
 RoR repository has submodules, so needs to be cloned recursively.
 
-The downloadable prebuilt dev binary is created using the dependencies (with specified versions) listed in  https://github.com/RigsOfRods/ror-dependencies/blob/master/CMakeLists.txt.
+The downloadable prebuilt dev binary is created using the dependencies (with specified versions) listed at  https://bintray.com/anotherfoxguy/ror-dependencies.
 
 Build tools:
 
