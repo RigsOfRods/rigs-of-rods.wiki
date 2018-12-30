@@ -44,7 +44,7 @@ Requires internet connection during build to download `cotire.cmake` to the buil
 
 After running `make`, you need to run `make zip_and_copy_resources` otherwise RoR will fail to start due to missing resources.
 
-AngelScript is currently required, until issue this is implemented: https://github.com/RigsOfRods/rigs-of-rods/issues/1986. _-- Apparently fixed in PR 1950: https://github.com/RigsOfRods/rigs-of-rods/pull/1950 --_
+AngelScript is currently required, until this issue is implemented: https://github.com/RigsOfRods/rigs-of-rods/issues/1986. _-- Apparently fixed in PR 1950: https://github.com/RigsOfRods/rigs-of-rods/pull/1950 --_
 
 To compile (assuming you have AngelScript in the build environment):
 ```
