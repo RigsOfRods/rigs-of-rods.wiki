@@ -34,7 +34,7 @@ For non-english locales: Mofilereader
 
 For nicer-looking shaders: OGRE compiled with nvidia-cg-toolkit
 
-For nicer-looking skies: ogre-caelum (requires RoR to be compiled against an OGRE compiled with nvidia-cg-toolkit)
+For nicer-looking skies: ogre-caelum (requires RoR to be compiled against an OGRE compiled with nvidia-cg-toolkit) - remember to change the sky renderer to 'Caelum' in the graphics settings
 
 # Compiling
 
