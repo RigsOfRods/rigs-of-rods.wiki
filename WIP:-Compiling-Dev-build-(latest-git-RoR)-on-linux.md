@@ -7,12 +7,15 @@ When testing, make sure ~/.rigsofrods doesn't exist. Bugs can be caused in the d
 
 Requires internet connection during build to download `cotire.cmake` to the build directory.
 
+After running `make`, you need to run `make zip_and_copy_resources` otherwise RoR will fail to start due to missing resources.
+
 To compile (assuming you have AngelScript in the build environment):
 ```
 git clone --recursive https://github.com/RigsOfRods/rigs-of-rods
 cd rigs-of-rods
 mkdir build && cd build
 cmake ..
+make
 make zip_and_copy_resources
 ```
 A bundle will be created in the `bin` directory containing the compiled game.
