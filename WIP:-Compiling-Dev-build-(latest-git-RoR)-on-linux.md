@@ -24,9 +24,15 @@ A bundle will be created in the `bin` directory containing the compiled game, wh
 
 # Requirements
 
-RoR repository needs to be cloned recursively.
-
+RoR repository has submodules, so needs to be cloned recursively.
+ - ois
+ - openal
+ - rapidjson-git
+ - AngelScript
+ - libx11
+ - <possibly openssl, not sure>
  - OGRE version 1.11.5 (not tested with previous 1.11.x versions) compiled with configure flag `OGRE_RESOURCEMANAGER_STRICT=0` - Without this configure flag, textures don't appear, and I think it causes crashes.
+ - MyGui compiled with the OGRE dependency in this list
 
 
 
