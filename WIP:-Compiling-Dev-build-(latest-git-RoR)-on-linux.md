@@ -13,8 +13,6 @@ The downloadable prebuilt dev binary is created using the dependencies (with spe
 Build tools:
 
  - C/C++ compiler with support for C++11
- - boost: >= 1.50
-> ulteq: Boost is not required, only boost-libs afaik.
  - cmake: >= 2.8
 
 Libraries:
