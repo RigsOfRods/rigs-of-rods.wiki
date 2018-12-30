@@ -28,10 +28,18 @@ RoR repository has submodules, so needs to be cloned recursively.
 
 The downloadable prebuilt dev binary is created using the dependencies (with specified versions) listed in  https://github.com/RigsOfRods/ror-dependencies/blob/master/CMakeLists.txt.
 
+Build tools:
+
+ - C/C++ compiler with support for C++11
+ - boost: >= 1.50
+ - cmake: >= 2.8
+
+Libraries:
+
  - rapidjson (must be git version, latest stable causes crashes when opening multiplayer lobby) _possibly not a required dependency, need to check, may only be used for multiplayer lobby_
  - AngelScript (until issue this is implemented: https://github.com/RigsOfRods/rigs-of-rods/issues/1986.)
  - OGRE version 1.11.5 (not tested with previous 1.11.x versions) compiled with configure flag `OGRE_RESOURCEMANAGER_STRICT=0` - Without this configure flag, textures don't appear, and I think it causes crashes.
- - MyGui (compiled with the OGRE dependency in this list)
+ - MyGui (compiled against the OGRE dependency in this list)
  - libx11
  - ois
  - openal
