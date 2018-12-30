@@ -57,7 +57,7 @@ For nicer-looking shaders: Ogre compiled with nvidia-cg-toolkit
 
 For nicer-looking skies: ogre-caelum (requires Ogre compiled with nvidia-cg-toolkit)
 
-# A possibly useful diagram in the future
+# A possibly useful diagram for this guide
 
 Diagram of required ogre dependency (Without AngelScript):
 
