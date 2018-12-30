@@ -26,7 +26,7 @@ A bundle will be created in the `bin` directory containing the compiled game, wh
 
 RoR repository has submodules, so needs to be cloned recursively.
 
-The downloadable prebuilt dev binary is created using the dependencies listed in  https://github.com/RigsOfRods/ror-dependencies/blob/master/CMakeLists.txt, see the versions used in there for maximum compatibility.
+The downloadable prebuilt dev binary is created using the dependencies listed in  https://github.com/RigsOfRods/ror-dependencies/blob/master/CMakeLists.txt.
  - ois
  - openal
  - rapidjson (must be git version, latest stable causes crashes when opening multiplayer lobby)
