@@ -9,6 +9,8 @@ Requires internet connection during build to download `cotire.cmake` to the buil
 
 After running `make`, you need to run `make zip_and_copy_resources` otherwise RoR will fail to start due to missing resources.
 
+AngelScript is currently required, until issue this is implemented: https://github.com/RigsOfRods/rigs-of-rods/issues/1986.
+
 To compile (assuming you have AngelScript in the build environment):
 ```
 git clone --recursive https://github.com/RigsOfRods/rigs-of-rods
@@ -18,17 +20,17 @@ cmake ..
 make
 make zip_and_copy_resources
 ```
-A bundle will be created in the `bin` directory containing the compiled game.
+A bundle will be created in the `bin` directory containing the compiled game, which you can run with `./bin/RoR`.
 
 # Requirements
 
 RoR repository needs to be cloned recursively.
 
- - OGRE compiled with `OGRE_RESOURCEMANAGER_STRICT=0`
+ - OGRE version 1.11.5 (not tested with previous 1.11.x versions) compiled with `OGRE_RESOURCEMANAGER_STRICT=0`
 
 
 
-Diagram of required ogre dependency:
+Diagram of required ogre dependency (Without AngelScript):
 
 ```
 +------------------------------------------------------------------------------------+
