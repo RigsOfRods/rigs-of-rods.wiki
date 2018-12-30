@@ -1,6 +1,6 @@
 **This is a WIP page documenting the requirements and optional dependencies for compiling the latest Rigs of Rods from git (the dev build).**
 
-**This guide was written based on the packages provided in GuixSD, which generally are unmodified from upstream, and on the git master repository.**
+**This guide was written based on the packages provided in GuixSD, which generally are unmodified from upstream.**
 
 # Required dependencies
 
