@@ -26,7 +26,7 @@ A bundle will be created in the `bin` directory containing the compiled game, wh
 
 RoR repository needs to be cloned recursively.
 
- - OGRE version 1.11.5 (not tested with previous 1.11.x versions) compiled with `OGRE_RESOURCEMANAGER_STRICT=0`
+ - OGRE version 1.11.5 (not tested with previous 1.11.x versions) compiled with configure flag `OGRE_RESOURCEMANAGER_STRICT=0` - Without this configure flag, textures don't appear, and I think it causes crashes.
 
 
 
