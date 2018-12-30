@@ -22,7 +22,7 @@ make zip_and_copy_resources
 ```
 A bundle will be created in the `bin` directory containing the compiled game, which you can run with `./bin/RoR` (or `HOME=/path/to/empty/directory ./bin/RoR` for a clean RoR data+config directory).
 
-# Requirements
+# Required dependencies
 
 RoR repository has submodules, so needs to be cloned recursively.
 
@@ -39,10 +39,13 @@ Libraries:
  - libx11
  - ois
  - openal
- - rapidjson (must be git version, latest stable causes crashes when opening multiplayer lobby) _possibly not a required dependency, need to check, may only be used for multiplayer lobby_
+ - rapidjson (must be git version, latest stable causes crashes when opening multiplayer lobby)
  - AngelScript (until issue this is implemented: https://github.com/RigsOfRods/rigs-of-rods/issues/1986.)
  - OGRE version 1.11.5 (not tested with previous 1.11.x versions) compiled with configure flag `OGRE_RESOURCEMANAGER_STRICT=0` - Without this configure flag, textures don't appear, and I think it causes crashes.
  - MyGui (compiled against the OGRE dependency in this list)
+
+# Optional dependencies
+Todo
 
 # A possibly useful diagram in the future
 
