@@ -32,9 +32,9 @@ For networked multiplayer support: socketw, curl, openssl
 
 For non-english locales: Mofilereader
 
-For nicer-looking shaders: Ogre compiled with nvidia-cg-toolkit
+For nicer-looking shaders: OGRE compiled with nvidia-cg-toolkit
 
-For nicer-looking skies: ogre-caelum (requires Ogre compiled with nvidia-cg-toolkit)
+For nicer-looking skies: ogre-caelum (requires RoR to be compiled against an OGRE compiled with nvidia-cg-toolkit)
 
 # Compiling
 
