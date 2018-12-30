@@ -23,7 +23,7 @@ Libraries:
  - rapidjson (must be git version, latest stable causes crashes when opening multiplayer lobby)
  - AngelScript (until issue this is implemented: https://github.com/RigsOfRods/rigs-of-rods/issues/1986. _-- Apparently fixed in PR 1950: https://github.com/RigsOfRods/rigs-of-rods/pull/1950 --_)
  - OGRE version 1.11.5 (not tested with previous 1.11.x versions) compiled with configure flag `OGRE_RESOURCEMANAGER_STRICT=0` - Without this configure flag, textures don't appear, and I think it causes crashes.
- - MyGui (compiled against the OGRE dependency in this list, otherwise there may be failures in linking the RoR binary to MyGui)
+ - MyGui (compiled against the OGRE dependency in this list, otherwise there may be failures in linking the RoR binary with MyGui)
 
 # Optional dependencies
 For audio: openal
