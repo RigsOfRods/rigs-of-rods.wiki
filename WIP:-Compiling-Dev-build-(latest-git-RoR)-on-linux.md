@@ -46,7 +46,7 @@ After running `make`, you need to run `make zip_and_copy_resources` otherwise Ro
 
 AngelScript is currently required, until this issue is implemented: https://github.com/RigsOfRods/rigs-of-rods/issues/1986. _-- Apparently fixed in PR 1950: https://github.com/RigsOfRods/rigs-of-rods/pull/1950 --_
 
-To compile (assuming you have AngelScript in the build environment):
+To compile:
 ```
 git clone --recursive https://github.com/RigsOfRods/rigs-of-rods
 cd rigs-of-rods
