@@ -1,6 +1,6 @@
 **This is a WIP page documenting the requirements and optional dependencies for compiling the latest Rigs of Rods from git (the dev build).**
 
-**This guide was written based on the packages provided in GuixSD, which generally are unmodified from upstream**
+**This guide was written based on the packages provided in GuixSD, which generally are unmodified from upstream, and on the git master repository.**
 
 # Required dependencies
 
@@ -14,6 +14,7 @@ Build tools:
 
  - C/C++ compiler with support for C++11
  - boost: >= 1.50
+> ulteq: Boost is not required, only boost-libs afaik.
  - cmake: >= 2.8
 
 Libraries:
@@ -21,7 +22,7 @@ Libraries:
  - libx11
  - ois (Object oriented Input System)
  - rapidjson (must be git version, latest stable causes crashes when opening multiplayer lobby)
- - AngelScript (until issue this is implemented: https://github.com/RigsOfRods/rigs-of-rods/issues/1986.)
+ - AngelScript (until issue this is implemented: https://github.com/RigsOfRods/rigs-of-rods/issues/1986. _-- Apparently fixed in PR 1950: https://github.com/RigsOfRods/rigs-of-rods/pull/1950 --_)
  - OGRE version 1.11.5 (not tested with previous 1.11.x versions) compiled with configure flag `OGRE_RESOURCEMANAGER_STRICT=0` - Without this configure flag, textures don't appear, and I think it causes crashes.
  - MyGui (compiled against the OGRE dependency in this list)
 
@@ -44,7 +45,7 @@ Requires internet connection during build to download `cotire.cmake` to the buil
 
 After running `make`, you need to run `make zip_and_copy_resources` otherwise RoR will fail to start due to missing resources.
 
-AngelScript is currently required, until issue this is implemented: https://github.com/RigsOfRods/rigs-of-rods/issues/1986.
+AngelScript is currently required, until issue this is implemented: https://github.com/RigsOfRods/rigs-of-rods/issues/1986. _-- Apparently fixed in PR 1950: https://github.com/RigsOfRods/rigs-of-rods/pull/1950 --_
 
 To compile (assuming you have AngelScript in the build environment):
 ```
