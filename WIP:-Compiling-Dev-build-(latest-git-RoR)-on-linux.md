@@ -37,7 +37,7 @@ Build tools:
 Libraries:
 
  - libx11
- - ois
+ - ois (Object oriented Input System)
  - openal
  - rapidjson (must be git version, latest stable causes crashes when opening multiplayer lobby)
  - AngelScript (until issue this is implemented: https://github.com/RigsOfRods/rigs-of-rods/issues/1986.)
