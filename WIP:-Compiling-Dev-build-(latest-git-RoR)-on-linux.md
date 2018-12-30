@@ -47,7 +47,13 @@ Libraries:
  - MyGui (compiled against the OGRE dependency in this list)
 
 # Optional dependencies
-Todo
+For networked multiplayer support: socketw, curl, openssl
+
+For non-english locales: Mofile
+
+For nicer-looking shaders: Ogre compiled with nvidia-cg-toolkit
+
+For nicer-looking skies: ogre-caelum (requires Ogre compiled with nvidia-cg-toolkit)
 
 # A possibly useful diagram in the future
 
