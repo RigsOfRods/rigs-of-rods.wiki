@@ -8,7 +8,7 @@ _Note that most maps and vehicles, including the test map that RoR is bundled wi
 
 RoR repository has submodules, so needs to be cloned recursively.
 
-A list of working dependencies with their versions is available in the ror-dependencies cmake script, which downloads and builds the dependencies for RoR: https://github.com/RigsOfRods/ror-dependencies/blob/master/CMakeLists.txt
+A list of working dependencies with their versions is available in the ror-dependencies cmake script, which downloads and builds the dependencies for RoR: https://github.com/RigsOfRods/ror-dependencies/blob/master/CMakeLists.txt.
 The downloadable prebuilt dev binary is created using the Conan package manager, using the dependencies (with specified versions) listed at  https://bintray.com/anotherfoxguy/ror-dependencies.
 
 Build tools:
