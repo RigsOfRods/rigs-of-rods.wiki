@@ -24,7 +24,7 @@ A bundle will be created in the `bin` directory containing the compiled game, wh
 
 # Required dependencies
 
-_Note that most maps and vehicles, including the test map that RoR is bundled with, requires the optional dependency 'nvidia-cg-toolkit' (a proprietary library that provides shaders) in order to display correctly. Without it, large parts of the environment and vehicle textures are blank, so it's effectively a required dependency in terms of gameplay. This issue is reported in https://github.com/RigsOfRods/rigs-of-rods/issues/1412_
+_Note that most maps and vehicles, including the test map that RoR is bundled with, requires the optional dependency 'nvidia-cg-toolkit' (a proprietary freeware library that provides shaders) in order to display correctly. Without it, large parts of the environment and vehicle textures are blank, so it's effectively a required dependency in terms of gameplay. This issue is reported in https://github.com/RigsOfRods/rigs-of-rods/issues/1412_
 
 RoR repository has submodules, so needs to be cloned recursively.
 
