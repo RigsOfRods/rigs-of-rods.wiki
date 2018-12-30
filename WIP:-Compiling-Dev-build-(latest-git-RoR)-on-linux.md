@@ -49,7 +49,7 @@ Libraries:
 # Optional dependencies
 For networked multiplayer support: socketw, curl, openssl
 
-For non-english locales: Mofile
+For non-english locales: Mofilereader
 
 For nicer-looking shaders: Ogre compiled with nvidia-cg-toolkit
 
