@@ -20,7 +20,7 @@ cmake ..
 make
 make zip_and_copy_resources
 ```
-A bundle will be created in the `bin` directory containing the compiled game, which you can run with `./bin/RoR`.
+A bundle will be created in the `bin` directory containing the compiled game, which you can run with `./bin/RoR` (or `HOME=/path/to/empty/directory ./bin/RoR` for a clean RoR data+config directory).
 
 # Requirements
 
