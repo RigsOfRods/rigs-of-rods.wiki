@@ -1,4 +1,4 @@
-**This is a WIP page documenting the requirements and optional dependencies for compiling the latest Rigs of Rods from git (the dev build).**
+**This is a page documenting the requirements and optional dependencies for compiling the latest Rigs of Rods from git (the dev build).**
 
 **This guide was written based on the packages provided by Guix, which generally are unmodified from upstream.**
 
