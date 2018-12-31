@@ -28,7 +28,9 @@ Libraries:
 # Optional dependencies
 For audio: openal
 
-For networked multiplayer support: socketw, curl, openssl
+For networked multiplayer support: socketw, openssl
+
+For multiplayer lobby: curl
 
 For non-english locales: Mofilereader
 
