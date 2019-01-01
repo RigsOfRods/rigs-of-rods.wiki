@@ -50,9 +50,13 @@ AngelScript is currently required, until this issue is implemented: https://gith
 
 The default build type is `RelWithDebInfo` ("Release With Debug Info") which runs a lot slower than the `Release` build type. To set it to `Release`, use `cmake -DCMAKE_BUILD_TYPE=Release ..` instead of `cmake ..`.
 
-To compile:
+Download the source:
 ```
 git clone --recursive https://github.com/RigsOfRods/rigs-of-rods
+```
+
+To compile:
+```
 cd rigs-of-rods
 mkdir build && cd build
 cmake ..
