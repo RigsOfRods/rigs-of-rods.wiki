@@ -26,6 +26,7 @@ Libraries:
  - MyGui (compiled against the OGRE dependency in this list, otherwise there may be failures in linking the RoR binary with MyGui)
 
 # Optional dependencies
+
 For audio: openal
 
 For networked multiplayer support: socketw, openssl
@@ -37,6 +38,8 @@ For non-english locales: Mofilereader
 For nicer-looking shaders: OGRE compiled with nvidia-cg-toolkit _- RoR compiles and runs fine without this, however it is effectively required for gameplay. See first paragraph of section 'Required Dependencies' for more details._
 
 For nicer-looking skies: ogre-caelum (requires RoR to be compiled against an OGRE compiled with nvidia-cg-toolkit) - remember to change the sky renderer to 'Caelum' in the graphics settings
+
+The Paged Geometry addon is included in the RoR source as a submodule.
 
 # Compiling
 
