@@ -1,7 +1,7 @@
 This Wiki holds the most important topics concerning the Rigs of Rods codebase such as compile instructions, coding guidelines and terrain and truck format specification.
 
 Documentation for other topics can be found here:  
-http://docs.rigsofrods.org/
+https://docs.rigsofrods.org/
 
 The Source Code Documentation can be found here:  
 https://source.rigsofrods.cf/
