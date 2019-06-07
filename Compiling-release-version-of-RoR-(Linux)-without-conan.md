@@ -24,4 +24,4 @@ after that we need to clone ror it self
 
 `make zip_and_copy_resources`
 
-and thats it, just first run RoRConfig
+and thats it
