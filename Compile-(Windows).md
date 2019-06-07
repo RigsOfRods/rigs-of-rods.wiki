@@ -19,18 +19,6 @@ Setting up the environment
 
 Since 0.39.2 it is possible to build Rigs of Rods under Windows with precompiled dependencies for 32 bit and 64 bit. Depending on what you compile, some steps might slightly differ. Also, you can only build x64 (64-bit version) on a real 64-bit platform. However, you can still build x86 (32 bit) on a 64-bit platform due to backwards compatibility.
 
-Installing the dependencies 
------------
--   Create a folder called ```build``` inside the ```rigsofrods-source``` folder
--   Open a PowerShell window in the build folder (Shift + right click --> Open PowerShell window here)
--   Setup Conan with ```conan user```
--   Add the ror-dependencies and bincrafters-public remote to conan with 
-
-		conan remote add ror-dependencies https://api.bintray.com/conan/anotherfoxguy/ror-dependencies
-		conan remote add bincrafters-public-conan https://api.bintray.com/conan/bincrafters/public-conan
-
--   Run ```conan install --build=missing ..``` to install the dependencies
-
 Using CMake
 -----------
 
