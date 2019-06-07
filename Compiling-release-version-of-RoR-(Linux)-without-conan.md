@@ -18,7 +18,7 @@ after that we need to clone ror it self
 
 `cd rigs-of-rods`
 
-`cmake -DCMAKE_PREFIX_PATH=~/ror-dependencies/Dependencies_Linux/ -DCMAKE_BUILD_TYPE=Release ./`
+`cmake -DCMAKE_PREFIX_PATH=~/ror-dependencies/Dependencies_Linux/ -DCMAKE_BUILD_TYPE=Release -DUSE_PACKAGE_MANAGER=OFF  ./`
 
 `make -j8`
 
