@@ -19,7 +19,7 @@ cd rigs-of-rods
 Before you can compile the code you have to configure your build by running cmake. cmake automatically detects what platform you are using, finds the dependencies, sets up the flags for the compiler accordingly etc..
 
 ``` bash
-cmake -GNinja .
+cmake -GNinja -DCMAKE_BUILD_TYPE=Release .
 ```
 
 # Building the source code
