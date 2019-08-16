@@ -26,8 +26,10 @@ Using CMake
 -   *Where is the source code*: ```C:\dev\rigsofrods-source\```
 -   *Where to build the binaries*: ```C:\dev\rigsofrods-source\build```
 
--   -   Click the ```Configure``` button.
-    -   Use ```Visual Studio 15 2017 Win64``` and ```Use default native compilers```.
+- Click the ```Configure``` button.
+    -   Generator: ```Visual Studio 15 2017```
+    -    Platform: ```x64```
+    -    Select ```Use default native compilers```.
         
 -   Say ```yes``` if it asked if the directory should be created.
 -   Click ```Configure``` twice until all entries are white
