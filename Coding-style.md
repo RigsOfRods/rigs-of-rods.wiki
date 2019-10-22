@@ -8,12 +8,10 @@ Discuss here: https://github.com/RigsOfRods/rigs-of-rods/issues/839
 - `enum` style name is CamelCase, enum members are UPPERCASE_WITH_UNDERSCORES. `typedef enum` is forbidden (meaningless in C++).
 - `using` directives are forbidden in headers and generally discouraged. Use explict namespace qualifiers.
 - `inline` is forbidden except for global functions defined in header files (for sanity - member functions in headers are implicitly inline).
-- C++ standard RTTI is forbidden. Use a custom one like [LLVM style RTTI](http://llvm.org/docs/HowToSetUpLLVMStyleRTTI.html)
+- C++ standard RTTI is forbidden. If you really need it (we're not a library, why use complex class hierarchies internally?), create a custom one like [LLVM style RTTI](http://llvm.org/docs/HowToSetUpLLVMStyleRTTI.html)
 - Singleton pattern is forbidden. We're not making a library. Use plain objects in static memory.
 - Memory management rule#1: If you know the object/data size, use static or stack memory. Don't allocate dynamically without a good reason.
 - Memory management rule#2: If rule#1 cannot apply, employ the RAII pattern: use a `std::unique_ptr` to manage the memory. Only use `std::shared_ptr` if there is actual shared ownership!
-- Do not 'throw'. Use exception handling only to deal with their use in libraries.
-- Do not use boost. It looks lame in game projects. Use `std` (it's largely boost-ed now, anyway...).
 - When calling class methods, always use explicit `this->`, to distinguish methods from global functions.
 - Only do bare minimum of work in constructors and destructors. For complex inits, use factory functions.
 - Exception specifications (i.e. 'throws()') are forbidden. Read http://www.gotw.ca/publications/mill22.htm
