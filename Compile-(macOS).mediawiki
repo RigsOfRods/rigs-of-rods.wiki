@@ -1,3 +1,5 @@
+'''Note:''' These instructions are incomplete, they will not create a working build of Rigs of Rods. An experienced Mac user is required to improve and work on.
+
 == Build script to automatize building process ==
 
 There is an ongoing effort to create a shell script which fully automatizes the process of building RoR on macOS so even someone with no knowledge of coding could build RoR easily. The script is not finished yet and contributions are greatly appreciated. You can find the script on GitHub: <br> 
@@ -6,9 +8,6 @@ https://github.com/RigsOfRods/ror-osx-buildscripts  <br>
 Status: Most dependencies are set up correctly.
 
 = Overview =
-
-
-'''Note:''' These instructions do not make a completely working, finished product and need an experienced Mac user to improve and work on.
 
 Rigs of Rods is a complex beast. It has a 3D engine, physics simulator, water and sky plug-ins, input device system, networking, localization plug-in module... and so on.
 
