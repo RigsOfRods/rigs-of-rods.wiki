@@ -1,4 +1,6 @@
-'''Note:''' These instructions are incomplete, they will not create a working build of Rigs of Rods. An experienced Mac user is required to improve and work on.
+'''Note:''' These instructions are incomplete, they will NOT create a working build of Rigs of Rods. An experienced Mac user is required to improve and work on.
+
+Current status: https://github.com/RigsOfRods/rigs-of-rods/issues/1078
 
 == Build script to automatize building process ==
 
