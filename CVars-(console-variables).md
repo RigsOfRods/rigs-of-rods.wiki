@@ -7,126 +7,118 @@ The names and values refer to future release v0.4.8, see this PR which contains 
 
 For meanings of AppState, MpState and SimState, see https://github.com/only-a-ptr/rigs-of-rods/blob/master/source/main/Application.h#L35-L61
 
-Info on GVars:
-* Active state - current effective value
-* Pending state - if different from Active, signals a request for change at a certain moment - see 'roles' below.
+CVars have 2 names:
 * Name - the console name (lower_case), for example 'app_screenshot_format'
-* Config name - the legacy name printed to RoR.cfg by RoRConfig utility, for example 'Screenshot Format'. Not all GVars are present in config file.
-
-Roles:
-* **live**  - Change has immediate effect
-* **trig.** - Trigger; change has immediate effect
-* **next**  - Affects next user action
-* **boot**  - Only effective after game restart
+* Config name - long name in RoR.cfg, for example 'Screenshot Format'. For historical reasons.
 
 <table>
 
-<tr><th>Name (Conf. name)      <th>Type (role)       <th>Description
+<tr><th>Name (Conf. name)      <th>Type      <th>Description
 
 
 <tr><th colspan="3">Application</th>
 
-<tr><td>app_state                                         <td>AppState (trig.)         <td>Game state trigger. Default active: BOOTSTRAP, default pending: MAIN_MENU
-<tr><td>app_language<br>(Language)                        <td>string (boot)            <td>Language, default: English
-<tr><td>app_locale<br>(Language Short)                    <td>string (boot)            <td>Locale, default: en_EN
-<tr><td>app_multithread<br>(Multi-threading)              <td>bool (next)              <td>Enable multithreading? Default: true
-<tr><td>app_screenshot_format<br>(Screenshot Format)      <td>string (next)            <td>Fileformat; default: jpg
+<tr><td>app_state                                         <td>AppState         <td>Game state trigger. Default active: BOOTSTRAP, default pending: MAIN_MENU
+<tr><td>app_language<br>(Language)                        <td>string            <td>Language, default: English
+<tr><td>app_locale<br>(Language Short)                    <td>string            <td>Locale, default: en_EN
+<tr><td>app_multithread<br>(Multi-threading)              <td>bool              <td>Enable multithreading? Default: true
+<tr><td>app_screenshot_format<br>(Screenshot Format)      <td>string            <td>Fileformat; default: jpg
 
 <tr><th colspan="3">Simulation</th>
 
-<tr><td>sim_terrain_name<br>(Preselected Map)             <td>string (next)            <td>Terrain to use next
-<tr><td>sim_state                                         <td>SimState (trig.)         <td>Simulation state trigger; default: NONE
-<tr><td>sim_replay_enabled     <br>(Replay mode)              <td>bool (next)             <td>Default: false             
-<tr><td>sim_replay_length      <br>(Replay length)            <td>int (next)              <td>Default: 200                
-<tr><td>sim_replay_stepping    <br>(Replay Steps per second)  <td>int (next)              <td>Default: 1000               
-<tr><td>sim_position_storage   <br>(Position Storage)         <td>bool (next)             <td>Default: false              
+<tr><td>sim_terrain_name<br>(Preselected Map)             <td>string            <td>Terrain to use next
+<tr><td>sim_state                                         <td>SimState         <td>Simulation state trigger; default: NONE
+<tr><td>sim_replay_enabled     <br>(Replay mode)              <td>bool             <td>Default: false             
+<tr><td>sim_replay_length      <br>(Replay length)            <td>int              <td>Default: 200                
+<tr><td>sim_replay_stepping    <br>(Replay Steps per second)  <td>int              <td>Default: 1000               
+<tr><td>sim_position_storage   <br>(Position Storage)         <td>bool             <td>Default: false              
 <tr><td>sim_gearbox_mode       <br>(GearboxMode)              <td>SimGearboxMode          <td>Default: AUTO
-<tr><td>sim_no_collisions      <br>(DisableCollisions)        <td>bool (next)             <td>Default: false              
-<tr><td>sim_no_self_collisions <br>(DisableSelfCollisions)    <td>bool (next)             <td>Default: false              
+<tr><td>sim_no_collisions      <br>(DisableCollisions)        <td>bool             <td>Default: false              
+<tr><td>sim_no_self_collisions <br>(DisableSelfCollisions)    <td>bool             <td>Default: false              
 
 <tr><th colspan="3">Multiplayer</th>
 
-<tr><td>mp_state_active     <br>(Network enable )         <td>MpState (trig.)           <td>Multiplayer state trigger; Default: DISABLED
-<tr><td>mp_server_host     <br>(Server name    )         <td>string (next)              <td>MP server to join
-<tr><td>mp_server_port     <br>(Server port    )         <td>int (next)                 <td>MP server port
-<tr><td>mp_server_password <br>(Server password)         <td>string (next)              <td>MP server password
-<tr><td>mp_player_name     <br>(Nickname       )         <td>string (live)              <td>MP player nickname; Default: Player
-<tr><td>mp_player_token_hash<br>(User Token Hash)       <td>string (live)              <td>MP player token
-<tr><td>mp_portal_url      <br>(MP portal URL)           <td>string (live)              <td>Default: http://multiplayer.rigsofrods.org
+<tr><td>mp_state_active     <br>(Network enable )         <td>MpState           <td>Multiplayer state trigger; Default: DISABLED
+<tr><td>mp_server_host     <br>(Server name    )         <td>string              <td>MP server to join
+<tr><td>mp_server_port     <br>(Server port    )         <td>int                 <td>MP server port
+<tr><td>mp_server_password <br>(Server password)         <td>string              <td>MP server password
+<tr><td>mp_player_name     <br>(Nickname       )         <td>string              <td>MP player nickname; Default: Player
+<tr><td>mp_player_token_hash<br>(User Token Hash)       <td>string              <td>MP player token
+<tr><td>mp_portal_url      <br>(MP portal URL)           <td>string              <td>Default: http://multiplayer.rigsofrods.org
 
 
 <tr><th colspan="3">System</th>
 
 
-<tr><td>sys_process_dir                                 <td>string (boot)               <td>Directory where RoR is currently running. Detected.
-<tr><td>sys_user_dir                                    <td>string (boot)               <td>User directory, detected. Windows: MyDocuments/Rigs of Rods [version]; Linux: ~/.rigsofrods; OSX: ~/.RigsOfRods.
-<tr><td>sys_config_dir                                  <td>string (live)               <td>Configuration files location. Default: $user/config       
-<tr><td>sys_cache_dir                                   <td>string (live)               <td>Mod cache read/write dir.     Default: $user/cache        
-<tr><td>sys_logs_dir                                    <td>string (live)               <td>Logs directory.               Default: $user/logs         
-<tr><td>sys_profiler_dir<br>(Profiler output dir)       <td>string (live)               <td>For developers.               Default: $user /profiler    
-<tr><td>sys_resources_dir                               <td>string (boot)               <td>Builtin game resources        Default: $workdir /resources
-<tr><td>sys_screenshot_dir                              <td>string (live)               <td>Screenshots output directory  Default: $user /screenshots 
+<tr><td>sys_process_dir                                 <td>string               <td>Directory where RoR is currently running. Detected.
+<tr><td>sys_user_dir                                    <td>string               <td>User directory, detected. Windows: MyDocuments/Rigs of Rods [version]; Linux: ~/.rigsofrods; OSX: ~/.RigsOfRods.
+<tr><td>sys_config_dir                                  <td>string               <td>Configuration files location. Default: $user/config       
+<tr><td>sys_cache_dir                                   <td>string               <td>Mod cache read/write dir.     Default: $user/cache        
+<tr><td>sys_logs_dir                                    <td>string               <td>Logs directory.               Default: $user/logs         
+<tr><td>sys_profiler_dir<br>(Profiler output dir)       <td>string               <td>For developers.               Default: $user /profiler    
+<tr><td>sys_resources_dir                               <td>string               <td>Builtin game resources        Default: $workdir /resources
+<tr><td>sys_screenshot_dir                              <td>string               <td>Screenshots output directory  Default: $user /screenshots 
 
 
 
 <tr><th colspan="3">Gfx</th>
 
- <tr><td>gfx_flares_mode      <br>(Lights)                  <td>GfxFlaresMode (next)  <td>Flares and lights. Takes effect on vehicle (re)spawn.    Default: GfxFlaresMode::"all vehicles, headlights"
- <tr><td>gfx_shadow_type      <br>(Shadow technique)        <td>GfxShadowType (boot)  <td>Default: GfxShadowType::NONE     
- <tr><td>gfx_extcam_mode      <br>(External Camera Mode)    <td>GfxExtCamMode (live)  <td>Default: GfxExtCamMode::PITCHING 
+ <tr><td>gfx_flares_mode      <br>(Lights)                  <td>GfxFlaresMode  <td>Flares and lights. Takes effect on vehicle (re)spawn.    Default: GfxFlaresMode::"all vehicles, headlights"
+ <tr><td>gfx_shadow_type      <br>(Shadow technique)        <td>GfxShadowType  <td>Default: GfxShadowType::NONE     
+ <tr><td>gfx_extcam_mode      <br>(External Camera Mode)    <td>GfxExtCamMode  <td>Default: GfxExtCamMode::PITCHING 
  <tr><td>gfx_sky_mode         <br>(Sky effects)             <td>GfxSkyMode    <td>Default: GfxSkyMode::SANDSTORM   
- <tr><td>gfx_texture_filter   <br>(Texture Filtering)       <td>GfxTexFilter  (boot)  <td>Default: GfxTexFilter::TRILINEAR 
+ <tr><td>gfx_texture_filter   <br>(Texture Filtering)       <td>GfxTexFilter   <td>Default: GfxTexFilter::TRILINEAR 
  <tr><td>gfx_vegetation_mode  <br>(Vegetation)              <td>GfxVegetation   <td>Default: GfxVegetation::NONE     
  <tr><td>gfx_water_mode       <br>(Water effects)           <td>GfxWaterMode    <td>Default: GfxWaterMode::BASIC     
-  <tr><td>gfx_water_waves      <br>(Waves)                  <td>bool (boot)            <td>Enable Hydrax? Default: false
+  <tr><td>gfx_water_waves      <br>(Waves)                  <td>bool            <td>Enable Hydrax? Default: false
   <tr><td>gfx_minimap_disabled <br>(disableOverViewMap)     <td>bool             <td>Default: false
-  <tr><td>gfx_particles_mode   <br>(Particles)              <td>int   (next)           <td>Use particles?  Default: 0                
+  <tr><td>gfx_particles_mode   <br>(Particles)              <td>int             <td>Use particles?  Default: 0                
   <tr><td>gfx_enable_videocams <br>(gfx_enable_videocams)   <td>bool             <td>Enable VidCams by default? Default: false                   
   <tr><td>gfx_envmap_enabled   <br>(Envmap)                 <td>bool             <td>Realtime vehicle reflection (environment map). Default: false                   
   <tr><td>gfx_envmap_rate      <br>(EnvmapUpdateRate)       <td>int               <td>Realtime vehicle reflection (environment map). 1-6: update interleaving (1=update each frame, 2=update every 2n frame...) . Default: 2
   <tr><td>gfx_skidmarks_mode   <br>(Skidmarks)              <td>int              <td>Default: 0
-  <tr><td>gfx_sight_range      <br>(SightRange)             <td>float  (live)           <td>Sight range of 3D scene. Default: 3000.f
-  <tr><td>gfx_fov_external     <br>(FOV External)           <td>float (live)            <td>Field of view. Default: 60.f
-  <tr><td>gfx_fov_internal     <br>(FOV Internal)           <td>float  (live)           <td>Field of view. Default: 75.f
+  <tr><td>gfx_sight_range      <br>(SightRange)             <td>float            <td>Sight range of 3D scene. Default: 3000.f
+  <tr><td>gfx_fov_external     <br>(FOV External)           <td>float            <td>Field of view. Default: 60.f
+  <tr><td>gfx_fov_internal     <br>(FOV Internal)           <td>float            <td>Field of view. Default: 75.f
   <tr><td>gfx_fps_limit        <br>(FPS-Limiter)            <td>int              <td>Default: 0
-  <tr><td>gfx_speedo_digital        <br>(DigitalSpeedo)     <td>bool (next)              <td>Controls on-screen dashboard looks. Default: false
-  <tr><td>gfx_speedo_imperial                               <td>bool (next)              <td>Controls on-screen dashboard looks. Default: 0
-  <tr><td>gfx_reduce_shadows <br>(Shadow optimizations)                 <td>bool (next)              <td>Disables shadows in 1st person mode, Default: true
+  <tr><td>gfx_speedo_digital        <br>(DigitalSpeedo)     <td>bool              <td>Controls on-screen dashboard looks. Default: false
+  <tr><td>gfx_speedo_imperial                               <td>bool              <td>Controls on-screen dashboard looks. Default: 0
+  <tr><td>gfx_reduce_shadows <br>(Shadow optimizations)                 <td>bool              <td>Disables shadows in 1st person mode, Default: true
 
 <tr><th colspan="3">Input/Output</th>
 
-<tr><td>io_input_grab_mode<br>(Input Grab              )       <td>int (boot)        <td>Input grabbing mode        Default: 1            
-<tr><td>io_arcade_controls<br>(ArcadeControls          )       <td>bool (next)       <td>                           Default: false        
-<tr><td>io_ff_enabled     <br>(Force Feedback          )       <td>bool (next)       <td>Force feedback enabled?    Default: false        
-<tr><td>io_ff_camera_gain <br>(Force Feedback Camera   )       <td>float (live)      <td>Force feedback camera gain       
-<tr><td>io_ff_center_gain <br>(Force Feedback Centering)       <td>float (live)      <td>Force feedback center gain Default: 0.5          
-<tr><td>io_ff_master_gain <br>(Force Feedback Gain     )       <td>float (live)      <td>Force feedback master gain Default: 1.0          
-<tr><td>io_ff_stress_gain <br>(Force Feedback Stress   )       <td>float (live)      <td>Force feedback stress gain Default: 1.0           
-<tr><td>io_outgauge_mode  <br>(OutGauge Mode           )       <td>int (boot)        <td>1=enabled                  Default: 0            
-<tr><td>io_outgauge_ip    <br>(OutGauge IP             )       <td>string (boot)     <td>                           Default: 192.168.1.100
-<tr><td>io_outgauge_port  <br>(OutGauge Port           )       <td>int (boot)        <td>                           Default: 1337         
-<tr><td>io_outgauge_delay <br>(OutGauge Delay          )       <td>float (boot)      <td>                           Default: 10.0         
-<tr><td>io_outgauge_id    <br>(OutGauge ID             )       <td>int (boot)        <td>                           Default: 0
+<tr><td>io_input_grab_mode<br>(Input Grab              )       <td>int        <td>Input grabbing mode        Default: 1            
+<tr><td>io_arcade_controls<br>(ArcadeControls          )       <td>bool       <td>                           Default: false        
+<tr><td>io_ff_enabled     <br>(Force Feedback          )       <td>bool       <td>Force feedback enabled?    Default: false        
+<tr><td>io_ff_camera_gain <br>(Force Feedback Camera   )       <td>float      <td>Force feedback camera gain       
+<tr><td>io_ff_center_gain <br>(Force Feedback Centering)       <td>float      <td>Force feedback center gain Default: 0.5          
+<tr><td>io_ff_master_gain <br>(Force Feedback Gain     )       <td>float      <td>Force feedback master gain Default: 1.0          
+<tr><td>io_ff_stress_gain <br>(Force Feedback Stress   )       <td>float      <td>Force feedback stress gain Default: 1.0           
+<tr><td>io_outgauge_mode  <br>(OutGauge Mode           )       <td>int        <td>1=enabled                  Default: 0            
+<tr><td>io_outgauge_ip    <br>(OutGauge IP             )       <td>string     <td>                           Default: 192.168.1.100
+<tr><td>io_outgauge_port  <br>(OutGauge Port           )       <td>int        <td>                           Default: 1337         
+<tr><td>io_outgauge_delay <br>(OutGauge Delay          )       <td>float      <td>                           Default: 10.0         
+<tr><td>io_outgauge_id    <br>(OutGauge ID             )       <td>int        <td>                           Default: 0
 
 <tr><th colspan="3">Audio</th>
 
-<tr><td>audio_master_volume<br>(Sound Volume )               <td>float (live)         <td>                               Default: 1.0
-<tr><td>audio_enable_creak <br>(Creak Sound  )               <td>bool (boot)          <td>Beams creaking when deformed?  Default: false
-<tr><td>audio_device_name  <br>(AudioDevice  )               <td>string (boot)        <td>                               Default: (detect)
-<tr><td>audio_menu_music   <br>(MainMenuMusic)               <td>bool (next)          <td>Play music in main menu?       Default: true
+<tr><td>audio_master_volume<br>(Sound Volume )               <td>float         <td>                               Default: 1.0
+<tr><td>audio_enable_creak <br>(Creak Sound  )               <td>bool          <td>Beams creaking when deformed?  Default: false
+<tr><td>audio_device_name  <br>(AudioDevice  )               <td>string        <td>                               Default: (detect)
+<tr><td>audio_menu_music   <br>(MainMenuMusic)               <td>bool          <td>Play music in main menu?       Default: true
 
 <tr><th colspan="3">Diagnostic</th>
 
-<tr><td>diag_trace_globals                                                            <td>bool (live)    <td>Log variable updates to RoR.log? Default:true
-<tr><td>diag_debug_envmap       <br>(EnvMapDebug     )                                <td>bool (next)    <td>Debug environment map? default:false
-<tr><td>diag_collisions         <br>(Debug Collisions)                                <td>bool (boot)    <td>Default: false
-<tr><td>diag_truck_mass         <br>(Debug Truck Mass)                                <td>bool (live)    <td>Default: false
-<tr><td>diag_envmap             <br>(EnvMapDebug     )                                <td>bool (next)    <td>Default: false
-<tr><td>diag_videocameras       <br>(VideoCameraDebug)                                <td>bool (next)    <td>Default: false
-<tr><td>diag_rig_log_node_import <br>(RigImporter_Debug ._TraverseAndLogAllNodes)     <td>bool (next)    <td>Default: false
-<tr><td>diag_rig_log_node_stats  <br>(RigImporter_PrintNodeStatsToLog)                <td>bool (next)    <td>Default: false
-<tr><td>diag_rig_log_messages    <br>(RigImporter_PrintMessagesToLog)                 <td>bool (next)    <td>Default: false
-<tr><td>diag_extra_resource_dir  <br>(resourceIncludePath)                            <td>string (next)  <td>Extra media directory, evaluated each time an actor is spawned. Command line option: "-includepath". Empty by default.
+<tr><td>diag_trace_globals                                                            <td>bool    <td>Log variable updates to RoR.log? Default:true
+<tr><td>diag_debug_envmap       <br>(EnvMapDebug     )                                <td>bool    <td>Debug environment map? default:false
+<tr><td>diag_collisions         <br>(Debug Collisions)                                <td>bool    <td>Default: false
+<tr><td>diag_truck_mass         <br>(Debug Truck Mass)                                <td>bool    <td>Default: false
+<tr><td>diag_envmap             <br>(EnvMapDebug     )                                <td>bool    <td>Default: false
+<tr><td>diag_videocameras       <br>(VideoCameraDebug)                                <td>bool    <td>Default: false
+<tr><td>diag_rig_log_node_import <br>(RigImporter_Debug ._TraverseAndLogAllNodes)     <td>bool    <td>Default: false
+<tr><td>diag_rig_log_node_stats  <br>(RigImporter_PrintNodeStatsToLog)                <td>bool    <td>Default: false
+<tr><td>diag_rig_log_messages    <br>(RigImporter_PrintMessagesToLog)                 <td>bool    <td>Default: false
+<tr><td>diag_extra_resource_dir  <br>(resourceIncludePath)                            <td>string  <td>Extra media directory, evaluated each time an actor is spawned. Command line option: "-includepath". Empty by default.
 
 </table>
 
