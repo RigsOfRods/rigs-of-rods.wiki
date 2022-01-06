@@ -5,8 +5,8 @@ Required Software
 
 Download and install all required software first:
 
--   [Visual Studio 2017 Community
-](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&rel=15) (In the "Workloads" tab enable **Desktop development with C++**)
+-   [Visual Studio 2022 Community
+](https://visualstudio.microsoft.com/downloads/) (In the "Workloads" tab enable **Desktop development with C++**)
 - 	[Git](https://git-scm.com)
 -   [CMake](https://cmake.org/download/)
 -   [Conan](https://conan.io/downloads.html)
@@ -27,7 +27,7 @@ Using CMake
 -   *Where to build the binaries*: ```C:\dev\rigsofrods-source\build```
 
 - Click the ```Configure``` button.
-    -   Generator: ```Visual Studio 15 2017```
+    -   Generator: ```Visual Studio 17 2022```
     -    Platform: ```x64```
     -    Select ```Use default native compilers```.
         
@@ -39,14 +39,12 @@ Using CMake
 Compiling the source code
 -------------------------
 
--   Navigate in Windows Explorer to the folder ```C:\dev\rigsofrods-source\build``` and open the file RoR.sln. Visual Studio should open. (if you are asked, open with Visual Studio for C++ or Visual Studio 2017)
+-   Navigate in Windows Explorer to the folder ```C:\dev\rigsofrods-source\build``` and open the file RoR.sln. Visual Studio should open. (if you are asked, open with Visual Studio for C++ or Visual Studio 2022)
 
 -   In Visual Studio, do the following: Set build-type to **Release** and then from the menu: Build -&gt; build Solution.
 
 -   The compilation is done when you can read something like the following in the bottom text output window:  
   ```========== Build: succeeded ==========```
-
-- 	If the build completed without any errors, you have to build the `zip_and_copy_resources` project manually in order to copy the resources required for running RoR. (This only has to be done once)
 
 Done! After building you will find RoR ready to use in the bin directory. You can navigate with the Windows Explorer to ```C:\dev\rigsofrods-source\bin\``` and use it the same way as game directory if it was installed there.
 Note: the only difference is that the resources will reside one directory higher, but RoR should figure that out itself.
