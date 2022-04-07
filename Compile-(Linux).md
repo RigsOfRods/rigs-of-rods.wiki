@@ -29,11 +29,6 @@ To start building simply run:
 ninja
 ```
 
-If the build completed without any errors, you have to build the zip_and_copy_resources target in order to copy the resources required for running RoR.
-``` bash
-ninja zip_and_copy_resources
-```
-
 Thats it! You finally built Rigs of Rods.
 
 # Updating existing sources  
@@ -44,7 +39,5 @@ cd rigs-of-rods
 git pull
 
 cmake .
-
 ninja
-ninja zip_and_copy_resources
 ```
