@@ -14,14 +14,12 @@ or
 
 after that we need to clone ror it self
 
-`git clone https://github.com/RigsOfRods/rigs-of-rods.git`
+`git clone --recursive https://github.com/RigsOfRods/rigs-of-rods`
 
 `cd rigs-of-rods`
 
-`cmake -DCMAKE_PREFIX_PATH=~/ror-dependencies/Dependencies_Linux/ -DCMAKE_BUILD_TYPE=Release -DUSE_PACKAGE_MANAGER=OFF  ./`
+`cmake -DCMAKE_PREFIX_PATH=~/ror-dependencies/Dependencies_Linux/ -DCMAKE_BUILD_TYPE=Release -DUSE_PACKAGE_MANAGER=OFF ./`
 
 `make -j8`
-
-`make zip_and_copy_resources`
 
 and thats it
