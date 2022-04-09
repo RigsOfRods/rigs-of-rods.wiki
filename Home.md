@@ -3,8 +3,5 @@ This Wiki holds the most important topics concerning the Rigs of Rods codebase s
 Documentation for other topics can be found here:  
 https://docs.rigsofrods.org/
 
-The Source Code Documentation can be found here:  
-https://rigs-of-rods-source-docs.netlify.app/
-
-The AngelScript Scripting Interface Documentation can be found here:  
-https://rigs-of-rods-angelscript-docs.netlify.app/
+The Source Code Documentation can be found here (This also includes the AngelScript scripting interface documentation):  
+https://ror-source-docs.anotherfoxguy.com/
