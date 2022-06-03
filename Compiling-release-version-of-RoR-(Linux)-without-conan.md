@@ -1,4 +1,6 @@
-First we need to get dependencies compiled
+First install nvidia-cg-toolkit
+
+then we need to get dependencies compiled
 
 ```
 git clone https://github.com/RigsOfRods/ror-dependencies
