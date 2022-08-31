@@ -4,4 +4,4 @@ Documentation for other topics can be found here:
 https://docs.rigsofrods.org/
 
 The Source Code Documentation can be found here (This also includes the AngelScript scripting interface documentation):  
-https://ror-source-docs.netlify.app
+https://developer.rigsofrods.org/
