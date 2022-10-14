@@ -12,7 +12,7 @@ Download and install all required software first:
 -   [Conan](https://conan.io/downloads.html)
 -   Latest RoR sources: Clone them with git: `git clone --recursive https://github.com/RigsOfRods/rigs-of-rods.git C:\dev\rigsofrods-source` )
 
-Note: make sure that you installed cmake with the "add to path" option enabled, otherwise you will get errors when building RoR
+Note: make sure that you installed cmake with the "add to path" option enabled, otherwise you will get errors when building RoR  
 ![add to path](https://cgold.readthedocs.io/en/latest/_images/installer-03.png)
 
 (Restart your computer after installing all the above tools)
