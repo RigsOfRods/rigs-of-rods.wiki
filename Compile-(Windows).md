@@ -10,10 +10,21 @@ Download and install all required software first:
 - 	[Git](https://git-scm.com)
 -   [CMake](https://cmake.org/download/)
 -   [Conan](https://conan.io/downloads.html)
--   Latest RoR sources: Clone them with git: `git clone --recursive https://github.com/RigsOfRods/rigs-of-rods.git C:\dev\rigsofrods-source` )
+-   Latest RoR sources: Clone them with git: `git clone --recursive https://github.com/RigsOfRods/rigs-of-rods.git C:\dev\rigsofrods-source` 
 
-Note: make sure that you installed cmake with the "add to path" option enabled, otherwise you will get errors when building RoR  
+(Replace `C:\dev\rigsofrods-source` with where you want the source to be at)
+
+**Notes:**
+
+Make sure that you installed cmake with the "add to path" option enabled, otherwise you will get errors when building RoR  
 ![add to path](https://cgold.readthedocs.io/en/latest/_images/installer-03.png)
+
+After installing Conan, open a Command Prompt/PowerShell window and run:
+
+`conan config set general.revisions_enabled=1`
+
+Otherwise you may get a "package not found in remotes" error when running CMake.
+
 
 (Restart your computer after installing all the above tools)
 
