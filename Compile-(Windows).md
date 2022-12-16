@@ -12,7 +12,7 @@ Download and install all required software first:
 -   [Conan](https://conan.io/downloads.html)
 -   Latest RoR sources: Clone them with git: `git clone --recursive https://github.com/RigsOfRods/rigs-of-rods.git C:\dev\rigsofrods-source` 
 
-(Replace `C:\dev\rigsofrods-source` with where you want the source to be at)
+(Replace `C:\dev\rigsofrods-source` with where you want the source to be located)
 
 **Notes:**
 
