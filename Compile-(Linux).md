@@ -1,10 +1,14 @@
 # Tip: Development build
 
-If you just want to run RoR without any hassle then have a look at the development builds: https://forum.rigsofrods.org/threads/ror-development-builds-for-0-4-8-for-windows-and-linux.696/
+If you just want to run RoR development builds without any hassle then have a look at the development builds: https://forum.rigsofrods.org/threads/ror-development-builds-for-0-4-8-for-windows-and-linux.696/
 
 # Introduction
 
 Rigs of Rods is very complex and is built on top of many components to provide its features. This results in a long list of dependencies. Most dependencies can usually be found in the software repositories of your distribution but some have to be compiled by hand. Fear not! While this may look overwhelming at first it is actually very easy if you follow these steps closely. <br>
+
+# Compile build dependencies
+
+Use `git` to clone [this repository](https://github.com/RigsOfRods/ror-dependencies) and follow the instructions in the README to build the dependencies.
 
 # Building Rigs of Rods
 
