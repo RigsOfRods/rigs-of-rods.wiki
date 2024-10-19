@@ -66,6 +66,17 @@ ninja
 
 That's it! You finally built Rigs of Rods.
 
+## Build with clang-tidy support
+This section is only relevant for developers. For development purposes it might be beneficial to build with clang-tidy support. clang-tidy support requires a build that was built with the `clang` compiler and an additional cmake switch. It can be configured like this:
+```sh
+mkdir -p ~/rigs-of-rods/build_clang
+cd ~/rigs-of-rods/build_clang
+export CC=/usr/bin/clang
+export CXX=/usr/bin/clang++
+cmake -B. -S.. -DCMAKE_PREFIX_PATH=~/ror-dependencies/Dependencies_Linux/ -DCMAKE_BUILD_TYPE=Debug -DCMAKE_EXPORT_COMPILE_COMMANDS=ON
+make
+```
+
 # Updating existing sources  
 
 If you already got the sources and just want to update, follow the steps below:
