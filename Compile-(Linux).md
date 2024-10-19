@@ -16,9 +16,7 @@ Many build dependencies can usually be found in the package repositories of a di
 ```sh
 sudo apt-get update
 sudo apt-get install build-essential git cmake ninja-build \
-libois-dev libssl-dev \
-nvidia-cg-dev libzzip-dev \
-libfreetype6-dev libfreeimage-dev \
+libssl-dev nvidia-cg-dev \
 libgl1-mesa-dev libglu1-mesa-dev \
 libxaw7-dev libx11-dev libxt-dev libxaw7-dev libxrandr-dev
 ```
