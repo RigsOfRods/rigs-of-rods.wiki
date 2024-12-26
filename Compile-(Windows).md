@@ -19,31 +19,28 @@ Download and install all required software first:
 Make sure that you installed cmake with the "add to path" option enabled, otherwise you will get errors when building RoR  
 ![add to path](https://cgold.readthedocs.io/en/latest/_images/installer-03.png)
 
-After installing Conan, open a Command Prompt/PowerShell window and run:
+After installing Conan, open a Command Prompt/PowerShell window and run the following command to add our conan remote:
 
-`conan config set general.revisions_enabled=1`
-
-Otherwise you may get a "package not found in remotes" error when running CMake.
-
+`conan remote add ror-conan https://git.anotherfoxguy.com/api/packages/rorbot/conan`
 
 (Restart your computer after installing all the above tools)
 
-Setting up the environment
---------------------------
-
-Since 0.39.2 it is possible to build Rigs of Rods under Windows with precompiled dependencies for 32 bit and 64 bit. Depending on what you compile, some steps might slightly differ. Also, you can only build x64 (64-bit version) on a real 64-bit platform. However, you can still build x86 (32 bit) on a 64-bit platform due to backwards compatibility.
-
-Using CMake
+Running CMake
 -----------
 
 -   Start cmake from the Windows start menu: START-->Programs-->CMake-->cmake-gui
 -   *Where is the source code*: ```C:\dev\rigsofrods-source\```
 -   *Where to build the binaries*: ```C:\dev\rigsofrods-source\build```
 
+- Click the *Add Entry* button and add the following values:  
+    - Name: `CMAKE_PROJECT_TOP_LEVEL_INCLUDES`  
+    - Type: `filepath`  
+    - Value: `cmake/conan_provider.cmake`  
+
 - Click the ```Configure``` button.
-    -   Generator: ```Visual Studio 17 2022```
-    -    Platform: ```x64```
-    -    Select ```Use default native compilers```.
+    - Generator: ```Visual Studio 17 2022```
+    - Platform: ```x64```
+    - Select ```Use default native compilers```.
         
 -   Say ```yes``` if it asked if the directory should be created.
 -   Click ```Configure``` twice until all entries are white
