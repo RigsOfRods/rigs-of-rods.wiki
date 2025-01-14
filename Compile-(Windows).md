@@ -1,5 +1,3 @@
-You can download and compile the Rigs of Rods sources completely with tools that are available for free.
-
 Required Software
 -----------------
 
