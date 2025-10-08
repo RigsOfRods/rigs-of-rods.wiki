@@ -64,4 +64,9 @@ Troubleshooting
 -   If the compile step is ok but you don't see any executable or the log writes some missing libs, it may be something wrong with the linking step.
 -   It may happen that RoR won't start in the bin directory. Simply put the new executable into main release folder and try launch from there. If it doesn't, you simply missed something.
 -   These compile steps and hints are valid **only** with Visual Studio and Windows, although they may be similar for other configurations.
+-   If you hit issues during the CMake build configuration step, try either or both of the following:
+    -   In terminal/powershell, input: 
+        `conan profile detect --force # Detect the build environment` 
+        `conan remote add ror-conan https://git.anotherfoxguy.com/api/packages/rorbot/conan -f # Add the RoR remote to conan` 
+    -   Uninstall your current version of CMake and try again after installing an older legacy version of CMake (i.e. 3.31.9) https://cmake.org/download/#previous
 -   If you need any help compiling or have any other questions, join our discord(https://discord.gg/rigsofrods) and ask your question in the #development channel
