@@ -4,7 +4,7 @@ Required Software
 Download and install all required software first:
 
 -   [Visual Studio 2022 Community
-](https://visualstudio.microsoft.com/downloads/) (In the "Workloads" tab enable **Desktop development with C++**)
+](https://aka.ms/vs/17/release/vs_community.exe) (In the "Workloads" tab enable **Desktop development with C++**)
 - 	[Git](https://git-scm.com)
 -   [CMake](https://cmake.org/download/)
 -   [Conan](https://conan.io/downloads.html)
