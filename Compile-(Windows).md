@@ -19,7 +19,7 @@ Make sure that you installed cmake with the "add to path" option enabled, otherw
 
 After installing Conan, open a Command Prompt/PowerShell window and run the following command to add our conan remote:
 
-`conan remote add ror-conan https://git.anotherfoxguy.com/api/packages/rorbot/conan`
+`conan remote add rigs-of-rods-deps https://conan.cloudsmith.io/rigs-of-rods/deps/`
 
 (Restart your computer after installing all the above tools)
 
